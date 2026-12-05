@@ -1,0 +1,1433 @@
+{
+  "reviewed_on": "2026-12-06",
+  "note": "本文件记录教学编排去向，不是跨平台组件等价表。APP 词条与说明重新编写。",
+  "original_terms": 212,
+  "app_terms": 213,
+  "app_categories": 27,
+  "migrations": [
+    {
+      "source_id": "cd-basic",
+      "source_name": "基础卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "basic-card"
+    },
+    {
+      "source_id": "cd-elev",
+      "source_name": "悬浮卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "elevated-card"
+    },
+    {
+      "source_id": "cd-out",
+      "source_name": "描边卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "outlined-card"
+    },
+    {
+      "source_id": "cd-int",
+      "source_name": "可点击卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "interactive-card"
+    },
+    {
+      "source_id": "cd-sel",
+      "source_name": "可选中卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "selectable-card"
+    },
+    {
+      "source_id": "cd-metric",
+      "source_name": "指标卡片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "cards",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "cd-media",
+      "source_name": "媒体卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "media-card"
+    },
+    {
+      "source_id": "cd-h",
+      "source_name": "横向卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "horizontal-card"
+    },
+    {
+      "source_id": "cd-dash",
+      "source_name": "仪表卡片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "cards",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ly-res",
+      "source_name": "可调整面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "responsive-window",
+      "reason": "窗口响应式替换桌面可调面板，不宣称等价。"
+    },
+    {
+      "source_id": "ly-split",
+      "source_name": "分栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "list-detail",
+      "reason": "采用窄屏分步、宽屏并排的列表详情模式。"
+    },
+    {
+      "source_id": "ly-splitr",
+      "source_name": "窗口分隔条",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "list-detail",
+      "reason": "不保留桌面分隔条操作；讲解手机与大屏的布局切换。"
+    },
+    {
+      "source_id": "ly-drag",
+      "source_name": "可拖列表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "layout",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ly-reo",
+      "source_name": "可重排列表",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "reorder-list"
+    },
+    {
+      "source_id": "ly-rss",
+      "source_name": "可调整侧栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "navigation-drawer",
+      "reason": "侧栏宽度拖动退出手机基础范围，改讲抽屉导航。"
+    },
+    {
+      "source_id": "tabs-underlined",
+      "source_name": "下划线标签",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "underline-tabs"
+    },
+    {
+      "source_id": "tabs-sliding",
+      "source_name": "滑动指示标签",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "sliding-tabs"
+    },
+    {
+      "source_id": "tabs-pill",
+      "source_name": "胶囊标签",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "pill-tabs"
+    },
+    {
+      "source_id": "tabs-segmented",
+      "source_name": "分段控制",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "segmented-control"
+    },
+    {
+      "source_id": "tabs-contained",
+      "source_name": "卡片标签",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "tabs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tabs-folder",
+      "source_name": "文件夹标签",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "pill-tabs",
+      "reason": "文件夹页签外观替换为手机内容标签。"
+    },
+    {
+      "source_id": "tabs-vertical",
+      "source_name": "垂直标签",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "tabs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tabs-icon",
+      "source_name": "图标标签",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "tabs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tabs-icon-label",
+      "source_name": "图标文字标签",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "tabs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tabs-scrollable",
+      "source_name": "可滚动标签",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "scrollable-tabs"
+    },
+    {
+      "source_id": "tabs-closable",
+      "source_name": "可关闭标签",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "tab-bar",
+      "reason": "不保留浏览器式可关闭文档页签；改讲 APP 主入口。"
+    },
+    {
+      "source_id": "tabs-draggable",
+      "source_name": "可拖动标签",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "scrollable-tabs",
+      "reason": "文档页签排序退出基础范围，改讲移动栏目切换。"
+    },
+    {
+      "source_id": "tabs-switcher",
+      "source_name": "内容切换器",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "tabs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-numbered",
+      "source_name": "数字步骤条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-dot",
+      "source_name": "圆点步骤条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-chevron",
+      "source_name": "鱼骨步骤条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-filled",
+      "source_name": "填充鱼骨步骤",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-vertical",
+      "source_name": "垂直步骤条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "step-tracker",
+      "source_name": "进度追踪",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "steps",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mn-drop",
+      "source_name": "下拉菜单",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "menus",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mn-ctx",
+      "source_name": "上下文菜单",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "context-menu",
+      "reason": "右键入口替换为长按与可见更多入口。"
+    },
+    {
+      "source_id": "mn-bar",
+      "source_name": "菜单栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "overflow-menu",
+      "reason": "桌面菜单栏改为触摸可达的更多操作。"
+    },
+    {
+      "source_id": "mn-nav",
+      "source_name": "导航菜单",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "menus",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mn-mega",
+      "source_name": "巨型导航菜单",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "navigation-drawer",
+      "reason": "多列站点菜单改为 APP 次要导航。"
+    },
+    {
+      "source_id": "mn-overflow",
+      "source_name": "溢出菜单",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "overflow-menu"
+    },
+    {
+      "source_id": "nv-bc",
+      "source_name": "面包屑",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "back-stack",
+      "reason": "面包屑改为明确的页面层级与返回路径。"
+    },
+    {
+      "source_id": "nv-page",
+      "source_name": "分页",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "load-more",
+      "reason": "长列表以保留上下文的分批加载教学。"
+    },
+    {
+      "source_id": "nv-side",
+      "source_name": "侧边导航",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "navigation",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "nv-rail",
+      "source_name": "导航轨",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "navigation-rail"
+    },
+    {
+      "source_id": "nv-bottom",
+      "source_name": "底部导航",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "navigation",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "nv-top",
+      "source_name": "顶部导航",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "navigation",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "nv-anchor",
+      "source_name": "锚点导航",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "navigation",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ac-acc",
+      "source_name": "手风琴",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "accordion"
+    },
+    {
+      "source_id": "ac-col",
+      "source_name": "可折叠块",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "accordion",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ac-dis",
+      "source_name": "显隐控件",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "accordion",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tr-view",
+      "source_name": "树视图",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "nested-category",
+      "reason": "深层树结构改讲逐级分类，不宣称控件等价。"
+    },
+    {
+      "source_id": "tr-file",
+      "source_name": "文件树",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "nested-category",
+      "reason": "开发文件树不保留；改讲消费者分类浏览。"
+    },
+    {
+      "source_id": "tr-grid",
+      "source_name": "树网格",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "nested-category",
+      "reason": "树形业务网格不保留；改讲逐级分类。"
+    },
+    {
+      "source_id": "btn-primary",
+      "source_name": "主按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "primary-button"
+    },
+    {
+      "source_id": "btn-secondary",
+      "source_name": "次按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "secondary-button"
+    },
+    {
+      "source_id": "btn-outline",
+      "source_name": "描边按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "outline-button"
+    },
+    {
+      "source_id": "btn-ghost",
+      "source_name": "幽灵按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-text",
+      "source_name": "文字按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "text-button"
+    },
+    {
+      "source_id": "btn-link",
+      "source_name": "链接按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-icon",
+      "source_name": "图标按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "icon-button"
+    },
+    {
+      "source_id": "btn-circular",
+      "source_name": "圆形图标按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-fab",
+      "source_name": "浮动按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "fab"
+    },
+    {
+      "source_id": "btn-danger",
+      "source_name": "危险按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "destructive-button"
+    },
+    {
+      "source_id": "btn-loading",
+      "source_name": "加载按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "loading-button"
+    },
+    {
+      "source_id": "btn-disabled",
+      "source_name": "禁用按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "disabled-button"
+    },
+    {
+      "source_id": "btn-split",
+      "source_name": "分裂按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-dropdown",
+      "source_name": "下拉按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-group",
+      "source_name": "按钮组",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-toggle",
+      "source_name": "开关按钮",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "toggle-button"
+    },
+    {
+      "source_id": "btn-tgroup",
+      "source_name": "开关按钮组",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-toolbar",
+      "source_name": "图标工具栏",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "toolbar"
+    },
+    {
+      "source_id": "btn-kebab",
+      "source_name": "更多按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-meatball",
+      "source_name": "肉丸菜单",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "btn-speed",
+      "source_name": "快速操作菜单",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "buttons",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "in-text",
+      "source_name": "单行输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "in-area",
+      "source_name": "多行输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "in-search",
+      "source_name": "搜索框",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "search-field"
+    },
+    {
+      "source_id": "in-pass",
+      "source_name": "密码输入",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "password-field"
+    },
+    {
+      "source_id": "in-num",
+      "source_name": "数字输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "in-spin",
+      "source_name": "步进数字",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-single",
+      "source_name": "下拉单选",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-multi",
+      "source_name": "下拉多选",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-combo",
+      "source_name": "组合框",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-auto",
+      "source_name": "自动完成",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-cascader",
+      "source_name": "级联选择",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sel-tree",
+      "source_name": "树选择",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ck-box",
+      "source_name": "复选框",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "checkbox"
+    },
+    {
+      "source_id": "ck-radio",
+      "source_name": "单选组",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "radio-group"
+    },
+    {
+      "source_id": "ck-switch",
+      "source_name": "开关",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "switch"
+    },
+    {
+      "source_id": "ck-tri",
+      "source_name": "三态复选框",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "selection",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sl-h",
+      "source_name": "数值滑块",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "sliders",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sl-range",
+      "source_name": "范围滑块",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "range-slider"
+    },
+    {
+      "source_id": "sl-v",
+      "source_name": "垂直滑块",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "vertical-slider"
+    },
+    {
+      "source_id": "sl-step",
+      "source_name": "步进滑块",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "sliders",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "dt-date",
+      "source_name": "日期选择器",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "date-picker"
+    },
+    {
+      "source_id": "dt-range",
+      "source_name": "日期范围",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "date-range"
+    },
+    {
+      "source_id": "dt-time",
+      "source_name": "时间选择",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "time-picker"
+    },
+    {
+      "source_id": "dt-dt",
+      "source_name": "日期时间",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "datetime",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "dt-cal",
+      "source_name": "日历",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "datetime",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "dt-week",
+      "source_name": "周选择",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "datetime",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "dt-month",
+      "source_name": "月选择",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "month-picker"
+    },
+    {
+      "source_id": "dt-year",
+      "source_name": "年选择",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "datetime",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-otp",
+      "source_name": "验证码输入",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "otp-input"
+    },
+    {
+      "source_id": "sp-tag",
+      "source_name": "标签输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-chip",
+      "source_name": "芯片输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-mentions",
+      "source_name": "提及输入",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "mention-input"
+    },
+    {
+      "source_id": "sp-rte",
+      "source_name": "富文本编辑器",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "rich-text-editor",
+      "reason": "替换为轻量手机编辑与紧凑工具栏。"
+    },
+    {
+      "source_id": "sp-md",
+      "source_name": "Markdown 编辑器",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "article",
+      "reason": "Markdown 编辑不作为消费端基础重点，改讲内容阅读。"
+    },
+    {
+      "source_id": "sp-code",
+      "source_name": "代码编辑器",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "rich-text-editor",
+      "reason": "开发代码编辑器退出本版范围，替换为消费端创作输入。"
+    },
+    {
+      "source_id": "sp-inline",
+      "source_name": "行内编辑",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "inline-edit"
+    },
+    {
+      "source_id": "sp-mask",
+      "source_name": "遮罩输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-phone",
+      "source_name": "电话输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-cur",
+      "source_name": "金额输入",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "currency-input",
+      "reason": "手机金额输入与格式检查。"
+    },
+    {
+      "source_id": "sp-url",
+      "source_name": "URL 输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "inputs",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "sp-color",
+      "source_name": "颜色选择器",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "color-picker",
+      "reason": "手机带名称色板选择。"
+    },
+    {
+      "source_id": "sp-rating",
+      "source_name": "星级评分",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "rating"
+    },
+    {
+      "source_id": "up-file",
+      "source_name": "文件选择",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "media",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "up-btn",
+      "source_name": "上传按钮",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "media",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "up-drop",
+      "source_name": "拖放上传区",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "photo-picker",
+      "reason": "桌面文件拖放替换为系统选择流程示意。"
+    },
+    {
+      "source_id": "up-list",
+      "source_name": "上传列表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "media",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tg-badge",
+      "source_name": "徽章",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "badge"
+    },
+    {
+      "source_id": "tg-tag",
+      "source_name": "类别标签",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tg-chip",
+      "source_name": "芯片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tg-filter",
+      "source_name": "筛选芯片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tg-status",
+      "source_name": "状态徽章",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "tg-loz",
+      "source_name": "胶囊状态",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-tip",
+      "source_name": "工具提示",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-pop",
+      "source_name": "气泡卡片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "popover"
+    },
+    {
+      "source_id": "ov-hover",
+      "source_name": "悬停卡片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-modal",
+      "source_name": "对话框",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-alert",
+      "source_name": "警告对话框",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "alert-dialog"
+    },
+    {
+      "source_id": "ov-popc",
+      "source_name": "气泡确认",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-drawer",
+      "source_name": "抽屉",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-sheet",
+      "source_name": "滑入面板",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ov-bs",
+      "source_name": "底部弹层",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "overlays",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "fb-alert",
+      "source_name": "警告条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "fb-inline",
+      "source_name": "行内提示",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "inline-message"
+    },
+    {
+      "source_id": "fb-banner",
+      "source_name": "横幅",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "fb-toast",
+      "source_name": "轻提示",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "toast"
+    },
+    {
+      "source_id": "fb-snack",
+      "source_name": "快餐条",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "snackbar"
+    },
+    {
+      "source_id": "fb-note",
+      "source_name": "通知卡片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "feedback",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ld-spin",
+      "source_name": "旋转加载",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "loading",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ld-skel",
+      "source_name": "骨架屏",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "skeleton"
+    },
+    {
+      "source_id": "ld-shim",
+      "source_name": "微光加载",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "loading",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ld-bar",
+      "source_name": "进度条",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "loading",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ld-circ",
+      "source_name": "环形进度",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "circular-progress"
+    },
+    {
+      "source_id": "ld-indet",
+      "source_name": "不确定进度",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "loading",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ld-det",
+      "source_name": "确定进度",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "loading",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "em-empty",
+      "source_name": "空状态",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "empty-state"
+    },
+    {
+      "source_id": "em-err",
+      "source_name": "错误状态",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "states",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "em-ok",
+      "source_name": "成功结果",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "states",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "em-404",
+      "source_name": "异常页面",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "states",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-table",
+      "source_name": "表格",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-dt",
+      "source_name": "数据表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-grid",
+      "source_name": "数据网格",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "key-value",
+      "reason": "业务单元格网格改为手机摘要与详情。"
+    },
+    {
+      "source_id": "da-edit",
+      "source_name": "可编辑表格",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "inline-edit",
+      "reason": "电子表格式编辑改为单项就地编辑。"
+    },
+    {
+      "source_id": "da-exp",
+      "source_name": "展开表格",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-tt",
+      "source_name": "树形表格",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "nested-category",
+      "reason": "树形数据表改为层级分类。"
+    },
+    {
+      "source_id": "da-list",
+      "source_name": "列表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-struct",
+      "source_name": "结构列表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-tree",
+      "source_name": "树",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-dl",
+      "source_name": "描述列表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-time",
+      "source_name": "时间线",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-kanban",
+      "source_name": "看板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "vertical-feed",
+      "reason": "后台任务看板退出基础范围，替换为消费内容浏览。"
+    },
+    {
+      "source_id": "da-gantt",
+      "source_name": "甘特图",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "calendar-agenda",
+      "reason": "项目甘特图退出基础范围，替换为个人日程。"
+    },
+    {
+      "source_id": "da-sched",
+      "source_name": "日程表",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-calv",
+      "source_name": "日历视图",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-mas",
+      "source_name": "瀑布流",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "da-car",
+      "source_name": "图片轮播",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "horizontal-carousel"
+    },
+    {
+      "source_id": "da-gal",
+      "source_name": "图片画廊",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "data",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-md",
+      "source_name": "主从布局",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-ins",
+      "source_name": "属性编辑栏",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-fb",
+      "source_name": "筛选栏",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-facet",
+      "source_name": "多条件筛选",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-qb",
+      "source_name": "查询构建器",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-pal",
+      "source_name": "命令面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "search-page",
+      "reason": "命令面板替换为手机可达的搜索入口。"
+    },
+    {
+      "source_id": "ai-cmd",
+      "source_name": "命令菜单",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "overflow-menu",
+      "reason": "键盘命令交互替换为触摸操作。"
+    },
+    {
+      "source_id": "ai-chat",
+      "source_name": "聊天输入框",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "chat-composer"
+    },
+    {
+      "source_id": "ai-bub",
+      "source_name": "消息气泡",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "message-bubble"
+    },
+    {
+      "source_id": "ai-conv",
+      "source_name": "对话列表",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "conversation-list"
+    },
+    {
+      "source_id": "ai-pr",
+      "source_name": "Prompt 输入",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-ag",
+      "source_name": "Agent 状态",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "tool-call-card",
+      "reason": "使用可理解的执行状态而非内部推理。"
+    },
+    {
+      "source_id": "ai-tool",
+      "source_name": "工具调用卡",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "tool-call-card"
+    },
+    {
+      "source_id": "ai-think",
+      "source_name": "思考过程",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "typing-indicator",
+      "reason": "不展示或虚构模型内部思维；使用等待状态。"
+    },
+    {
+      "source_id": "ai-term",
+      "source_name": "终端面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "tool-call-card",
+      "reason": "开发终端退出消费端基础范围，改讲任务执行状态。"
+    },
+    {
+      "source_id": "ai-diff",
+      "source_name": "差异对比",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "unsaved-changes",
+      "reason": "开发代码差异退出范围，改讲编辑保存与离开边界。"
+    },
+    {
+      "source_id": "ai-ft",
+      "source_name": "文件树",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "conversation-list",
+      "reason": "开发文件树替换为用户历史对话浏览。"
+    },
+    {
+      "source_id": "ai-json",
+      "source_name": "JSON 树",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "key-value",
+      "reason": "原始 JSON 树替换为可读结果信息。"
+    },
+    {
+      "source_id": "ai-log",
+      "source_name": "日志查看",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "notification-card",
+      "reason": "开发日志退出范围，改为可读的站内通知。"
+    },
+    {
+      "source_id": "ai-mdv",
+      "source_name": "Markdown 预览",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-cb",
+      "source_name": "代码块",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-snip",
+      "source_name": "可复制代码",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-sug",
+      "source_name": "输入建议",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "ai",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "ai-cite",
+      "source_name": "引用芯片",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "citation-chip"
+    },
+    {
+      "source_id": "mb-pull",
+      "source_name": "下拉刷新",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "pull-refresh"
+    },
+    {
+      "source_id": "mb-swipe",
+      "source_name": "左滑操作",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "swipe-actions"
+    },
+    {
+      "source_id": "mb-long",
+      "source_name": "长按菜单",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "gestures",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mb-dots",
+      "source_name": "页面指示点",
+      "strategy": "保留概念，重写手机场景与演示",
+      "target_term": "page-indicator"
+    },
+    {
+      "source_id": "mb-cards",
+      "source_name": "滑动卡片",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "gestures",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mb-safe",
+      "source_name": "安全区域",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "safe-area",
+      "reason": "补充系统栏与安全区教学。"
+    },
+    {
+      "source_id": "mb-nav",
+      "source_name": "顶部导航栏",
+      "strategy": "按 APP 任务重新编排，非逐项等价",
+      "target_category": "gestures",
+      "reason": "原站的桌面外观或细分命名不强行逐一保留；在该类中讲解手机适用的结构、状态与交互。"
+    },
+    {
+      "source_id": "mb-lg",
+      "source_name": "大标题导航",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "collapsing-header",
+      "reason": "补充移动大标题收起模式。"
+    },
+    {
+      "source_id": "dk-3",
+      "source_name": "三栏布局",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "list-detail",
+      "reason": "三栏开发工作台替换为手机列表详情及大屏适配。"
+    },
+    {
+      "source_id": "dk-act",
+      "source_name": "活动栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "tab-bar",
+      "reason": "开发活动栏替换为 APP 主导航，不宣称等价。"
+    },
+    {
+      "source_id": "dk-exp",
+      "source_name": "资源管理面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "nested-category",
+      "reason": "资源浏览器替换为逐级分类。"
+    },
+    {
+      "source_id": "dk-et",
+      "source_name": "编辑器标签",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "scrollable-tabs",
+      "reason": "编辑器页签不保留，改讲手机内容栏目。"
+    },
+    {
+      "source_id": "dk-ep",
+      "source_name": "编辑器面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "rich-text-editor",
+      "reason": "开发编辑面板替换为消费端轻量创作。"
+    },
+    {
+      "source_id": "dk-prop",
+      "source_name": "属性面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "inset-group",
+      "reason": "桌面属性面板替换为手机分组设置。"
+    },
+    {
+      "source_id": "dk-st",
+      "source_name": "状态栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "banner",
+      "reason": "桌面状态栏替换为可理解的页内反馈。"
+    },
+    {
+      "source_id": "dk-cb",
+      "source_name": "命令栏",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "toolbar",
+      "reason": "桌面命令栏替换为触摸工具栏。"
+    },
+    {
+      "source_id": "dk-dock",
+      "source_name": "可停靠面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "responsive-window",
+      "reason": "停靠面板不保留，改讲可用窗口响应式。"
+    },
+    {
+      "source_id": "dk-float",
+      "source_name": "浮动面板",
+      "strategy": "教学替换；非等价映射",
+      "target_term": "modal-sheet",
+      "reason": "桌面浮动面板替换为临时手机面板。"
+    }
+  ]
+}

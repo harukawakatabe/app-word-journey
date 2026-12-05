@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="把 APP 说清楚，从叫对名字开始。六站旅程、组件词典与八节小课，面向 Vibe Coding 和产品经理新手，学习 iOS 与 Android 的 C 端组件和交互。">
+  <title>词旅 · APP 组件与交互</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/" class="brand" aria-label="词旅首页"><span>词旅 <i>·</i></span><small>WORD JOURNEY</small></a>
+      <nav aria-label="主导航"><a href="#/" data-nav="home">旅程</a><a href="#/lessons" data-nav="lessons">小课</a><a href="#/lexicon" data-nav="lexicon">词典</a></nav>
+      <div class="header-tools"><span class="edition">APP 篇</span><button class="search-trigger" data-search aria-label="搜索术语"><span class="search-icon"></span><span class="search-label">搜索</span><kbd>⌘ K</kbd></button></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer" id="footer"></footer>
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><span class="eyebrow" id="search-title">找到你想说的那个词</span><button data-close-search class="close-button" aria-label="关闭搜索">×</button></div>
+    <label class="global-search-wrap"><span class="search-icon"></span><input id="global-search" type="search" placeholder="试试：底部弹层、左滑、验证码…" autocomplete="off" aria-label="搜索组件与小课"></label>
+    <div id="search-results" class="search-results"></div>
+    <p class="search-foot">中文、英文、别名、使用场景，都能找。<span>ESC 关闭</span></p>
+  </dialog>
+  <div id="toast" class="site-toast" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">请启用 JavaScript，以查看组件演示、搜索和学习内容。</p></noscript>
+</body>
+</html>

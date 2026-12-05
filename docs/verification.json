@@ -1,0 +1,115 @@
+{
+  "verified_on": "2026-12-06",
+  "environment": "Real Chrome through Kimi WebBridge; browser desktop and mobile emulation, no native app build",
+  "core": {
+    "checks": 480,
+    "passed": 480,
+    "failed": [],
+    "errors": [],
+    "terms": 213,
+    "categories": 27,
+    "lessons": 8
+  },
+  "pointer_event_gestures": [
+    {
+      "test": "left swipe reveals actions",
+      "pass": true
+    },
+    {
+      "test": "touch reorder changes order",
+      "pass": true
+    },
+    {
+      "test": "simple tap preserves image node for double tap",
+      "pass": true
+    },
+    {
+      "test": "double tap zooms",
+      "pass": true
+    },
+    {
+      "test": "zoomed image pans",
+      "pass": true
+    },
+    {
+      "test": "drag sheet to high detent",
+      "pass": true
+    }
+  ],
+  "copy_and_persistence": [
+    {
+      "test": "bookmark persists and matches UI",
+      "pass": true
+    },
+    {
+      "test": "known term persists",
+      "pass": true
+    },
+    {
+      "test": "copy receives displayed prompt",
+      "pass": true
+    },
+    {
+      "test": "English copy matches English template",
+      "pass": true
+    },
+    {
+      "test": "clipboard denial opens manual copy fallback",
+      "pass": true
+    },
+    {
+      "test": "keyboard search shortcut opens dialog",
+      "pass": true
+    }
+  ],
+  "narrow_320px": [
+    {
+      "route": "/",
+      "width": 320,
+      "viewport": 320,
+      "pass": true
+    },
+    {
+      "route": "/lexicon",
+      "width": 320,
+      "viewport": 320,
+      "pass": true
+    },
+    {
+      "route": "/term/modal-sheet",
+      "width": 320,
+      "viewport": 320,
+      "pass": true
+    },
+    {
+      "route": "/lesson/start-project",
+      "width": 320,
+      "viewport": 320,
+      "pass": true
+    }
+  ],
+  "mobile_390px": {
+    "routes": [
+      "/",
+      "/lexicon",
+      "/term/modal-sheet",
+      "/stage/dialogue",
+      "/lessons",
+      "/lesson/think-it-through",
+      "/about"
+    ],
+    "horizontal_overflow": false
+  },
+  "visual_review": [
+    "1440px home",
+    "1440px term detail",
+    "390px home",
+    "390px lexicon"
+  ],
+  "limits": [
+    "System capabilities, media, payments and AI are labelled local teaching simulations.",
+    "Pointer event tests do not replace native device gesture testing.",
+    "Clipboard success path checked with a captured writeText call; denial fallback verified.",
+    "Platform references guide semantics; demos are not pixel-identical native renderings."
+  ]
+}

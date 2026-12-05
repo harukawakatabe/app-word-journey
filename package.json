@@ -1,0 +1,10 @@
+{
+  "name": "word-journey-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}
