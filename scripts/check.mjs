@@ -33,3 +33,16 @@ for(const id of featureBlock.matchAll(/'([a-z]+(?:-[a-z]+)+)'/g))assert(getTerm(
 console.log(`Content checks passed: ${terms.length} terms, ${categories.length} categories, ${lessons.length} lessons, six stations; all demo variants and internal lesson/feature links validated.`);
 
 for(const journey of pageJourneys){for(const step of journey.steps)assert(getTerm(step.term),'Broken journey term '+step.term)}
+const {workTerms,termWorkTerms,flowWorkTerms,commonAliasAdditions,misleadingAliases}=await import('../src/work-terms.js');
+for(const [id,words] of Object.entries(termWorkTerms)){
+  assert(getTerm(id),'Unknown jargon parent '+id);
+  for(const word of words)assert(workTerms[word],'Unknown working term '+word);
+}
+for(const [id,refs] of Object.entries(flowWorkTerms)){
+  assert(pageJourneys.some(j=>j.id===id),'Unknown flow '+id);
+  for(const [word,term] of refs)assert(termWorkTerms[term]?.includes(word),'Missing contextual definition '+term+':'+word);
+}
+for(const id of [...Object.keys(commonAliasAdditions),...Object.keys(misleadingAliases)])assert(getTerm(id),'Unknown alias target '+id);
+for(const t of terms)assert.equal(new Set(t.aliases.map(a=>a.toLowerCase())).size,t.aliases.length,'Duplicate alias '+t.id);
+for(const [id,w] of Object.entries(workTerms))for(const key of ['label','fullName','meaning','source','url'])assert(w[key],'Missing '+id+':'+key);
+console.log(`Working terminology references passed: ${Object.keys(workTerms).length} definitions, ${Object.keys(termWorkTerms).length} contextual term cards, ${Object.keys(flowWorkTerms).length} flows.`);

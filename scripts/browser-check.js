@@ -11,7 +11,8 @@
   const click=(d,selector)=>{const el=d.shadowRoot.querySelector(selector);if(!el)throw new Error(typeOf(d)+' missing '+selector);el.click()};
   const typeOf=d=>d.getAttribute('type');
   const input=(d,key,value)=>{const el=d.shadowRoot.querySelector(`[data-bind="${key}"]`);el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}))};
-  const visit=async hash=>{history.replaceState(null,'','#'+hash);renderRoute()};
+  // Keep route navigation below Chromium's IPC flood threshold during the all-term sweep.
+  const visit=async hash=>{history.replaceState(null,'','#'+hash);renderRoute();await wait(60)};
   for(const t of terms){for(const platform of ['ios','android']){const d=mount(t.demo);d.setAttribute('platform',platform);assert('render '+platform+' '+t.id,!!d.shadowRoot.querySelector('.screen')&&!d.shadowRoot.textContent.includes('示例暂不可用'));d.remove()}}
   let d=mount('bottom-nav');click(d,'[data-set="tab:2"]');assert('bottom navigation changes selected destination',d.state.tab===2&&d.shadowRoot.textContent.includes('消息'));d.remove();
   d=mount('bottom-picker');click(d,'[data-act="open"]');const choice=d.shadowRoot.querySelector('[value="1"]');choice.checked=true;choice.dispatchEvent(new Event('change',{bubbles:true}));click(d,'[data-act="close"]');assert('picker cancel preserves old value',d.state.selected===0);click(d,'[data-act="open"]');const c2=d.shadowRoot.querySelector('[value="2"]');c2.checked=true;c2.dispatchEvent(new Event('change',{bubbles:true}));click(d,'[data-act="confirm-overlay"]');assert('picker confirm commits selected value',d.state.selected===2);d.remove();
@@ -52,7 +53,7 @@
   if(clipboardDescriptor)Object.defineProperty(navigator.clipboard,'writeText',clipboardDescriptor);else delete navigator.clipboard.writeText;
   assert('no text copy buttons remain',![...document.querySelectorAll('[data-copy-term],[data-copy-current],[data-copy-exercise]')].some(b=>b.textContent.trim()));
   for(const l of lessons){await visit('/lesson/'+l.id);assert('lesson '+l.id+' has complete sections and quiz',document.querySelectorAll('.lesson-section').length===4&&document.querySelectorAll('[data-quiz]').length===3);const b=document.querySelector(`[data-quiz="${l.quiz.answer}"]`);b.click();assert('lesson '+l.id+' quiz feedback',document.querySelector('#quiz-feedback').textContent.startsWith('答对了'))}
-  await visit('/lexicon');let search=document.querySelector('#lexicon-search');search.value='OTP';search.dispatchEvent(new Event('input',{bubbles:true}));await wait(180);assert('lexicon supports English alias search',document.querySelectorAll('.vocab-card').length===1&&document.querySelector('.vocab-card').id==='otp-input');
+  await visit('/lexicon');let search=document.querySelector('#lexicon-search');search.value='OTP';search.dispatchEvent(new Event('input',{bubbles:true}));await wait(180);assert('lexicon prioritizes exact English alias over contextual mentions',document.querySelector('.vocab-card')?.id==='otp-input');
   await visit('/lexicon?category=overlays');assert('category filter only returns matching group',[...document.querySelectorAll('.vocab-card')].every(x=>terms.find(t=>t.id===x.id).category==='overlays'));
   await visit('/lexicon?page=2');assert('pagination shows next unique batch',document.querySelector('.vocab-card')?.id===terms[12].id);
   document.querySelector('[data-search]').click();let global=document.querySelector('#global-search');global.value='左滑';global.dispatchEvent(new Event('input',{bubbles:true}));await wait(140);assert('global search finds common Chinese aliases',!!document.querySelector('#search-results a[href="#/term/swipe-actions"]'));document.querySelector('[data-close-search]').click();

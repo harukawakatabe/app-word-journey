@@ -1,0 +1,3866 @@
+{
+  "date": "2026-12-06",
+  "scope": {
+    "terms": 234,
+    "flows": 8,
+    "relatedDefinitions": 48
+  },
+  "policy": "True interchangeable names go in aliases; related business, platform and protocol terms are explained with scope and source in the relevant term detail. No unrelated categories or new flows were added.",
+  "summary": {
+    "aliasCardsChanged": 17,
+    "aliasesAdded": 21,
+    "misleadingAliasesRemoved": 3,
+    "annotatedCards": 53
+  },
+  "terms": [
+    {
+      "id": "safe-area",
+      "name": "安全区",
+      "en": "Safe Area",
+      "aliases": [
+        "安全边距",
+        "Window Insets"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "screen-scaffold",
+      "name": "屏幕骨架",
+      "en": "Screen Scaffold",
+      "aliases": [
+        "页面壳",
+        "Scaffold"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "single-column",
+      "name": "单列布局",
+      "en": "Single-column Layout",
+      "aliases": [
+        "纵向布局"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "two-column-grid",
+      "name": "双列网格",
+      "en": "Two-column Grid",
+      "aliases": [
+        "商品网格",
+        "Grid"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "plp"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "sticky-header",
+      "name": "吸顶标题",
+      "en": "Sticky Header",
+      "aliases": [
+        "固定分组标题"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "bottom-action",
+      "name": "底部操作栏",
+      "en": "Bottom Action Bar",
+      "aliases": [
+        "固定 CTA 栏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "cta"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "collapsing-header",
+      "name": "可收起顶栏",
+      "en": "Collapsing Header",
+      "aliases": [
+        "大标题收起",
+        "Collapsing App Bar"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "scroll-hide-header",
+      "name": "随滚动隐藏顶栏",
+      "en": "Hide-on-scroll App Bar",
+      "aliases": [
+        "滚动隐藏导航栏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "inset-group",
+      "name": "内嵌分组",
+      "en": "Inset Group",
+      "aliases": [
+        "圆角分组",
+        "Section"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "basic-card",
+      "name": "基础卡片",
+      "en": "Card",
+      "aliases": [
+        "内容卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "elevated-card",
+      "name": "抬升卡片",
+      "en": "Elevated Card",
+      "aliases": [
+        "阴影卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "outlined-card",
+      "name": "描边卡片",
+      "en": "Outlined Card",
+      "aliases": [
+        "边框卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "interactive-card",
+      "name": "可点击卡片",
+      "en": "Interactive Card",
+      "aliases": [
+        "整卡点击"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "selectable-card",
+      "name": "可选卡片",
+      "en": "Selectable Card",
+      "aliases": [
+        "套餐选择卡"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "media-card",
+      "name": "图文卡片",
+      "en": "Media Card",
+      "aliases": [
+        "图片卡片",
+        "Image Card"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "horizontal-card",
+      "name": "横向卡片",
+      "en": "Horizontal Card",
+      "aliases": [
+        "左图右文"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "membership-card",
+      "name": "会员卡片",
+      "en": "Membership Card",
+      "aliases": [
+        "权益卡"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "paywall",
+        "iap"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "expandable-card",
+      "name": "可展开卡片",
+      "en": "Expandable Card",
+      "aliases": [
+        "展开详情卡"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "basic-list",
+      "name": "单行列表",
+      "en": "Single-line List",
+      "aliases": [
+        "简单列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "two-line-list",
+      "name": "双行列表",
+      "en": "Two-line List",
+      "aliases": [
+        "标题摘要列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "avatar-list",
+      "name": "头像列表",
+      "en": "Avatar List",
+      "aliases": [
+        "联系人列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "grouped-list",
+      "name": "分组列表",
+      "en": "Grouped List",
+      "aliases": [
+        "设置列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "disclosure-row",
+      "name": "详情入口行",
+      "en": "Disclosure Row",
+      "aliases": [
+        "右侧箭头行"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "swipe-actions",
+      "name": "侧滑操作行",
+      "en": "Swipe Actions",
+      "aliases": [
+        "左滑操作",
+        "滑动删除",
+        "Swipe Actions"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "reorder-list",
+      "name": "长按排序列表",
+      "en": "Reorderable List",
+      "aliases": [
+        "拖拽排序",
+        "Reorder"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "indexed-list",
+      "name": "字母索引列表",
+      "en": "Indexed List",
+      "aliases": [
+        "通讯录索引"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "tab-bar",
+      "name": "底部主导航",
+      "en": "Tab Bar / Navigation Bar",
+      "aliases": [
+        "底部导航",
+        "Bottom Nav"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "top-app-bar",
+      "name": "顶部应用栏",
+      "en": "Top App Bar",
+      "aliases": [
+        "导航栏",
+        "Navigation Bar"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "back-stack",
+      "name": "返回栈",
+      "en": "Back Stack",
+      "aliases": [
+        "页面返回"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "navigation-drawer",
+      "name": "侧边导航抽屉",
+      "en": "Navigation Drawer",
+      "aliases": [
+        "汉堡菜单",
+        "Hamburger Menu",
+        "Drawer"
+      ],
+      "addedAliases": [
+        "Hamburger Menu"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "hamburger"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "deep-link",
+      "name": "深链接",
+      "en": "Deep Link",
+      "aliases": [
+        "直达链接"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "universal-links",
+        "app-links"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "anchor-sections",
+      "name": "页内目录",
+      "en": "Section Navigation",
+      "aliases": [
+        "锚点导航"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "navigation-rail",
+      "name": "大屏导航轨",
+      "en": "Navigation Rail",
+      "aliases": [
+        "侧边图标导航"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "list-detail",
+      "name": "列表详情布局",
+      "en": "List-detail Layout",
+      "aliases": [
+        "主从布局"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "underline-tabs",
+      "name": "下划线标签",
+      "en": "Underlined Tabs",
+      "aliases": [
+        "线型标签"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "sliding-tabs",
+      "name": "滑动指示标签",
+      "en": "Tabs with Sliding Indicator",
+      "aliases": [
+        "动画标签"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "pill-tabs",
+      "name": "胶囊标签",
+      "en": "Pill Tabs",
+      "aliases": [
+        "圆角标签"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "segmented-control",
+      "name": "分段控制",
+      "en": "Segmented Control",
+      "aliases": [
+        "分段按钮",
+        "Segmented Buttons"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "scrollable-tabs",
+      "name": "可滚动标签",
+      "en": "Scrollable Tabs",
+      "aliases": [
+        "横滑标签栏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "icon-label-tabs",
+      "name": "图文标签",
+      "en": "Icon and Label Tabs",
+      "aliases": [
+        "图标标签页"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "badge-tabs",
+      "name": "带角标标签",
+      "en": "Badged Tabs",
+      "aliases": [
+        "未读标签"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "swipe-pages",
+      "name": "横滑分页内容",
+      "en": "Swipeable Pages",
+      "aliases": [
+        "左右滑页",
+        "Pager"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "overflow-menu",
+      "name": "更多菜单",
+      "en": "Overflow Menu",
+      "aliases": [
+        "三点菜单",
+        "Kebab Menu",
+        "More Menu"
+      ],
+      "addedAliases": [
+        "More Menu"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "overflow-names"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "pull-down-menu",
+      "name": "下拉操作菜单",
+      "en": "Pull-down Menu",
+      "aliases": [
+        "按钮菜单",
+        "Dropdown"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "context-menu",
+      "name": "长按上下文菜单",
+      "en": "Context Menu",
+      "aliases": [
+        "长按菜单"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "action-sheet",
+      "name": "操作表",
+      "en": "Action Sheet",
+      "aliases": [
+        "动作面板",
+        "Action Sheet"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "share-sheet",
+      "name": "系统分享面板",
+      "en": "System Share Sheet",
+      "aliases": [
+        "分享菜单",
+        "Share Sheet"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "filter-menu",
+      "name": "筛选面板",
+      "en": "Filter Sheet",
+      "aliases": [
+        "筛选抽屉"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "onboarding",
+      "name": "首次使用引导",
+      "en": "Onboarding",
+      "aliases": [
+        "新手引导"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "page-indicator",
+      "name": "分页指示器",
+      "en": "Page Indicator",
+      "aliases": [
+        "轮播圆点",
+        "Page Control"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "step-progress",
+      "name": "多步表单进度",
+      "en": "Step Progress",
+      "aliases": [
+        "步骤条",
+        "Stepper"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "stepper"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "coach-mark",
+      "name": "操作引导气泡",
+      "en": "Coach Mark",
+      "aliases": [
+        "功能指引",
+        "Spotlight"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "order-tracker",
+      "name": "订单进度追踪",
+      "en": "Order Tracker",
+      "aliases": [
+        "物流进度",
+        "Progress Tracker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "eta"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "accordion",
+      "name": "手风琴",
+      "en": "Accordion",
+      "aliases": [
+        "折叠分组"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "faq"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "show-more",
+      "name": "展开更多",
+      "en": "Show More",
+      "aliases": [
+        "全文展开"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "nested-category",
+      "name": "逐级分类",
+      "en": "Hierarchical Categories",
+      "aliases": [
+        "层级分类"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "primary-button",
+      "name": "主按钮",
+      "en": "Primary Button",
+      "aliases": [
+        "主操作",
+        "CTA"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "cta"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "secondary-button",
+      "name": "次按钮",
+      "en": "Secondary Button",
+      "aliases": [
+        "辅助按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "outline-button",
+      "name": "描边按钮",
+      "en": "Outlined Button",
+      "aliases": [
+        "边框按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "text-button",
+      "name": "文字按钮",
+      "en": "Text Button",
+      "aliases": [
+        "无底按钮",
+        "Text Button"
+      ],
+      "addedAliases": [
+        "Text Button"
+      ],
+      "removedAliases": [
+        "Ghost Button"
+      ],
+      "relatedDefinitions": [
+        "ghost-button"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "icon-button",
+      "name": "图标按钮",
+      "en": "Icon Button",
+      "aliases": [
+        "图标操作",
+        "Icon Button"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "fab",
+      "name": "悬浮操作按钮",
+      "en": "Floating Action Button",
+      "aliases": [
+        "FAB"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "fab"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "extended-fab",
+      "name": "扩展悬浮按钮",
+      "en": "Extended FAB",
+      "aliases": [
+        "带文字悬浮按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "fab"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "destructive-button",
+      "name": "危险操作按钮",
+      "en": "Destructive Button",
+      "aliases": [
+        "删除按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "loading-button",
+      "name": "加载按钮",
+      "en": "Loading Button",
+      "aliases": [
+        "提交中按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "disabled-button",
+      "name": "禁用按钮",
+      "en": "Disabled Button",
+      "aliases": [
+        "不可用按钮"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "toggle-button",
+      "name": "状态切换按钮",
+      "en": "Toggle Button",
+      "aliases": [
+        "收藏开关",
+        "Pressed Button"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "toolbar",
+      "name": "底部工具栏",
+      "en": "Toolbar",
+      "aliases": [
+        "编辑工具栏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "text-field",
+      "name": "单行输入框",
+      "en": "Text Field",
+      "aliases": [
+        "文本输入",
+        "Text Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "outlined-field",
+      "name": "描边输入框",
+      "en": "Outlined Text Field",
+      "aliases": [
+        "边框输入",
+        "Outlined Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "filled-field",
+      "name": "填充输入框",
+      "en": "Filled Text Field",
+      "aliases": [
+        "底色输入",
+        "Filled Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "textarea",
+      "name": "多行输入框",
+      "en": "Multiline Text Field",
+      "aliases": [
+        "Textarea",
+        "评论框"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "search-field",
+      "name": "搜索框",
+      "en": "Search Field",
+      "aliases": [
+        "Search Bar",
+        "搜索栏",
+        "Search Box"
+      ],
+      "addedAliases": [
+        "Search Box"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "password-field",
+      "name": "密码输入框",
+      "en": "Password Field",
+      "aliases": [
+        "密码框",
+        "Password Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "phone-field",
+      "name": "手机号输入",
+      "en": "Phone Number Field",
+      "aliases": [
+        "电话输入",
+        "Tel Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "otp-input",
+      "name": "验证码输入",
+      "en": "One-time Code Input",
+      "aliases": [
+        "OTP",
+        "验证码",
+        "OTP Input"
+      ],
+      "addedAliases": [
+        "OTP Input"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "otp",
+        "mfa"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "input-error",
+      "name": "表单错误提示",
+      "en": "Field Validation",
+      "aliases": [
+        "校验提示",
+        "Inline Error"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "inline-edit",
+      "name": "行内编辑",
+      "en": "Inline Edit",
+      "aliases": [
+        "就地编辑"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "mention-input",
+      "name": "提及输入",
+      "en": "Mention Input",
+      "aliases": [
+        "@ 输入",
+        "Mentions"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "rich-text-editor",
+      "name": "轻量富文本编辑",
+      "en": "Mobile Rich Text Editor",
+      "aliases": [
+        "格式编辑器",
+        "RTE",
+        "Rich Text Editor"
+      ],
+      "addedAliases": [
+        "RTE",
+        "Rich Text Editor"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "rte",
+        "wysiwyg"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "currency-input",
+      "name": "金额输入",
+      "en": "Currency Input",
+      "aliases": [
+        "预算输入",
+        "Money Field"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "color-picker",
+      "name": "色板选择器",
+      "en": "Color Picker",
+      "aliases": [
+        "颜色选择",
+        "Swatch Picker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "checkbox",
+      "name": "复选框",
+      "en": "Checkbox",
+      "aliases": [
+        "多选框",
+        "Tick Box"
+      ],
+      "addedAliases": [
+        "Tick Box"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "radio-group",
+      "name": "单选组",
+      "en": "Radio Group",
+      "aliases": [
+        "单选按钮",
+        "Radio Buttons"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "switch",
+      "name": "开关",
+      "en": "Switch",
+      "aliases": [
+        "Toggle Switch"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "checklist",
+      "name": "多选列表",
+      "en": "Multiple Selection List",
+      "aliases": [
+        "勾选列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "picker-wheel",
+      "name": "滚轮选择器",
+      "en": "Wheel Picker",
+      "aliases": [
+        "滚筒选择",
+        "Picker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "bottom-picker",
+      "name": "底部单选面板",
+      "en": "Selection Sheet",
+      "aliases": [
+        "底部选择器"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "searchable-picker",
+      "name": "可搜索选择器",
+      "en": "Searchable Picker",
+      "aliases": [
+        "搜索选择"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "cascading-picker",
+      "name": "级联选择器",
+      "en": "Cascading Picker",
+      "aliases": [
+        "省市区选择"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "filter-chips",
+      "name": "筛选标签",
+      "en": "Filter Chips",
+      "aliases": [
+        "筛选芯片",
+        "Filter Chip"
+      ],
+      "addedAliases": [
+        "Filter Chip"
+      ],
+      "removedAliases": [
+        "Choice Chips"
+      ],
+      "relatedDefinitions": [
+        "choice-chip"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "removable-chip",
+      "name": "可移除标签",
+      "en": "Removable Chip",
+      "aliases": [
+        "输入标签",
+        "Token",
+        "Input Chip"
+      ],
+      "addedAliases": [
+        "Input Chip"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "slider",
+      "name": "连续滑块",
+      "en": "Continuous Slider",
+      "aliases": [
+        "数值滑块",
+        "Range Input"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "range-slider",
+      "name": "范围滑块",
+      "en": "Range Slider",
+      "aliases": [
+        "双端滑块",
+        "RangeSlider"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "stepped-slider",
+      "name": "分档滑块",
+      "en": "Discrete Slider",
+      "aliases": [
+        "步进滑块"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "numeric-stepper",
+      "name": "数量步进器",
+      "en": "Numeric Stepper",
+      "aliases": [
+        "加减器",
+        "Spinbutton",
+        "Stepper"
+      ],
+      "addedAliases": [
+        "Stepper"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "stepper"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "vertical-slider",
+      "name": "竖向滑块",
+      "en": "Vertical Slider",
+      "aliases": [
+        "垂直调节"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "date-picker",
+      "name": "日期选择器",
+      "en": "Date Picker",
+      "aliases": [
+        "选日期"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "date-range",
+      "name": "日期范围选择",
+      "en": "Date Range Picker",
+      "aliases": [
+        "入住离店日期"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "time-picker",
+      "name": "时间选择器",
+      "en": "Time Picker",
+      "aliases": [
+        "选时间"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "datetime-picker",
+      "name": "日期时间选择",
+      "en": "Date and Time Picker",
+      "aliases": [
+        "DateTime Picker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "month-picker",
+      "name": "月份选择器",
+      "en": "Month Picker",
+      "aliases": [
+        "选年月"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "duration-picker",
+      "name": "时长选择器",
+      "en": "Duration Picker",
+      "aliases": [
+        "倒计时时长"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "appointment-slots",
+      "name": "可预约时段",
+      "en": "Time Slot Picker",
+      "aliases": [
+        "时间段选择"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "photo-picker",
+      "name": "照片选择器",
+      "en": "Photo Picker",
+      "aliases": [
+        "相册选择",
+        "Photo Picker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "camera-capture",
+      "name": "相机拍摄",
+      "en": "Camera Capture",
+      "aliases": [
+        "拍照入口"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "image-upload",
+      "name": "图片上传队列",
+      "en": "Image Upload Queue",
+      "aliases": [
+        "上传列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "image-crop",
+      "name": "图片裁剪",
+      "en": "Image Cropper",
+      "aliases": [
+        "头像裁剪"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "file-picker",
+      "name": "文件选择器",
+      "en": "Document Picker",
+      "aliases": [
+        "文件上传",
+        "File Picker"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "voice-recording",
+      "name": "语音录制",
+      "en": "Voice Recording",
+      "aliases": [
+        "按住说话"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "qr-scanner",
+      "name": "扫码器",
+      "en": "QR Scanner",
+      "aliases": [
+        "扫一扫",
+        "QR Code Scanner"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "qr"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "rating",
+      "name": "星级评分",
+      "en": "Rating Control",
+      "aliases": [
+        "Star Rating",
+        "评价"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "tap",
+      "name": "轻点与按下态",
+      "en": "Tap and Pressed State",
+      "aliases": [
+        "点按"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "long-press",
+      "name": "长按",
+      "en": "Long Press",
+      "aliases": [
+        "按住"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "swipe-dismiss",
+      "name": "滑动关闭",
+      "en": "Swipe to Dismiss",
+      "aliases": [
+        "滑掉",
+        "划走"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "pull-refresh",
+      "name": "下拉刷新",
+      "en": "Pull to Refresh",
+      "aliases": [
+        "下拉更新"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "drag-reorder",
+      "name": "拖动排序",
+      "en": "Drag to Reorder",
+      "aliases": [
+        "拖拽手柄"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "pinch-zoom",
+      "name": "双指缩放",
+      "en": "Pinch to Zoom",
+      "aliases": [
+        "捏合缩放"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "double-tap",
+      "name": "双击缩放",
+      "en": "Double-tap to Zoom",
+      "aliases": [
+        "双击"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "edge-back",
+      "name": "边缘返回",
+      "en": "Edge Back / System Back",
+      "aliases": [
+        "侧滑返回"
+      ],
+      "addedAliases": [],
+      "removedAliases": [
+        "Predictive Back"
+      ],
+      "relatedDefinitions": [
+        "predictive-back"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "modal-sheet",
+      "name": "模态底部面板",
+      "en": "Modal Bottom Sheet",
+      "aliases": [
+        "底部弹层",
+        "半屏面板",
+        "Bottom Sheet"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "resizable-sheet",
+      "name": "可调高度面板",
+      "en": "Sheet with Detents",
+      "aliases": [
+        "分档面板",
+        "半屏全屏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "standard-sheet",
+      "name": "非模态底部面板",
+      "en": "Standard Bottom Sheet",
+      "aliases": [
+        "常驻底部面板"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "full-screen-modal",
+      "name": "全屏模态页",
+      "en": "Full-screen Modal",
+      "aliases": [
+        "全屏编辑页",
+        "Full-screen Dialog"
+      ],
+      "addedAliases": [
+        "Full-screen Dialog"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "alert-dialog",
+      "name": "警告确认框",
+      "en": "Alert Dialog",
+      "aliases": [
+        "确认弹窗",
+        "Alert"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "information-dialog",
+      "name": "信息对话框",
+      "en": "Dialog",
+      "aliases": [
+        "居中弹窗"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "popover",
+      "name": "锚定气泡",
+      "en": "Popover",
+      "aliases": [
+        "气泡卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "lightbox",
+      "name": "全屏图片查看",
+      "en": "Image Viewer",
+      "aliases": [
+        "灯箱",
+        "Lightbox"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "popup-notice",
+      "name": "活动弹窗",
+      "en": "Promotional Modal",
+      "aliases": [
+        "运营弹窗"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "unsaved-changes",
+      "name": "未保存确认",
+      "en": "Unsaved Changes Dialog",
+      "aliases": [
+        "离开确认"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "badge",
+      "name": "数字角标",
+      "en": "Badge",
+      "aliases": [
+        "未读数",
+        "角标",
+        "Badge"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "status-tag",
+      "name": "状态标签",
+      "en": "Status Tag",
+      "aliases": [
+        "类别标签",
+        "Tag"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "toast",
+      "name": "轻提示",
+      "en": "Toast",
+      "aliases": [
+        "短暂提示",
+        "Toast"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "snackbar",
+      "name": "可操作提示条",
+      "en": "Snackbar",
+      "aliases": [
+        "撤销提示"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "inline-message",
+      "name": "行内提示",
+      "en": "Inline Message",
+      "aliases": [
+        "就地说明"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "banner",
+      "name": "页内横幅",
+      "en": "In-app Banner",
+      "aliases": [
+        "提示横幅",
+        "Banner"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "success-feedback",
+      "name": "完成反馈",
+      "en": "Success Feedback",
+      "aliases": [
+        "成功提示"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "notification-card",
+      "name": "站内通知卡片",
+      "en": "In-app Notification Card",
+      "aliases": [
+        "消息卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "haptic-feedback",
+      "name": "触觉反馈",
+      "en": "Haptic Feedback",
+      "aliases": [
+        "振动反馈",
+        "触感"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "spinner",
+      "name": "不确定加载",
+      "en": "Activity Indicator",
+      "aliases": [
+        "Spinner",
+        "转圈"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "skeleton",
+      "name": "骨架屏",
+      "en": "Skeleton Screen",
+      "aliases": [
+        "占位骨架",
+        "Skeleton"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "shimmer",
+      "name": "微光骨架",
+      "en": "Shimmer Skeleton",
+      "aliases": [
+        "扫光加载"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "linear-progress",
+      "name": "线性进度条",
+      "en": "Linear Progress Indicator",
+      "aliases": [
+        "进度条",
+        "Progress Bar"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "circular-progress",
+      "name": "环形进度",
+      "en": "Circular Progress",
+      "aliases": [
+        "进度环",
+        "Progress Ring"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "load-more",
+      "name": "加载更多",
+      "en": "Load More",
+      "aliases": [
+        "分页加载"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "cancelable-task",
+      "name": "可取消任务",
+      "en": "Cancelable Task",
+      "aliases": [
+        "取消上传"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "empty-state",
+      "name": "首次空状态",
+      "en": "Empty State",
+      "aliases": [
+        "无内容"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "no-results",
+      "name": "搜索无结果",
+      "en": "No Results",
+      "aliases": [
+        "搜不到"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "network-error",
+      "name": "网络错误",
+      "en": "Network Error",
+      "aliases": [
+        "断网",
+        "请求失败"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "offline-state",
+      "name": "离线状态",
+      "en": "Offline State",
+      "aliases": [
+        "离线缓存"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "permission-denied",
+      "name": "权限未开启",
+      "en": "Permission Denied",
+      "aliases": [
+        "授权拒绝"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "session-expired",
+      "name": "登录已过期",
+      "en": "Session Expired",
+      "aliases": [
+        "重新登录"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "unavailable-content",
+      "name": "内容不可用",
+      "en": "Content Unavailable",
+      "aliases": [
+        "已下架",
+        "不存在"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "vertical-feed",
+      "name": "纵向信息流",
+      "en": "Vertical Feed",
+      "aliases": [
+        "内容流",
+        "Feed"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "ugc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "horizontal-carousel",
+      "name": "横向轮播",
+      "en": "Carousel",
+      "aliases": [
+        "轮播卡片",
+        "Carousel"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "masonry",
+      "name": "双列瀑布流",
+      "en": "Masonry Feed",
+      "aliases": [
+        "瀑布流",
+        "Masonry"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "stories",
+      "name": "限时动态条",
+      "en": "Stories Tray",
+      "aliases": [
+        "故事栏",
+        "动态头像"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "full-screen-feed",
+      "name": "全屏翻页流",
+      "en": "Full-screen Pager Feed",
+      "aliases": [
+        "短视频流"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "fyp"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "infinite-scroll",
+      "name": "无限滚动",
+      "en": "Infinite Scroll",
+      "aliases": [
+        "滚动续载"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "sticky-filters",
+      "name": "吸顶筛选栏",
+      "en": "Sticky Filter Bar",
+      "aliases": [
+        "固定筛选"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "metric-summary",
+      "name": "数据摘要卡",
+      "en": "Metric Summary",
+      "aliases": [
+        "指标卡",
+        "Stat Card"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "trend-chart",
+      "name": "趋势折线图",
+      "en": "Line Chart",
+      "aliases": [
+        "趋势图",
+        "Line Graph"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "bar-chart",
+      "name": "柱状图",
+      "en": "Bar Chart",
+      "aliases": [
+        "对比图"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "timeline",
+      "name": "动态时间线",
+      "en": "Activity Timeline",
+      "aliases": [
+        "活动记录",
+        "Timeline"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "calendar-agenda",
+      "name": "日历与日程",
+      "en": "Calendar Agenda",
+      "aliases": [
+        "日历视图"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "key-value",
+      "name": "详情信息组",
+      "en": "Key-value Details",
+      "aliases": [
+        "描述列表"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "comparison",
+      "name": "横向对照表",
+      "en": "Comparison Table",
+      "aliases": [
+        "方案对比"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "product-card",
+      "name": "商品卡片",
+      "en": "Product Card",
+      "aliases": [
+        "价格卡片"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "pdp",
+        "atc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "sku-picker",
+      "name": "规格选择",
+      "en": "Product Variant Picker",
+      "aliases": [
+        "SKU 选择",
+        "SKU Picker",
+        "Variant Selector"
+      ],
+      "addedAliases": [
+        "SKU Picker",
+        "Variant Selector"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sku"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "quantity-selector",
+      "name": "购买数量",
+      "en": "Quantity Selector",
+      "aliases": [
+        "购买加减器"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "cart-row",
+      "name": "购物车条目",
+      "en": "Cart Item",
+      "aliases": [
+        "购物车行"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sku"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "checkout-bar",
+      "name": "结算操作栏",
+      "en": "Checkout Bar",
+      "aliases": [
+        "底部结算栏"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "address-card",
+      "name": "地址选择卡",
+      "en": "Address Card",
+      "aliases": [
+        "收货地址"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "postal"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "coupon-picker",
+      "name": "优惠券选择",
+      "en": "Coupon Picker",
+      "aliases": [
+        "优惠选择"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "image-gallery",
+      "name": "图片网格",
+      "en": "Image Gallery",
+      "aliases": [
+        "九宫格",
+        "相册网格",
+        "Gallery"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "image-viewer",
+      "name": "图片缩放查看",
+      "en": "Zoomable Image Viewer",
+      "aliases": [
+        "大图查看"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "video-player",
+      "name": "视频播放器",
+      "en": "Video Player",
+      "aliases": [
+        "播放控件"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "audio-player",
+      "name": "音频迷你播放器",
+      "en": "Mini Audio Player",
+      "aliases": [
+        "底部播放器"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "comment-thread",
+      "name": "评论与回复",
+      "en": "Comment Thread",
+      "aliases": [
+        "评论列表",
+        "Comments"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "ugc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "expandable-text",
+      "name": "长文折叠",
+      "en": "Expandable Text",
+      "aliases": [
+        "全文",
+        "收起",
+        "Read More"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "permission-request",
+      "name": "权限请求流程",
+      "en": "Permission Request Flow",
+      "aliases": [
+        "系统授权"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "location-picker",
+      "name": "位置选择",
+      "en": "Location Picker",
+      "aliases": [
+        "选地点",
+        "地图选点"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "poi",
+        "gps"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "push-opt-in",
+      "name": "通知订阅引导",
+      "en": "Notification Opt-in",
+      "aliases": [
+        "开启推送"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "push"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "biometric",
+      "name": "生物识别验证",
+      "en": "Biometric Authentication",
+      "aliases": [
+        "Face ID",
+        "指纹验证"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "mfa"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "system-share",
+      "name": "系统分享流程",
+      "en": "System Sharing",
+      "aliases": [
+        "跨应用分享"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "app-link-return",
+      "name": "外部应用返回",
+      "en": "External App Handoff",
+      "aliases": [
+        "跳转外部应用"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "universal-links",
+        "app-links",
+        "webhook"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "keyboard-avoidance",
+      "name": "键盘避让",
+      "en": "Keyboard Avoidance",
+      "aliases": [
+        "键盘顶起"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "ime"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "pull-to-sync",
+      "name": "前后台同步",
+      "en": "Foreground Refresh",
+      "aliases": [
+        "回到前台更新"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "local-draft",
+      "name": "本地草稿",
+      "en": "Local Draft",
+      "aliases": [
+        "自动保存",
+        "Autosave"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "draft"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "chat-composer",
+      "name": "聊天输入栏",
+      "en": "Chat Composer",
+      "aliases": [
+        "消息输入框",
+        "Composer"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "message-bubble",
+      "name": "消息气泡",
+      "en": "Message Bubble",
+      "aliases": [
+        "聊天气泡",
+        "Chat Bubble"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "streaming-message",
+      "name": "流式回答",
+      "en": "Streaming Response",
+      "aliases": [
+        "逐字输出"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sse"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "typing-indicator",
+      "name": "正在回应",
+      "en": "Typing Indicator",
+      "aliases": [
+        "思考中"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "suggestion-chips",
+      "name": "建议问题",
+      "en": "Suggestion Chips",
+      "aliases": [
+        "快捷提问"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "regenerate",
+      "name": "重新生成",
+      "en": "Regenerate Response",
+      "aliases": [
+        "重试回答"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "action-confirmation",
+      "name": "AI 操作确认",
+      "en": "AI Action Confirmation",
+      "aliases": [
+        "执行确认卡"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "conversation-list",
+      "name": "历史对话列表",
+      "en": "Conversation List",
+      "aliases": [
+        "会话列表",
+        "Thread List"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "tool-call-card",
+      "name": "工具执行状态卡",
+      "en": "Tool Call Card",
+      "aliases": [
+        "工具调用卡"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "citation-chip",
+      "name": "来源引用标记",
+      "en": "Citation Chip",
+      "aliases": [
+        "引用芯片",
+        "Source Chip"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "touch-target",
+      "name": "触摸目标",
+      "en": "Touch Target",
+      "aliases": [
+        "可点击区域",
+        "Hit Area"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "a11y"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "dynamic-text",
+      "name": "动态字体",
+      "en": "Dynamic Type / Font Scaling",
+      "aliases": [
+        "大字模式",
+        "Dynamic Type"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "a11y"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "screen-reader",
+      "name": "读屏语义",
+      "en": "Screen Reader Semantics",
+      "aliases": [
+        "VoiceOver",
+        "TalkBack"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "a11y"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "focus-order",
+      "name": "焦点顺序",
+      "en": "Focus Order",
+      "aliases": [
+        "焦点管理"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "non-color-state",
+      "name": "非颜色状态线索",
+      "en": "Non-color State Cues",
+      "aliases": [
+        "不只靠颜色"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "reduced-motion",
+      "name": "减少动态效果",
+      "en": "Reduced Motion",
+      "aliases": [
+        "减少动画"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "responsive-window",
+      "name": "窗口自适应",
+      "en": "Adaptive Layout",
+      "aliases": [
+        "响应式布局"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "i18n",
+        "rtl"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "landscape",
+      "name": "横屏布局",
+      "en": "Landscape Layout",
+      "aliases": [
+        "旋转适配"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "dark-mode",
+      "name": "深色模式",
+      "en": "Dark Mode",
+      "aliases": [
+        "暗色主题",
+        "Dark Theme"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "edge-to-edge",
+      "name": "延伸到屏幕边缘",
+      "en": "Edge-to-edge Layout",
+      "aliases": [
+        "沉浸式布局"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "text-overflow",
+      "name": "长文本适配",
+      "en": "Text Overflow Handling",
+      "aliases": [
+        "多语言适配"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "i18n",
+        "l10n",
+        "rtl"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "state-restoration",
+      "name": "状态恢复",
+      "en": "State Restoration",
+      "aliases": [
+        "页面恢复"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "home-page",
+      "name": "发现与首页",
+      "en": "Home / Discovery Screen",
+      "aliases": [
+        "发现页",
+        "APP 首页",
+        "Home"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "login-page",
+      "name": "登录与注册页",
+      "en": "Authentication Screen",
+      "aliases": [
+        "登录页",
+        "注册流程",
+        "验证码登录",
+        "Sign in",
+        "Sign up",
+        "Login"
+      ],
+      "addedAliases": [
+        "Sign in",
+        "Sign up"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sso",
+        "mfa",
+        "oauth",
+        "oidc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "search-page",
+      "name": "搜索与结果页",
+      "en": "Search and Results Screen",
+      "aliases": [
+        "搜索页",
+        "搜索结果页"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "srp"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "filter-page",
+      "name": "筛选页",
+      "en": "Filter Screen",
+      "aliases": [
+        "独立筛选页",
+        "条件筛选"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "plp"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "product-detail-page",
+      "name": "商品详情页",
+      "en": "Product Detail Screen",
+      "aliases": [
+        "商品页",
+        "产品详情",
+        "PDP",
+        "Product Detail Page"
+      ],
+      "addedAliases": [
+        "PDP",
+        "Product Detail Page"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "pdp",
+        "sku",
+        "atc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "article",
+      "name": "内容阅读详情页",
+      "en": "Content Detail Screen",
+      "aliases": [
+        "文章页",
+        "图文详情",
+        "内容详情"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "publish-page",
+      "name": "发布与编辑页",
+      "en": "Create / Edit Screen",
+      "aliases": [
+        "发布页",
+        "编辑页",
+        "内容创作"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "ugc",
+        "draft"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "favorites-page",
+      "name": "收藏页",
+      "en": "Saved Items Screen",
+      "aliases": [
+        "收藏列表",
+        "稍后看",
+        "Saved"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "message-list-page",
+      "name": "消息列表页",
+      "en": "Inbox Screen",
+      "aliases": [
+        "通知中心",
+        "会话列表",
+        "Inbox"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "dm",
+        "push"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "message-detail-page",
+      "name": "消息详情页",
+      "en": "Conversation Screen",
+      "aliases": [
+        "会话页",
+        "聊天详情"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "dm"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "profile-page",
+      "name": "个人中心",
+      "en": "Profile Screen",
+      "aliases": [
+        "我的",
+        "账户首页",
+        "My Account"
+      ],
+      "addedAliases": [
+        "My Account"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "settings-page",
+      "name": "账户与隐私设置",
+      "en": "Account and Privacy Settings",
+      "aliases": [
+        "设置页",
+        "隐私设置",
+        "Settings"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sign-out"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "help-page",
+      "name": "帮助与客服页",
+      "en": "Help and Support Screen",
+      "aliases": [
+        "帮助中心",
+        "联系客服",
+        "Help Center"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "faq"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "cart-page",
+      "name": "购物车页",
+      "en": "Cart Screen",
+      "aliases": [
+        "购物袋",
+        "购物车列表",
+        "Basket",
+        "Shopping Bag",
+        "Shopping Cart"
+      ],
+      "addedAliases": [
+        "Basket",
+        "Shopping Bag"
+      ],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "atc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "order-list-page",
+      "name": "订单列表页",
+      "en": "Order List Screen",
+      "aliases": [
+        "我的订单",
+        "订单页",
+        "Orders"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "order-detail-page",
+      "name": "订单详情页",
+      "en": "Order Detail Screen",
+      "aliases": [
+        "订单明细",
+        "订单状态页",
+        "Order Details"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "auth-capture"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "checkout-page",
+      "name": "结算确认页",
+      "en": "Checkout / Order Review Screen",
+      "aliases": [
+        "Checkout",
+        "订单确认页",
+        "结算页"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "iap",
+        "atc"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "cashier-page",
+      "name": "收银台",
+      "en": "Payment Screen",
+      "aliases": [
+        "收银台页",
+        "支付方式页",
+        "Payment"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "3ds",
+        "cvc",
+        "sca",
+        "auth-capture"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "payment-result",
+      "name": "支付结果页",
+      "en": "Payment Result Screen",
+      "aliases": [
+        "支付状态页",
+        "付款结果",
+        "Payment Status"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "pending",
+        "webhook"
+      ],
+      "status": "pinpoint update"
+    },
+    {
+      "id": "push-navigation",
+      "name": "进入详情与返回",
+      "en": "Push Navigation and Back",
+      "aliases": [
+        "Push",
+        "页面入栈",
+        "返回栈"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "modal-navigation",
+      "name": "模态呈现与关闭",
+      "en": "Modal Presentation and Dismissal",
+      "aliases": [
+        "模态跳转",
+        "关闭临时任务"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "replace-navigation",
+      "name": "替换当前页面",
+      "en": "Replace Navigation",
+      "aliases": [
+        "Replace",
+        "替换路由"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [],
+      "status": "reviewed; retained existing names"
+    },
+    {
+      "id": "reset-navigation",
+      "name": "重置页面历史",
+      "en": "Reset Navigation",
+      "aliases": [
+        "Reset Stack",
+        "清空返回栈"
+      ],
+      "addedAliases": [],
+      "removedAliases": [],
+      "relatedDefinitions": [
+        "sign-out"
+      ],
+      "status": "pinpoint update"
+    }
+  ],
+  "flows": [
+    {
+      "id": "identity",
+      "name": "注册与登录",
+      "workingTerms": [
+        [
+          "otp",
+          "otp-input"
+        ],
+        [
+          "sso",
+          "login-page"
+        ],
+        [
+          "mfa",
+          "login-page"
+        ],
+        [
+          "oauth",
+          "login-page"
+        ],
+        [
+          "oidc",
+          "login-page"
+        ]
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "发现、搜索、详情与收藏",
+      "workingTerms": [
+        [
+          "poi",
+          "location-picker"
+        ],
+        [
+          "srp",
+          "search-page"
+        ],
+        [
+          "plp",
+          "two-column-grid"
+        ],
+        [
+          "pdp",
+          "product-detail-page"
+        ]
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "发布与编辑",
+      "workingTerms": [
+        [
+          "ugc",
+          "publish-page"
+        ],
+        [
+          "rte",
+          "rich-text-editor"
+        ],
+        [
+          "draft",
+          "local-draft"
+        ]
+      ]
+    },
+    {
+      "id": "commerce",
+      "name": "购物车到支付结果",
+      "workingTerms": [
+        [
+          "pdp",
+          "product-detail-page"
+        ],
+        [
+          "sku",
+          "sku-picker"
+        ],
+        [
+          "atc",
+          "product-detail-page"
+        ],
+        [
+          "3ds",
+          "cashier-page"
+        ],
+        [
+          "iap",
+          "checkout-page"
+        ],
+        [
+          "paywall",
+          "membership-card"
+        ]
+      ]
+    },
+    {
+      "id": "orders",
+      "name": "订单管理",
+      "workingTerms": [
+        [
+          "eta",
+          "order-tracker"
+        ],
+        [
+          "pending",
+          "payment-result"
+        ],
+        [
+          "webhook",
+          "payment-result"
+        ]
+      ]
+    },
+    {
+      "id": "messages",
+      "name": "消息处理",
+      "workingTerms": [
+        [
+          "dm",
+          "message-detail-page"
+        ],
+        [
+          "push",
+          "push-opt-in"
+        ]
+      ]
+    },
+    {
+      "id": "permission-recovery",
+      "name": "权限拒绝与恢复",
+      "workingTerms": [
+        [
+          "poi",
+          "location-picker"
+        ],
+        [
+          "gps",
+          "location-picker"
+        ]
+      ]
+    },
+    {
+      "id": "account-support",
+      "name": "账户、设置与求助",
+      "workingTerms": [
+        [
+          "faq",
+          "help-page"
+        ],
+        [
+          "sign-out",
+          "settings-page"
+        ]
+      ]
+    }
+  ],
+  "definitions": {
+    "poi": {
+      "label": "POI",
+      "fullName": "Point of Interest",
+      "meaning": "兴趣点／地点对象，例如一家店、酒店或景点，通常带名称、位置与标识。它是被搜索、展示和选择的数据，不是“位置选择器”这个控件的别名。",
+      "source": "Google Maps",
+      "url": "https://developers.google.com/maps/documentation/android-sdk/poi",
+      "aliases": [
+        "兴趣点",
+        "地点对象"
+      ]
+    },
+    "gps": {
+      "label": "GPS",
+      "fullName": "Global Positioning System",
+      "meaning": "卫星定位系统。设备获取的位置与用户最终选定的地点是两件事；搜索 POI、手动选点也不等于必须使用 GPS。",
+      "source": "GPS.gov",
+      "url": "https://www.gps.gov/gps",
+      "aliases": [
+        "卫星定位"
+      ]
+    },
+    "3ds": {
+      "label": "3DS",
+      "fullName": "EMV 3-D Secure",
+      "meaning": "银行卡持卡人身份验证流程，可能无感通过（Frictionless），也可能要求补充验证（Challenge）。身份验证通过后，仍需分别处理支付授权、收款和最终支付结果。",
+      "source": "EMVCo",
+      "url": "https://www.emvco.com/dynamic/emv-3-d-secure-whitepaper-v2/introduction/",
+      "aliases": [
+        "3-D Secure",
+        "3D Secure",
+        "3DS2",
+        "3DS 2",
+        "银行卡身份验证"
+      ]
+    },
+    "cvc": {
+      "label": "CVV / CVC",
+      "fullName": "Card Verification Value / Card Verification Code",
+      "meaning": "银行卡安全码的常见叫法，具体命名因卡组织而异。它不是短信 OTP，也不等同于 3DS 身份验证。",
+      "source": "Stripe",
+      "url": "https://stripe.com/resources/more/payment-html-forms",
+      "aliases": [
+        "CVV",
+        "CVC",
+        "CSC",
+        "银行卡安全码"
+      ]
+    },
+    "sca": {
+      "label": "SCA",
+      "fullName": "Strong Customer Authentication",
+      "meaning": "支付中的强客户认证要求。3DS 是银行卡场景中常见的支持方式之一；SCA 是认证要求，不是另一种支付方式，适用范围需按交易与地区判断。",
+      "source": "Stripe",
+      "url": "https://docs.stripe.com/strong-customer-authentication",
+      "aliases": [
+        "强客户认证"
+      ]
+    },
+    "auth-capture": {
+      "label": "Authorization / Capture",
+      "fullName": "Payment Authorization and Capture",
+      "meaning": "Authorization 指支付授权／预授权；Capture 指对已授权款项发起收取。它们与 3DS 的持卡人身份验证属于不同节点，不能只写一个“Auth 成功”就当作全部完成。",
+      "source": "Stripe",
+      "url": "https://docs.stripe.com/payments/place-a-hold-on-a-payment-method",
+      "aliases": [
+        "Auth",
+        "Pre-auth",
+        "Capture",
+        "预授权",
+        "收款"
+      ]
+    },
+    "webhook": {
+      "label": "Webhook",
+      "fullName": "Server-to-server Event Notification",
+      "meaning": "服务端之间传递事件的通知方式。支付服务的事件通知、APP 页面回跳、用户看到成功界面是不同环节；最终状态需要由可信的服务端结果确认。",
+      "source": "Stripe",
+      "url": "https://docs.stripe.com/webhooks",
+      "aliases": [
+        "异步回调",
+        "事件通知",
+        "return_url",
+        "Return URL"
+      ]
+    },
+    "pending": {
+      "label": "Pending / Processing",
+      "fullName": "Payment Status Wording",
+      "meaning": "海外支付界面常见的“待确认／处理中”状态词。不同服务的状态机与命名会有差异，不能把这些词或一次 APP 回跳直接解释为付款成功。",
+      "source": "Adyen",
+      "url": "https://docs.adyen.com/online-payments/build-your-integration/payment-result-codes/",
+      "aliases": [
+        "Pending",
+        "Processing",
+        "待确认",
+        "处理中"
+      ]
+    },
+    "iap": {
+      "label": "IAP",
+      "fullName": "In-App Purchase",
+      "meaning": "应用内购买，常出现在数字内容、会员或订阅产品中；Apple StoreKit 与 Google Play Billing 有各自实现。不是每笔 APP 订单都属于这种平台内购。",
+      "source": "Apple",
+      "url": "https://developer.apple.com/in-app-purchase/",
+      "aliases": [
+        "In App Purchase",
+        "StoreKit",
+        "Play Billing",
+        "应用内购买",
+        "内购"
+      ]
+    },
+    "paywall": {
+      "label": "Paywall",
+      "fullName": "Subscription / Paid-access Offer",
+      "meaning": "付费墙／订阅引导页，用来说明权益、价格并引导解锁。它与展示已有身份的会员卡、选择支付方式的收银台承担不同任务。",
+      "source": "RevenueCat",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls",
+      "aliases": [
+        "付费墙",
+        "订阅页"
+      ]
+    },
+    "pdp": {
+      "label": "PDP",
+      "fullName": "Product Detail Page",
+      "meaning": "商品详情页的常见简称：围绕一个商品提供图片、规格、价格和购买动作。文章详情、订单详情不是 PDP。",
+      "source": "Shopify",
+      "url": "https://www.shopify.com/blog/what-is-pdp-in-ecommerce",
+      "aliases": [
+        "商品详情页"
+      ]
+    },
+    "plp": {
+      "label": "PLP",
+      "fullName": "Product Listing Page",
+      "meaning": "商品列表页的常见简称：把一组商品连同排序、筛选等组织起来。网格只是可能的组成部分，单个 Grid 控件不等于完整 PLP。",
+      "source": "Shopify",
+      "url": "https://www.shopify.com/blog/what-is-pdp-in-ecommerce",
+      "aliases": [
+        "商品列表页",
+        "Product List Page"
+      ]
+    },
+    "srp": {
+      "label": "SRP",
+      "fullName": "Search Results Page",
+      "meaning": "搜索结果页的常见简称，指提交查询后的结果展示。它不等同于尚未输入关键词的搜索入口，也不限定结果一定是商品。",
+      "source": "Algolia",
+      "url": "https://www.algolia.com/resources/asset/ebook-b2bsearchaudit/introduction-testing-search-effectiveness-in-b2b-ecommerce",
+      "aliases": [
+        "搜索结果页"
+      ]
+    },
+    "sku": {
+      "label": "SKU",
+      "fullName": "Stock Keeping Unit",
+      "meaning": "库存管理用的标识，常对应一个可售规格组合。SKU、颜色／尺码选项与规格选择器是不同层次，不能只选了颜色就认为规格已完整。",
+      "source": "Shopify",
+      "url": "https://help.shopify.com/en/manual/products/details/sku",
+      "aliases": [
+        "库存单位",
+        "库存标识"
+      ]
+    },
+    "atc": {
+      "label": "ATC",
+      "fullName": "Add to Cart",
+      "meaning": "电商讨论中常用的“加入购物车”简称。ATC 是一个动作／事件，不代表已经创建订单、完成 Checkout 或付款。",
+      "source": "Shopify Community",
+      "url": "https://community.shopify.com/t/add-to-cart-button-opening-new-page-instead-of-drawer-cart/276098",
+      "aliases": [
+        "Add-to-Cart",
+        "加入购物车"
+      ]
+    },
+    "otp": {
+      "label": "OTP",
+      "fullName": "One-Time Password / One-Time Passcode",
+      "meaning": "一次性密码／验证码的常见叫法；OTP Input 指承载它的输入控件。验证码本身不等于完整的双因素认证，也不保证一定通过短信发送。",
+      "source": "Auth0",
+      "url": "https://auth0.com/docs/secure/multi-factor-authentication",
+      "aliases": [
+        "One Time Password",
+        "One Time Passcode",
+        "OTP Input",
+        "一次性验证码"
+      ]
+    },
+    "mfa": {
+      "label": "MFA / 2FA",
+      "fullName": "Multi-Factor / Two-Factor Authentication",
+      "meaning": "多因素／双因素认证，关键是因素类型的组合。两个页面、两次输入或出现一个 OTP 输入框，都不能单独证明已经采用了 MFA。",
+      "source": "Auth0",
+      "url": "https://auth0.com/docs/secure/multi-factor-authentication",
+      "aliases": [
+        "MFA",
+        "2FA",
+        "多因素认证",
+        "双因素认证"
+      ]
+    },
+    "sso": {
+      "label": "SSO",
+      "fullName": "Single Sign-On",
+      "meaning": "单点登录：多个应用或服务复用身份会话。一个“使用 Google 登录”的按钮并不能独自说明整个产品已经具备哪一种 SSO 会话与退出规则。",
+      "source": "Auth0",
+      "url": "https://auth0.com/docs/authenticate/single-sign-on",
+      "aliases": [
+        "Single Sign On",
+        "单点登录"
+      ]
+    },
+    "oauth": {
+      "label": "OAuth 2.0",
+      "fullName": "Authorization Framework",
+      "meaning": "授权框架，解决应用获准访问哪些资源。它不应直接当作“身份认证”的同义词；登录身份通常还涉及 OIDC 等协议。",
+      "source": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "aliases": [
+        "OAuth",
+        "OAuth2",
+        "OAuth 2",
+        "授权协议"
+      ]
+    },
+    "oidc": {
+      "label": "OIDC",
+      "fullName": "OpenID Connect",
+      "meaning": "建立在 OAuth 2.0 之上的身份层，用于表达用户身份与认证结果。OAuth、OIDC 和登录页 UI 不应混成同一个概念。",
+      "source": "OpenID Foundation",
+      "url": "https://openid.net/developers/how-connect-works/",
+      "aliases": [
+        "OpenID Connect",
+        "身份认证协议"
+      ]
+    },
+    "cta": {
+      "label": "CTA",
+      "fullName": "Call to Action",
+      "meaning": "引导用户完成下一步目标的行动入口，例如“加入购物车”或“开始预约”。CTA 可以由按钮或链接承载，不是某一种填充样式的专属名称。",
+      "source": "Shopify",
+      "url": "https://www.shopify.com/blog/what-is-pdp-in-ecommerce",
+      "aliases": [
+        "行动号召",
+        "主行动入口"
+      ]
+    },
+    "fab": {
+      "label": "FAB",
+      "fullName": "Floating Action Button",
+      "meaning": "悬浮操作按钮的标准简称；带文字的常称 Extended FAB。它承载一个突出动作，不应与底部主导航或任意悬浮工具条混淆。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/fab",
+      "aliases": [
+        "Extended FAB",
+        "悬浮操作按钮"
+      ]
+    },
+    "qr": {
+      "label": "QR Code",
+      "fullName": "QR = Quick Response",
+      "meaning": "二维码的常见英文叫法，QR 表达快速读取的命名理念。扫码器负责识别码中数据，后续打开链接、查验票券或发起付款是不同任务。",
+      "source": "DENSO WAVE",
+      "url": "https://www.qrcode.com/en/history/",
+      "aliases": [
+        "QR",
+        "Quick Response Code",
+        "二维码"
+      ]
+    },
+    "ime": {
+      "label": "IME",
+      "fullName": "Input Method Editor",
+      "meaning": "输入法编辑器，Android 文档中讨论软键盘及输入区域时经常使用。键盘避让处理它占用的空间，但键盘图片本身不是实际 IME。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/touch-and-input/creating-input-method",
+      "aliases": [
+        "输入法",
+        "软键盘"
+      ]
+    },
+    "universal-links": {
+      "label": "Universal Links",
+      "fullName": "iOS Universal Links",
+      "meaning": "iOS 的网站与 APP 关联机制：用经过关联的网页链接打开对应 APP 内容。它是 Deep Link 的一种实现方式，不能与自定义 URL Scheme 或所有页面跳转混为一谈。",
+      "source": "Apple",
+      "url": "https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app",
+      "aliases": [
+        "Universal Link",
+        "Universal Links",
+        "URL Scheme",
+        "深链接"
+      ]
+    },
+    "app-links": {
+      "label": "App Links",
+      "fullName": "Android App Links",
+      "meaning": "Android 通过网站关联验证的网页链接，可直达对应 APP 内容。它与 iOS Universal Links 的目标相近，平台配置与验证方式需要分别处理。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/training/app-links",
+      "aliases": [
+        "App Link",
+        "App Links",
+        "Verified Links",
+        "已验证链接"
+      ]
+    },
+    "i18n": {
+      "label": "i18n",
+      "fullName": "Internationalization",
+      "meaning": "国际化：让产品结构、文案、格式和布局具备适配多语言／地区的能力。18 表示 i 与 n 之间省略的字母数。",
+      "source": "W3C",
+      "url": "https://www.w3.org/International/questions/qa-i18n",
+      "aliases": [
+        "Internationalisation",
+        "国际化"
+      ]
+    },
+    "l10n": {
+      "label": "l10n",
+      "fullName": "Localization",
+      "meaning": "本地化：针对具体语言与地区调整产品，包括翻译、日期、货币、地址和文化习惯。10 表示 l 与 n 之间的字母数，本地化不只是换一批中文字符串。",
+      "source": "W3C",
+      "url": "https://www.w3.org/International/questions/qa-i18n",
+      "aliases": [
+        "Localisation",
+        "本地化"
+      ]
+    },
+    "rtl": {
+      "label": "RTL / LTR",
+      "fullName": "Right-to-left / Left-to-right",
+      "meaning": "从右向左／从左向右的书写方向，例如阿拉伯文常需 RTL 支持。相关适配涉及阅读与布局方向，不能只把一段文字右对齐。",
+      "source": "W3C",
+      "url": "https://www.w3.org/International/questions/qa-scripts",
+      "aliases": [
+        "RTL",
+        "LTR",
+        "Right to Left",
+        "Left to Right",
+        "双向排版"
+      ]
+    },
+    "a11y": {
+      "label": "a11y",
+      "fullName": "Accessibility",
+      "meaning": "无障碍的常用缩写，11 表示 a 与 y 之间的字母数。范围包含读屏、触摸目标、对比度、字体、焦点等，不是 Screen Reader 单个能力的别名。",
+      "source": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility",
+      "aliases": [
+        "Accessibility",
+        "无障碍"
+      ]
+    },
+    "faq": {
+      "label": "FAQ",
+      "fullName": "Frequently Asked Questions",
+      "meaning": "常见问题内容的集合。FAQ 可以用手风琴呈现，但 FAQ 指内容组织，Accordion 指展开收起的交互组件。",
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/faq",
+      "aliases": [
+        "常见问题"
+      ]
+    },
+    "ugc": {
+      "label": "UGC",
+      "fullName": "User-generated Content",
+      "meaning": "用户生成内容，例如用户发布的笔记、图片和评论。它说明内容来源，不是“发布页”或所有信息流的另一个名字。",
+      "source": "Google Play",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9876937?hl=en",
+      "aliases": [
+        "User Generated Content",
+        "用户生成内容"
+      ]
+    },
+    "dm": {
+      "label": "DM",
+      "fullName": "Direct Message",
+      "meaning": "私信，面向指定用户的私人消息，也可存在群组私聊。它与公开评论、系统通知和 AI 对话属于不同消息场景。",
+      "source": "TikTok",
+      "url": "https://support.tiktok.com/en/using-tiktok/messaging-and-notifications/direct-message-settings",
+      "aliases": [
+        "Direct Messaging",
+        "私信"
+      ]
+    },
+    "fyp": {
+      "label": "FYP",
+      "fullName": "For You Page",
+      "meaning": "用户与产品讨论中常见的“为你推荐”叫法，TikTok 官方也使用 For You feed。它强调推荐内容，普通的全屏上下翻页布局不会自动带来个性化推荐能力。",
+      "source": "TikTok Newsroom",
+      "url": "https://newsroom.tiktok.com/5-tips-for-tiktok-creators/?lang=en",
+      "aliases": [
+        "For You",
+        "For You Feed",
+        "推荐页"
+      ]
+    },
+    "ghost-button": {
+      "label": "Ghost Button",
+      "fullName": "Transparent / Ghost Button Variant",
+      "meaning": "在 Ant Design 等系统里，Ghost 通常强调透明底以及相应的文字／边框处理。Text Button 的无填充文字样式不能直接与它画等号，交接时应说明边框和背景。",
+      "source": "Ant Design",
+      "url": "https://ant.design/components/button/",
+      "aliases": [
+        "幽灵按钮"
+      ]
+    },
+    "choice-chip": {
+      "label": "Choice Chip",
+      "fullName": "Single-choice Chip in Flutter",
+      "meaning": "Flutter 中 ChoiceChip 表达一组内单选；本例的 Filter Chips 可多选筛选。具体命名应随组件库与选择规则说明，不能把 Choice Chips 当作所有筛选芯片的通用别名。",
+      "source": "Flutter",
+      "url": "https://api.flutter.dev/flutter/material/ChoiceChip-class.html",
+      "aliases": [
+        "Choice Chips",
+        "ChoiceChip",
+        "单选芯片"
+      ]
+    },
+    "predictive-back": {
+      "label": "Predictive Back",
+      "fullName": "Android Predictive Back Gesture",
+      "meaning": "Android 中让用户预览返回目标的系统手势体验。普通侧滑返回不自动包含这种预览；现有示例演示返回语义，并未模拟系统预测动画。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/guide/navigation/custom-back/predictive-back-gesture",
+      "aliases": [
+        "预测性返回"
+      ]
+    },
+    "hamburger": {
+      "label": "Hamburger Menu",
+      "fullName": "Three-line Navigation Trigger",
+      "meaning": "三横线导航入口的常见俗称，通常用于打开侧边导航。它描述常见入口形式，不表示所有 Drawer 必须使用这种图标。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/drawer",
+      "aliases": [
+        "汉堡菜单"
+      ]
+    },
+    "overflow-names": {
+      "label": "More / Overflow",
+      "fullName": "Kebab / Meatballs Menu Naming",
+      "meaning": "三点“更多”菜单的工作叫法；竖三点常被叫 Kebab，横三点常被叫 Meatballs。不同组件库命名并不完全统一，交接时说明图标方向和菜单动作更准确。",
+      "source": "Atomic",
+      "url": "https://documentation.atomic.io/guide/cards/overflow-menu",
+      "aliases": [
+        "Kebab",
+        "Kebab Menu",
+        "Meatballs",
+        "Meatballs Menu",
+        "更多菜单"
+      ]
+    },
+    "stepper": {
+      "label": "Stepper",
+      "fullName": "Numeric Stepper / Step Progress",
+      "meaning": "有的平台用 Stepper 指加减数量控件，有的设计系统用它指多步进度。交接时说明是在“调整一个数字”，还是“推进任务步骤”，不要只报缩写或名称。",
+      "source": "Apple HIG",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/steppers",
+      "aliases": [
+        "Spinbutton",
+        "步骤条",
+        "数字步进"
+      ]
+    },
+    "draft": {
+      "label": "Draft / Autosave",
+      "fullName": "Draft State and Automatic Saving",
+      "meaning": "Draft 是尚未发布的草稿状态，Autosave 是自动保存动作。自动保存之后仍可能只是草稿，也不自然意味着已云同步或已公开发布。",
+      "source": "RevenueCat",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls/creating-paywalls",
+      "aliases": [
+        "Draft",
+        "Autosave",
+        "草稿",
+        "自动保存"
+      ]
+    },
+    "sign-out": {
+      "label": "Sign out / Log out",
+      "fullName": "End the Current Login Session",
+      "meaning": "海外 APP 常见的退出登录叫法，表示结束会话。它不代表 Delete Account（删除／注销账户），返回历史和其他应用会话也需按产品规则处理。",
+      "source": "Auth0",
+      "url": "https://auth0.com/docs/authenticate/login/logout",
+      "aliases": [
+        "Sign Out",
+        "Signout",
+        "Log Out",
+        "Logout",
+        "Delete Account",
+        "退出登录"
+      ]
+    },
+    "rte": {
+      "label": "RTE",
+      "fullName": "Rich Text Editor",
+      "meaning": "富文本编辑器的常见简称，支持文字格式等编辑能力。轻量手机 RTE 与桌面文档编辑器的功能范围可以不同。",
+      "source": "TinyMCE",
+      "url": "https://www.tiny.cloud/blog/rich-text-editor/",
+      "aliases": [
+        "富文本编辑器"
+      ]
+    },
+    "wysiwyg": {
+      "label": "WYSIWYG",
+      "fullName": "What You See Is What You Get",
+      "meaning": "“所见即所得”的编辑体验：编辑时能看到格式效果。它描述编辑体验，不能只凭一个工具栏就判断输出和所有排版能力均已实现。",
+      "source": "TinyMCE",
+      "url": "https://www.tiny.cloud/blog/rich-text-editor/",
+      "aliases": [
+        "所见即所得"
+      ]
+    },
+    "postal": {
+      "label": "Postal code / ZIP Code",
+      "fullName": "Country-specific Postal Address Fields",
+      "meaning": "海外表单中的邮编叫法；美国常用 ZIP Code，其他地区也常见 Postal code 或 Postcode。国家与格式规则需要分开，不能把所有地区都限制成同一种五位数字。",
+      "source": "USPS",
+      "url": "https://faq.usps.com/s/article/ZIP-Code-The-Basics",
+      "aliases": [
+        "Postal Code",
+        "Postcode",
+        "ZIP",
+        "ZIP Code",
+        "邮编"
+      ]
+    },
+    "push": {
+      "label": "Push",
+      "fullName": "Push Notification",
+      "meaning": "系统推送通知的常见简称。它与站内 Inbox／未读列表不是同一通道，开启一个 APP 内偏好开关不代表已取得系统权限或已成功送达。",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/notifications",
+      "aliases": [
+        "Push Notification",
+        "推送"
+      ]
+    },
+    "sse": {
+      "label": "SSE",
+      "fullName": "Server-sent Events",
+      "meaning": "服务端向客户端持续发送事件的一种通信方式，可用于流式内容。SSE 是传输方式，不是“逐字动画”控件，也不能仅凭动画确认真实流式连接已接入。",
+      "source": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events",
+      "aliases": [
+        "Server Sent Events",
+        "流式传输"
+      ]
+    },
+    "eta": {
+      "label": "ETA",
+      "fullName": "Estimated Time of Arrival",
+      "meaning": "预计到达时间，常见于出行和订单追踪。预计值不代表已经到达、送达或完成履约，发生变化时需要明确更新。",
+      "source": "Google Maps",
+      "url": "https://developers.google.com/maps/documentation/mobility",
+      "aliases": [
+        "预计到达时间"
+      ]
+    }
+  }
+}

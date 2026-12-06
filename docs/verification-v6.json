@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-06",
+  "scope": {
+    "terms": 234,
+    "flows": 8,
+    "relatedDefinitions": 48
+  },
+  "changes": {
+    "aliasCardsChanged": 17,
+    "aliasesAdded": 21,
+    "misleadingAliasesRemoved": 3,
+    "annotatedCards": 53
+  },
+  "browser_regression": {
+    "checks": 545,
+    "passed": 545,
+    "failed": [],
+    "errors": [],
+    "terms": 234,
+    "categories": 29,
+    "lessons": 8
+  },
+  "terminology_browser": {
+    "checks": 313,
+    "passed": 313,
+    "failed": [],
+    "errors": [],
+    "definitions": 48,
+    "annotatedTerms": 53,
+    "flowLinks": 27
+  },
+  "responsive_alias_fit": {
+    "320": {
+      "passed": true,
+      "routes": [
+        {
+          "candidates": 12,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 3,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/start",
+          "singleCandidate": true,
+          "visible": 2
+        },
+        {
+          "candidates": 7,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/guide",
+          "singleCandidate": true,
+          "visible": 5
+        },
+        {
+          "candidates": 18,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/dialogue",
+          "singleCandidate": true,
+          "visible": 14
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/respond",
+          "singleCandidate": true,
+          "visible": 7
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/present",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 24,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/arrive",
+          "singleCandidate": true,
+          "visible": 12
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=PDP",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=RTE",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=3DS",
+          "singleCandidate": true,
+          "visible": 0
+        }
+      ],
+      "width": 320
+    },
+    "390": {
+      "passed": true,
+      "routes": [
+        {
+          "candidates": 12,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/",
+          "singleCandidate": true,
+          "visible": 11
+        },
+        {
+          "candidates": 3,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/start",
+          "singleCandidate": true,
+          "visible": 3
+        },
+        {
+          "candidates": 7,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/guide",
+          "singleCandidate": true,
+          "visible": 6
+        },
+        {
+          "candidates": 18,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/dialogue",
+          "singleCandidate": true,
+          "visible": 17
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/respond",
+          "singleCandidate": true,
+          "visible": 9
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/present",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 24,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/arrive",
+          "singleCandidate": true,
+          "visible": 19
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=PDP",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=RTE",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=3DS",
+          "singleCandidate": true,
+          "visible": 2
+        }
+      ],
+      "width": 390
+    },
+    "768": {
+      "passed": true,
+      "routes": [
+        {
+          "candidates": 12,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/",
+          "singleCandidate": true,
+          "visible": 11
+        },
+        {
+          "candidates": 3,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/start",
+          "singleCandidate": true,
+          "visible": 3
+        },
+        {
+          "candidates": 7,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/guide",
+          "singleCandidate": true,
+          "visible": 6
+        },
+        {
+          "candidates": 18,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/dialogue",
+          "singleCandidate": true,
+          "visible": 17
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/respond",
+          "singleCandidate": true,
+          "visible": 9
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/present",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 24,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/arrive",
+          "singleCandidate": true,
+          "visible": 19
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=PDP",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=RTE",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=3DS",
+          "singleCandidate": true,
+          "visible": 2
+        }
+      ],
+      "width": 768
+    },
+    "1280": {
+      "passed": true,
+      "routes": [
+        {
+          "candidates": 12,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/",
+          "singleCandidate": true,
+          "visible": 10
+        },
+        {
+          "candidates": 3,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/start",
+          "singleCandidate": true,
+          "visible": 3
+        },
+        {
+          "candidates": 7,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/guide",
+          "singleCandidate": true,
+          "visible": 6
+        },
+        {
+          "candidates": 18,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/dialogue",
+          "singleCandidate": true,
+          "visible": 17
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/respond",
+          "singleCandidate": true,
+          "visible": 9
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/present",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 24,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/arrive",
+          "singleCandidate": true,
+          "visible": 19
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=PDP",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=RTE",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=3DS",
+          "singleCandidate": true,
+          "visible": 2
+        }
+      ],
+      "width": 1280
+    },
+    "1440": {
+      "passed": true,
+      "routes": [
+        {
+          "candidates": 12,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/",
+          "singleCandidate": true,
+          "visible": 10
+        },
+        {
+          "candidates": 3,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/start",
+          "singleCandidate": true,
+          "visible": 3
+        },
+        {
+          "candidates": 7,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/guide",
+          "singleCandidate": true,
+          "visible": 6
+        },
+        {
+          "candidates": 18,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/dialogue",
+          "singleCandidate": true,
+          "visible": 17
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/respond",
+          "singleCandidate": true,
+          "visible": 9
+        },
+        {
+          "candidates": 9,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/present",
+          "singleCandidate": true,
+          "visible": 8
+        },
+        {
+          "candidates": 24,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/stage/arrive",
+          "singleCandidate": true,
+          "visible": 19
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=PDP",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=RTE",
+          "singleCandidate": true,
+          "visible": 1
+        },
+        {
+          "candidates": 2,
+          "cardHeightIncreased": [],
+          "oneLine": true,
+          "pageOverflow": false,
+          "path": "/lexicon?q=3DS",
+          "singleCandidate": true,
+          "visible": 2
+        }
+      ],
+      "width": 1440
+    }
+  },
+  "mobile_detail_overflow": {
+    "width": 320,
+    "details_checked": 53,
+    "overflow": []
+  },
+  "visual_review": [
+    "1280 x 800 compact landing cards",
+    "1280 x 800 targeted 3DS definition",
+    "1280 x 800 flow terminology links"
+  ],
+  "sources": "Definitions and per-term audit are in terminology-audit-v6.json; each visible related definition links to its primary reference.",
+  "boundary": "Curated common names in the existing APP UI and flow scope. Definition lookup does not add native SDK capabilities or connect real identity, location, notification or payment services.",
+  "test_note": "All-term browser sweep is paced to avoid Chromium navigation IPC flood throttling.",
+  "production": {
+    "checks": 19,
+    "failed": [],
+    "passed": 19,
+    "results": [
+      {
+        "name": "production origin",
+        "pass": true
+      },
+      {
+        "name": "234 terms",
+        "pass": true
+      },
+      {
+        "name": "48 scoped working definitions",
+        "pass": true
+      },
+      {
+        "name": "53 annotated term cards",
+        "pass": true
+      },
+      {
+        "name": "search POI",
+        "pass": true
+      },
+      {
+        "name": "target POI",
+        "pass": true
+      },
+      {
+        "name": "search 3DS2",
+        "pass": true
+      },
+      {
+        "name": "target 3DS2",
+        "pass": true
+      },
+      {
+        "name": "search PDP",
+        "pass": true
+      },
+      {
+        "name": "target PDP",
+        "pass": true
+      },
+      {
+        "name": "search RTE",
+        "pass": true
+      },
+      {
+        "name": "target RTE",
+        "pass": true
+      },
+      {
+        "name": "search OIDC",
+        "pass": true
+      },
+      {
+        "name": "target OIDC",
+        "pass": true
+      },
+      {
+        "name": "8 annotated flows",
+        "pass": true
+      },
+      {
+        "name": "27 term links",
+        "pass": true
+      },
+      {
+        "name": "visible English fits one line",
+        "pass": true
+      },
+      {
+        "name": "Prompt remains collapsed",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      }
+    ]
+  },
+  "hosting": {
+    "url": "https://app-workjourney.shawlab.top/",
+    "release": "20261206-work-terms-v6",
+    "public_https": 200,
+    "matching_static_files": 27,
+    "all_sha256_match": true,
+    "previous_release_preserved": "20261206-inline-aliases-v5"
+  }
+}

@@ -2,7 +2,7 @@
 
 面向 Vibe Coding 与产品经理新手的 C 端手机 APP 组件与交互学习网站，覆盖 iOS 和 Android，保留六站旅程、词典与八节小课。
 
-正式站点：[打开 APP 版词旅](https://app-workjourney.shawlab.top/)，部署于 mainland，无需 GPT 验证。发布状态与源码版本见 `deploy/README.md`，新版验收记录见 `docs/verification-v5.json`。
+正式站点：[打开 APP 版词旅](https://app-workjourney.shawlab.top/)，部署于 mainland，无需 GPT 验证。发布状态与源码版本见 `deploy/README.md`，新版验收记录见 `docs/verification-v6.json`。
 
 ## 本地运行
 
@@ -27,6 +27,8 @@ npm run build
 
 说明卡片使用紧凑的完整竖屏 APP；中英文名称并排，常见别名、何时使用与怎么描述采用标签在左、内容在右的紧凑布局，长内容自然换行且完整显示。英文别名按需补充，只在同一行放得下时显示；详情和搜索保留完整别名。Prompt 默认收起，复制图标始终可见；必要的手机内部滚动用于演示真实交互。
 
+已走查 234 个词条和 8 条流程：定点新增 21 个别名，纠正 3 处易混叫法，在 53 个相关词条中补充 48 个常见缩写／工作用语。PDP、RTE 等等价名称保留在别名；POI、3DS、SSO、i18n 等相关概念在详情中解释全称、适用范围并附参考。词典和全局搜索均支持这些说法，流程页有直达解释的入口。
+
 ## 项目结构
 
 - `src/app.js`：页面、搜索、筛选、分页、收藏、学习进度与路由。
@@ -34,6 +36,7 @@ npm run build
 - `src/demos.js`、`demo-views.js`、`demo-styles.js`：隔离的 Web Component 演示与交互状态。
 - `src/terms-pages.js`、`page-examples.js`：完整页面、任务流程与导航历史教学。
 - `src/demo-*-refinements.js`：分组的交互改进与状态处理。
+- `src/work-terms.js`：常见缩写、相关概念、语义校正与流程关联。
 - `src/lessons.js`：八节完整小课、理解题与练习。
 - `scripts/check.mjs`：内容、演示与内部链接检查。
 - `scripts/browser-check.js`：真实浏览器验收脚本，由浏览器桥接执行。

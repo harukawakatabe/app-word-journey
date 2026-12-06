@@ -1,3 +1,4 @@
+import {commonAliasAdditions,misleadingAliases,termWorkTerms} from './work-terms.js';
 import {englishAliasExtras} from './term-aliases.js';
 import { foundation } from './terms-foundation.js';
 import { interaction } from './terms-interaction.js';
@@ -56,8 +57,10 @@ const baseTerms=categories.flatMap(c=>(groups[c.id]||'').trim().split('\n').filt
 }));
 const upgradedIds=new Set(pageTerms.map(t=>t.id));
 export const terms=[...baseTerms.filter(t=>!upgradedIds.has(t.id)),...pageTerms].map(t=>{
-  const extra=englishAliasExtras[t.id];
-  return extra&&!t.aliases.some(a=>a.toLowerCase()===extra.toLowerCase())?{...t,aliases:[...t.aliases,extra],optionalEnglishAlias:extra}:t;
+  const base=t.aliases.filter(a=>!(misleadingAliases[t.id]||[]).includes(a));
+  const seen=new Set(base.map(a=>a.toLowerCase()));
+  const extras=[...(commonAliasAdditions[t.id]||[]),...(englishAliasExtras[t.id]?[englishAliasExtras[t.id]]:[])].filter(a=>{const key=a.toLowerCase();if(seen.has(key))return false;seen.add(key);return true});
+  return {...t,aliases:[...base,...extras],optionalEnglishAlias:extras[0],optionalEnglishAliases:extras,workTermIds:termWorkTerms[t.id]||[]};
 });
 export const getTerm=id=>terms.find(t=>t.id===id);
 export const getCategory=id=>categories.find(c=>c.id===id);

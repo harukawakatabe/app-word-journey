@@ -15,7 +15,7 @@
 ## 更新
 
 1. 在本地运行 `npm run check`、必要的浏览器检查和 `npm run build`。
-2. 将 `dist/` 打包上传到 mainland 的 `/tmp/app-workjourney-<release>.tar.gz`。
+2. 将 `dist/` 打包上传到 mainland 的 `/tmp/app-workjourney-<release>.tar.gz`。macOS 打包时使用 `COPYFILE_DISABLE=1 tar --no-xattrs -czf 压缩包路径 -C dist .`，避免带入 AppleDouble 元数据。
 3. 将 `app-workjourney.nginx.conf` 上传到 `/tmp/app-workjourney-<release>-nginx.conf`。这个模板只用于首次建立站点；已经配置好的 HTTPS 配置不会被安装脚本覆盖。
 4. 通过 SSH 标准输入执行 `install-mainland.sh`，参数依次是唯一 release 名、远端压缩包、远端 Nginx 模板路径。脚本拒绝覆盖已有 release 或非本项目配置，Nginx 校验失败时恢复旧路由。
 5. 首次部署才需使用现有 Certbot 账户执行 `certbot --nginx --non-interactive --redirect -d app-workjourney.shawlab.top`。后续发布静态文件不重复签发证书。
