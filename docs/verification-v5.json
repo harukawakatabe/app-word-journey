@@ -1,0 +1,511 @@
+{
+  "verified_on": "2026-12-06",
+  "release": "20261206-inline-aliases-v5",
+  "scope": "49 selected short English aliases; optional one-line card enhancement, full aliases retained in detail and search",
+  "core_browser_regression": {
+    "checks": 545,
+    "passed": 545,
+    "failed": [],
+    "errors": [],
+    "terms": 234,
+    "categories": 29,
+    "lessons": 8
+  },
+  "viewport_alias_checks": {
+    "320": {
+      "width": 320,
+      "routes": [
+        {
+          "path": "/",
+          "candidates": 9,
+          "visible": 6,
+          "hidden": 3,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/start",
+          "candidates": 3,
+          "visible": 2,
+          "hidden": 1,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/guide",
+          "candidates": 5,
+          "visible": 5,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/dialogue",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/respond",
+          "candidates": 8,
+          "visible": 7,
+          "hidden": 1,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/present",
+          "candidates": 7,
+          "visible": 7,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/arrive",
+          "candidates": 17,
+          "visible": 11,
+          "hidden": 6,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/lexicon",
+          "candidates": 0,
+          "visible": 0,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        }
+      ],
+      "search": {
+        "findsEnglishAlias": true,
+        "hiddenAtThisWidth": true
+      },
+      "detail": {
+        "fullAliasVisible": true
+      }
+    },
+    "390": {
+      "width": 390,
+      "routes": [
+        {
+          "path": "/",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/start",
+          "candidates": 3,
+          "visible": 3,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/guide",
+          "candidates": 5,
+          "visible": 5,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/dialogue",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/respond",
+          "candidates": 8,
+          "visible": 8,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/present",
+          "candidates": 7,
+          "visible": 7,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/arrive",
+          "candidates": 17,
+          "visible": 17,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/lexicon",
+          "candidates": 0,
+          "visible": 0,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        }
+      ],
+      "search": {
+        "findsEnglishAlias": true,
+        "hiddenAtThisWidth": false
+      },
+      "detail": {
+        "fullAliasVisible": true
+      }
+    },
+    "768": {
+      "width": 768,
+      "routes": [
+        {
+          "path": "/",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/start",
+          "candidates": 3,
+          "visible": 3,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/guide",
+          "candidates": 5,
+          "visible": 5,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/dialogue",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/respond",
+          "candidates": 8,
+          "visible": 8,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/present",
+          "candidates": 7,
+          "visible": 7,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/arrive",
+          "candidates": 17,
+          "visible": 17,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/lexicon",
+          "candidates": 0,
+          "visible": 0,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        }
+      ],
+      "search": {
+        "findsEnglishAlias": true,
+        "hiddenAtThisWidth": false
+      },
+      "detail": {
+        "fullAliasVisible": true
+      }
+    },
+    "1280": {
+      "width": 1280,
+      "routes": [
+        {
+          "path": "/",
+          "candidates": 9,
+          "visible": 8,
+          "hidden": 1,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/start",
+          "candidates": 3,
+          "visible": 3,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/guide",
+          "candidates": 5,
+          "visible": 5,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/dialogue",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/respond",
+          "candidates": 8,
+          "visible": 8,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/present",
+          "candidates": 7,
+          "visible": 7,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/arrive",
+          "candidates": 17,
+          "visible": 17,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/lexicon",
+          "candidates": 0,
+          "visible": 0,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        }
+      ],
+      "search": {
+        "findsEnglishAlias": true,
+        "hiddenAtThisWidth": true
+      },
+      "detail": {
+        "fullAliasVisible": true
+      }
+    },
+    "1440": {
+      "width": 1440,
+      "routes": [
+        {
+          "path": "/",
+          "candidates": 9,
+          "visible": 8,
+          "hidden": 1,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/start",
+          "candidates": 3,
+          "visible": 3,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/guide",
+          "candidates": 5,
+          "visible": 5,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/dialogue",
+          "candidates": 9,
+          "visible": 9,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/respond",
+          "candidates": 8,
+          "visible": 8,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/present",
+          "candidates": 7,
+          "visible": 7,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/stage/arrive",
+          "candidates": 17,
+          "visible": 17,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        },
+        {
+          "path": "/lexicon",
+          "candidates": 0,
+          "visible": 0,
+          "hidden": 0,
+          "allVisibleEnglishFitsOneLine": true,
+          "cardHeightIncreased": [],
+          "pageOverflow": false
+        }
+      ],
+      "search": {
+        "findsEnglishAlias": true,
+        "hiddenAtThisWidth": true
+      },
+      "detail": {
+        "fullAliasVisible": true
+      }
+    }
+  },
+  "resize_preserves_demo_state": {
+    "wide": {
+      "width": 1280,
+      "hidden": false,
+      "open": true
+    },
+    "narrow": {
+      "width": 320,
+      "hidden": true,
+      "sameCard": true,
+      "open": true
+    },
+    "restored": {
+      "width": 1280,
+      "hidden": false,
+      "sameCard": true,
+      "open": true
+    }
+  },
+  "visual_review": "1280 x 800 landing cards: existing Chinese aliases plus English only when one line fits; no card-height increase",
+  "references": [
+    "https://developer.android.com/develop/ui/compose/components/drawer",
+    "https://developer.android.com/develop/ui/compose/components/bottom-sheets",
+    "https://developer.android.com/develop/ui/compose/components/slider",
+    "https://developer.apple.com/design/human-interface-guidelines/alerts",
+    "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/progressbar_role"
+  ],
+  "boundary": "English alias supplementation is curated, not mandatory per term. Existing aliases are preserved. Compact card fit is measured after font readiness and on resize; detail and search retain complete data.",
+  "production": {
+    "checks": 8,
+    "passed": 8,
+    "failed": [],
+    "results": [
+      {
+        "name": "selective 49 English additions",
+        "pass": true
+      },
+      {
+        "name": "optional aliases rendered",
+        "pass": true
+      },
+      {
+        "name": "visible English fits one line",
+        "pass": true
+      },
+      {
+        "name": "English does not increase card height",
+        "pass": true
+      },
+      {
+        "name": "English alias search returns intended term",
+        "pass": true
+      },
+      {
+        "name": "full English alias present in detail",
+        "pass": true
+      },
+      {
+        "name": "Prompt remains collapsed",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      }
+    ]
+  },
+  "hosting": {
+    "url": "https://app-workjourney.shawlab.top/",
+    "release": "20261206-inline-aliases-v5",
+    "public_https": 200,
+    "matching_static_files": 26,
+    "all_sha256_match": true,
+    "previous_release_preserved": "20261206-compact-cards-v4"
+  }
+}

@@ -64,3 +64,5 @@
 .vocab-card .card-bottom .tag{font-size:9px;padding:1px 4px}
 .vocab-card .card-bottom .term-labels .small{font-size:10px}
 @media(max-width:380px){.card-device,.catalog-grid .card-device{width:min(100%,28.5svh)}}
+
+.optional-alias{white-space:nowrap}
