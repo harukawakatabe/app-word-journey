@@ -22,11 +22,13 @@
   check('mouse hover previews complete flow',!body.hidden&&n.querySelector('[data-flow-toggle]').getAttribute('aria-expanded')==='true');
   check('hover preview does not push detail content',Math.abs(gridTop-document.querySelector('.term-detail-grid').getBoundingClientRect().top)<1);
   n.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));check('leaving preview collapses it',body.hidden);
+  n.querySelector('[data-flow-toggle]').click();document.body.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerType:'mouse'}));check('outside click closes an unpinned popover',body.hidden);
   n.dispatchEvent(new PointerEvent('pointerenter',{pointerType:'touch'}));check('touch hover does not consume first tap',body.hidden);
   n.querySelector('[data-flow-toggle]').click();check('explicit toggle opens flow',!body.hidden);
   n.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));check('explicitly opened flow survives pointer leave',!body.hidden);
   n.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));check('Escape dismisses flow and restores focus',body.hidden&&document.activeElement===n.querySelector('[data-flow-toggle]'));
-  n.querySelector('[data-flow-pin]').click();n.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));
+  n.querySelector('[data-flow-toggle]').click();n.querySelector('[data-flow-pin]').click();n.dispatchEvent(new PointerEvent('pointerleave',{pointerType:'mouse'}));
+  document.body.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerType:'mouse'}));check('pinned popover survives outside click',!body.hidden);
   check('pin holds flow open',!body.hidden&&n.classList.contains('is-pinned')&&n.querySelector('[data-flow-pin]').getAttribute('aria-pressed')==='true');
   window.scrollTo({top:800,behavior:'instant'});await wait(80);
   check('pinned flow sticks below site header',Math.abs(n.getBoundingClientRect().top-(document.querySelector('.site-header').getBoundingClientRect().bottom+8))<2,String(n.getBoundingClientRect().top));
@@ -34,7 +36,7 @@
   check('next term retains selected identity flow',location.hash==='#/term/otp-input?flow=identity'&&nav().querySelector('[aria-current=step]')?.textContent.includes('验证码输入'));
   check('pin survives next term navigation',nav().classList.contains('is-pinned')&&!panel().hidden);
   nav().querySelector('[data-flow-toggle]').click();check('pinned flow can collapse while staying sticky',panel().hidden&&nav().classList.contains('is-pinned'));
-  nav().querySelector('[data-flow-pin]').click();check('unpin restores collapsed normal layout',panel().hidden&&!nav().classList.contains('is-pinned'));
+  nav().querySelector('[data-flow-toggle]').click();nav().querySelector('[data-flow-pin]').click();check('unpin returns to icon',panel().hidden&&!nav().classList.contains('is-pinned'));
   await visit('/term/cashier-page?flow=orders');
   check('shared term honors incoming flow',nav().querySelector('select').value==='orders'&&nav().querySelector('[aria-current=step] .flow-step-number').textContent==='3');
   const demo=document.querySelector('app-demo'),prompt=document.querySelector('#prompt-text');
@@ -44,7 +46,7 @@
   check('flow switch preserves demo and Prompt nodes',document.querySelector('app-demo')===demo&&document.querySelector('#prompt-text')===prompt);
   await visit('/term/cashier-page?flow=orders');nav().querySelector('[data-flow-toggle]').click();nav().querySelector('.detail-flow-steps a').click();await wait(100);
   check('step link retains alternate orders context',location.hash==='#/term/order-list-page?flow=orders');
-  await visit('/term/rich-text-editor?flow=creation');check('related component is not a fabricated numbered step',!!nav()&&!nav().querySelector('[aria-current=step]')&&nav().querySelector('.detail-flow-toggle small').textContent==='相关词条');
+  await visit('/term/rich-text-editor?flow=creation');check('related component is not a fabricated numbered step',!!nav()&&!nav().querySelector('[aria-current=step]')&&nav().querySelector('.detail-flow-progress').textContent.includes('相关词条'));
   await visit('/term/login-page?flow=not-a-flow');check('invalid flow gracefully chooses relevant flow',nav().querySelector('.detail-flow-name').textContent==='注册与登录');
   await visit('/term/safe-area');check('unrelated term has no flow navigator',!nav());
   const button=document.querySelector('[data-detail-prompt-toggle]'),text=document.querySelector('#prompt-text').textContent;

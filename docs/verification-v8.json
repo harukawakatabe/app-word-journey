@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-06",
+  "scope": {
+    "terms": 234,
+    "related_term_details": 35,
+    "flows": 8
+  },
+  "layout": {
+    "trigger": "44 x 44 icon floating on the right edge",
+    "panel": "224px narrow popover below the icon; vertical numbered steps at every viewport",
+    "document_flow": "No row, no column and no reserved height; opening and pinning do not shift main content",
+    "context": "Flow selection, current-step highlight and cross-term context are preserved"
+  },
+  "flow_and_prompt_regression": {
+    "checks": 600,
+    "passed": 600,
+    "failed": [],
+    "errors": [],
+    "relatedTermCount": 35
+  },
+  "responsive_layout": {
+    "320": {
+      "checks": 13,
+      "failed": [],
+      "height": 844,
+      "passed": 13,
+      "results": [
+        {
+          "name": "collapsed flow is only a right edge icon",
+          "pass": true
+        },
+        {
+          "name": "flow occupies no row or column",
+          "pass": true
+        },
+        {
+          "name": "icon has an accessible flow name",
+          "pass": true
+        },
+        {
+          "name": "popover is narrow and inside viewport",
+          "pass": true
+        },
+        {
+          "name": "flow steps always use a vertical list",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned icon stays below header",
+          "pass": true
+        },
+        {
+          "name": "pin does not shift detail layout",
+          "pass": true
+        },
+        {
+          "name": "pinned panel stays inside viewport",
+          "pass": true
+        },
+        {
+          "name": "jargon target clears fixed site header",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 320
+    },
+    "390": {
+      "checks": 13,
+      "failed": [],
+      "height": 844,
+      "passed": 13,
+      "results": [
+        {
+          "name": "collapsed flow is only a right edge icon",
+          "pass": true
+        },
+        {
+          "name": "flow occupies no row or column",
+          "pass": true
+        },
+        {
+          "name": "icon has an accessible flow name",
+          "pass": true
+        },
+        {
+          "name": "popover is narrow and inside viewport",
+          "pass": true
+        },
+        {
+          "name": "flow steps always use a vertical list",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned icon stays below header",
+          "pass": true
+        },
+        {
+          "name": "pin does not shift detail layout",
+          "pass": true
+        },
+        {
+          "name": "pinned panel stays inside viewport",
+          "pass": true
+        },
+        {
+          "name": "jargon target clears fixed site header",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 390
+    },
+    "768": {
+      "checks": 13,
+      "failed": [],
+      "height": 800,
+      "passed": 13,
+      "results": [
+        {
+          "name": "collapsed flow is only a right edge icon",
+          "pass": true
+        },
+        {
+          "name": "flow occupies no row or column",
+          "pass": true
+        },
+        {
+          "name": "icon has an accessible flow name",
+          "pass": true
+        },
+        {
+          "name": "popover is narrow and inside viewport",
+          "pass": true
+        },
+        {
+          "name": "flow steps always use a vertical list",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned icon stays below header",
+          "pass": true
+        },
+        {
+          "name": "pin does not shift detail layout",
+          "pass": true
+        },
+        {
+          "name": "pinned panel stays inside viewport",
+          "pass": true
+        },
+        {
+          "name": "jargon target clears fixed site header",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 768
+    },
+    "1280": {
+      "checks": 13,
+      "failed": [],
+      "height": 800,
+      "passed": 13,
+      "results": [
+        {
+          "name": "collapsed flow is only a right edge icon",
+          "pass": true
+        },
+        {
+          "name": "flow occupies no row or column",
+          "pass": true
+        },
+        {
+          "name": "icon has an accessible flow name",
+          "pass": true
+        },
+        {
+          "name": "popover is narrow and inside viewport",
+          "pass": true
+        },
+        {
+          "name": "flow steps always use a vertical list",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned icon stays below header",
+          "pass": true
+        },
+        {
+          "name": "pin does not shift detail layout",
+          "pass": true
+        },
+        {
+          "name": "pinned panel stays inside viewport",
+          "pass": true
+        },
+        {
+          "name": "jargon target clears fixed site header",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 1280
+    },
+    "1440": {
+      "checks": 13,
+      "failed": [],
+      "height": 800,
+      "passed": 13,
+      "results": [
+        {
+          "name": "collapsed flow is only a right edge icon",
+          "pass": true
+        },
+        {
+          "name": "flow occupies no row or column",
+          "pass": true
+        },
+        {
+          "name": "icon has an accessible flow name",
+          "pass": true
+        },
+        {
+          "name": "popover is narrow and inside viewport",
+          "pass": true
+        },
+        {
+          "name": "flow steps always use a vertical list",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned icon stays below header",
+          "pass": true
+        },
+        {
+          "name": "pin does not shift detail layout",
+          "pass": true
+        },
+        {
+          "name": "pinned panel stays inside viewport",
+          "pass": true
+        },
+        {
+          "name": "jargon target clears fixed site header",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 1440
+    }
+  },
+  "emulated_touch": {
+    "firstTapOpens": true,
+    "initiallyCollapsed": true,
+    "noLayoutShift": true,
+    "verticalSteps": true
+  },
+  "real_mouse_events": {
+    "enteringListKeepsOpen": true,
+    "leavingCloses": true
+  },
+  "visual_review": [
+    "1280 x 800 collapsed icon with full detail layout",
+    "1280 x 800 vertical popover at right edge",
+    "390 x 844 touch-opened right popover"
+  ],
+  "boundary": "Website UI only; this change does not alter term data, native SDK integration, authentication or payment services.",
+  "production": {
+    "checks": 20,
+    "failed": [],
+    "passed": 20,
+    "results": [
+      {
+        "name": "production origin",
+        "pass": true
+      },
+      {
+        "name": "default is a single 44px icon",
+        "pass": true
+      },
+      {
+        "name": "icon accessible name identifies flow",
+        "pass": true
+      },
+      {
+        "name": "flow reserves no row or column",
+        "pass": true
+      },
+      {
+        "name": "hover opens vertical narrow popover",
+        "pass": true
+      },
+      {
+        "name": "leaving collapses unpinned preview",
+        "pass": true
+      },
+      {
+        "name": "outside click dismisses unpinned panel",
+        "pass": true
+      },
+      {
+        "name": "pin keeps popover open",
+        "pass": true
+      },
+      {
+        "name": "pin preserves detail layout",
+        "pass": true
+      },
+      {
+        "name": "pinned flow remains at right below header",
+        "pass": true
+      },
+      {
+        "name": "next term keeps pin and flow context",
+        "pass": true
+      },
+      {
+        "name": "current step updates",
+        "pass": true
+      },
+      {
+        "name": "pinned panel can fold back to icon",
+        "pass": true
+      },
+      {
+        "name": "unpin returns to icon",
+        "pass": true
+      },
+      {
+        "name": "alternate flow is preserved",
+        "pass": true
+      },
+      {
+        "name": "flow switch updates step without resetting demo",
+        "pass": true
+      },
+      {
+        "name": "detail Prompt still defaults expanded",
+        "pass": true
+      },
+      {
+        "name": "Prompt fold keeps copy available",
+        "pass": true
+      },
+      {
+        "name": "jargon route and flow context coexist",
+        "pass": true
+      },
+      {
+        "name": "no horizontal page overflow",
+        "pass": true
+      }
+    ]
+  },
+  "hosting": {
+    "url": "https://app-workjourney.shawlab.top/",
+    "release": "20261206-right-flow-v8",
+    "public_https": 200,
+    "matching_static_files": 28,
+    "all_sha256_match": true,
+    "previous_release_preserved": "20261206-detail-flows-v7"
+  }
+}
