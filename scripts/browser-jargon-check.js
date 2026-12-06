@@ -5,7 +5,7 @@
   const results=[],errors=[];
   const assert=(name,value,detail='')=>results.push({name,pass:!!value,...(!value?{detail}:{})});
   const wait=ms=>new Promise(r=>setTimeout(r,ms));
-  const visit=async path=>{history.replaceState(null,'','#'+path);route();await wait(30)};
+  const visit=async path=>{history.replaceState(null,'','#'+path);route();await wait(65)};
   const onError=e=>errors.push(e.message||String(e.reason));
   window.addEventListener('error',onError);window.addEventListener('unhandledrejection',onError);
   for(const [id,words] of Object.entries(termWorkTerms)){

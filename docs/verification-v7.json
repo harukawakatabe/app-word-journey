@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-06",
+  "scope": {
+    "terms": 234,
+    "flows": 8,
+    "related_term_details": 35
+  },
+  "behavior": {
+    "flow_default": "collapsed; desktop preview on mouse hover, explicit button for touch and keyboard",
+    "pin": "sticky below site header; maintains selected flow and pin state across term navigation within this tab session; can collapse while still pinned",
+    "route_context": "flow query parameter; multiple eligible flows are selectable without recreating demo or Prompt",
+    "current_step": "highlight only an actual step; related terms are labeled as related",
+    "detail_prompt": "expanded on each term visit, collapsible including selectors; copy icon remains available and uses current platform/language"
+  },
+  "browser_regression": {
+    "checks": 545,
+    "passed": 545,
+    "failed": [],
+    "errors": [],
+    "terms": 234,
+    "categories": 29,
+    "lessons": 8
+  },
+  "flow_and_prompt_checks": {
+    "checks": 598,
+    "passed": 598,
+    "failed": [],
+    "errors": [],
+    "relatedTermCount": 35
+  },
+  "terminology_regression": {
+    "checks": 313,
+    "passed": 313,
+    "failed": [],
+    "errors": [],
+    "definitions": 48,
+    "annotatedTerms": 53,
+    "flowLinks": 27
+  },
+  "responsive_flow_layout": {
+    "320": {
+      "checks": 9,
+      "failed": [],
+      "height": 844,
+      "passed": 9,
+      "results": [
+        {
+          "name": "collapsed flow is compact",
+          "pass": true
+        },
+        {
+          "name": "default flow does not cover term title",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned flow stays below header",
+          "pass": true
+        },
+        {
+          "name": "pinned flow leaves reading space",
+          "pass": true
+        },
+        {
+          "name": "jargon target is not covered by pinned flow",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 320
+    },
+    "390": {
+      "checks": 9,
+      "failed": [],
+      "height": 844,
+      "passed": 9,
+      "results": [
+        {
+          "name": "collapsed flow is compact",
+          "pass": true
+        },
+        {
+          "name": "default flow does not cover term title",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned flow stays below header",
+          "pass": true
+        },
+        {
+          "name": "pinned flow leaves reading space",
+          "pass": true
+        },
+        {
+          "name": "jargon target is not covered by pinned flow",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 390
+    },
+    "768": {
+      "checks": 9,
+      "failed": [],
+      "height": 800,
+      "passed": 9,
+      "results": [
+        {
+          "name": "collapsed flow is compact",
+          "pass": true
+        },
+        {
+          "name": "default flow does not cover term title",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned flow stays below header",
+          "pass": true
+        },
+        {
+          "name": "pinned flow leaves reading space",
+          "pass": true
+        },
+        {
+          "name": "jargon target is not covered by pinned flow",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 768
+    },
+    "1280": {
+      "checks": 9,
+      "failed": [],
+      "height": 800,
+      "passed": 9,
+      "results": [
+        {
+          "name": "collapsed flow is compact",
+          "pass": true
+        },
+        {
+          "name": "default flow does not cover term title",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned flow stays below header",
+          "pass": true
+        },
+        {
+          "name": "pinned flow leaves reading space",
+          "pass": true
+        },
+        {
+          "name": "jargon target is not covered by pinned flow",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 1280
+    },
+    "1440": {
+      "checks": 9,
+      "failed": [],
+      "height": 800,
+      "passed": 9,
+      "results": [
+        {
+          "name": "collapsed flow is compact",
+          "pass": true
+        },
+        {
+          "name": "default flow does not cover term title",
+          "pass": true
+        },
+        {
+          "name": "expanded flow has no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "pinned flow stays below header",
+          "pass": true
+        },
+        {
+          "name": "pinned flow leaves reading space",
+          "pass": true
+        },
+        {
+          "name": "jargon target is not covered by pinned flow",
+          "pass": true
+        },
+        {
+          "name": "all content fits viewport width",
+          "pass": true
+        },
+        {
+          "name": "Prompt fold reduces occupied height",
+          "pass": true
+        },
+        {
+          "name": "copy remains available in compact Prompt header",
+          "pass": true
+        }
+      ],
+      "width": 1440
+    }
+  },
+  "emulated_touch": {
+    "firstTapOpens": true,
+    "initiallyCollapsed": true,
+    "noHorizontalOverflow": true,
+    "pinned": true,
+    "stickyBelowHeader": true
+  },
+  "visual_review": [
+    "1280 x 800 default compact flow summary",
+    "1280 x 800 mouse hover preview without layout shift",
+    "1280 x 800 pinned flow after scrolling",
+    "390 x 844 touch flow pinning",
+    "390 x 844 folded Prompt with visible copy icon"
+  ],
+  "boundary": "Browser UI verification; no native iOS/Android SDK, identity, location, messaging or payment service was changed.",
+  "production": {
+    "checks": 17,
+    "failed": [],
+    "passed": 17,
+    "results": [
+      {
+        "name": "production origin",
+        "pass": true
+      },
+      {
+        "name": "35 related terms",
+        "pass": true
+      },
+      {
+        "name": "flow starts collapsed",
+        "pass": true
+      },
+      {
+        "name": "detail Prompt starts expanded",
+        "pass": true
+      },
+      {
+        "name": "hover expands",
+        "pass": true
+      },
+      {
+        "name": "pointer leave collapses",
+        "pass": true
+      },
+      {
+        "name": "pin sticks below header",
+        "pass": true
+      },
+      {
+        "name": "next term retains flow and pin",
+        "pass": true
+      },
+      {
+        "name": "pin can stay compact",
+        "pass": true
+      },
+      {
+        "name": "unpin collapses",
+        "pass": true
+      },
+      {
+        "name": "alternate incoming flow selected",
+        "pass": true
+      },
+      {
+        "name": "switch flow without resetting demo",
+        "pass": true
+      },
+      {
+        "name": "Prompt fold keeps copy visible",
+        "pass": true
+      },
+      {
+        "name": "Prompt reopen keeps content",
+        "pass": true
+      },
+      {
+        "name": "flow and jargon route coexist",
+        "pass": true
+      },
+      {
+        "name": "all flow step links carry context",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      }
+    ]
+  },
+  "hosting": {
+    "url": "https://app-workjourney.shawlab.top/",
+    "release": "20261206-detail-flows-v7",
+    "public_https": 200,
+    "matching_static_files": 28,
+    "all_sha256_match": true,
+    "macos_metadata_excluded": true,
+    "previous_release_preserved": "20261206-work-terms-v6"
+  }
+}
