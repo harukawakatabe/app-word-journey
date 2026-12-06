@@ -1,0 +1,54 @@
+# 词旅 · APP 篇
+
+面向 Vibe Coding 与产品经理新手的 C 端手机 APP 组件与交互学习网站，覆盖 iOS 和 Android，保留六站旅程、词典与八节小课。
+
+正式站点：[打开 APP 版词旅](https://app-workjourney.shawlab.top/)，部署于 mainland，无需 GPT 验证。发布状态与源码版本见 `deploy/README.md`，新版验收记录见 `docs/verification-v3.json`。
+
+## 本地运行
+
+无需安装依赖。使用 Node.js 运行：
+
+```sh
+npm run dev
+```
+
+打开终端打印的 Local 地址。服务器使用操作系统分配的空闲端口；也可以通过 `WORD_JOURNEY_PORT=指定端口 npm run dev` 固定端口。
+
+```sh
+npm run check
+npm run build
+```
+
+`dist/` 是可直接部署的静态网站。使用 hash 路由，静态托管无需额外配置页面回退。
+
+## 学习内容
+
+当前包含 234 条词条、29 类内容，保留六站旅程和八节小课。新增“页面与流程”入口，收录 19 个常见页面、4 种页面跳转模式及 8 条典型任务流程。完整页面收录于“抵达”站，页面跳转收录于“引路”站。
+
+说明卡片展示完整竖屏 APP，包含常见别名、何时使用与怎么描述。Prompt 默认收起，复制图标始终可见；必要的手机内部滚动用于演示真实交互。
+
+## 项目结构
+
+- `src/app.js`：页面、搜索、筛选、分页、收藏、学习进度与路由。
+- `src/data.js` 和 `terms-*.js`：六站、分类、词条和 Prompt。
+- `src/demos.js`、`demo-views.js`、`demo-styles.js`：隔离的 Web Component 演示与交互状态。
+- `src/terms-pages.js`、`page-examples.js`：完整页面、任务流程与导航历史教学。
+- `src/demo-*-refinements.js`：分组的交互改进与状态处理。
+- `src/lessons.js`：八节完整小课、理解题与练习。
+- `scripts/check.mjs`：内容、演示与内部链接检查。
+- `scripts/browser-check.js`：真实浏览器验收脚本，由浏览器桥接执行。
+- `docs/content-coverage.json`：原站全部词条的教学迁移去向；非跨平台组件等价表。
+
+## 内容与边界
+
+组件、交互模式和系统能力分别标注。相册、相机、录音、定位、权限、分享、支付与 AI 回复使用明确标注的本地教学模拟，不连接真实系统服务。收藏、学习标记和部分草稿保存在当前浏览器，可以在“关于与演示边界”中清除。
+
+学习结构与视觉方向参考 [原版词旅](https://journey.zuoxue.com/)。APP 词条、案例、课程正文和演示为本项目重新编写。平台参考使用 Apple HIG 与 Android 官方文档；系统行为仍需按目标设备和版本验证。
+
+## 部署偏好
+
+本项目使用 mainland 的独立 Nginx 静态站点，不再走 ChatGPT Sites 发布流程。旧平台配置仅作为历史记录保存在 `docs/previous-chatgpt-hosting.json`，不会用于发布。部署入口和目录见 `deploy/README.md`。
+
+## 自动提交 Hook
+
+使用集中库 `~/shaw/agents/hooks/auto-commit-hook`；运行脚本通过绝对软链引用，不复制维护。安装与客户端信任步骤见 [安装记录](docs/auto-commit.md)。每完成一个主题主动提交；兜底 Hook 只提交到本地，不自动推送。
