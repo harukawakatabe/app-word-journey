@@ -22,4 +22,13 @@
 
 浏览器模拟、事件测试与原生设备测试分别看待。系统相册、相机、录音、定位、通知、权限、生物识别、支付及 AI 为明确标注的本地教学模拟。示例不宣称已经接入原生服务。复制的成功路径通过截获 `writeText` 参数验证，拒绝后的手动复制回退另行验证。
 
-详细机器结果见 `verification.json`。最终发布状态由 Sites 原生部署结果确认。
+详细机器结果见 `verification.json`。旧版曾由 Sites 发布；当前部署以 mainland 的 Nginx、HTTPS 与实际浏览器验收为准。
+
+## 2026-12-06 第二版
+
+- 按用户要求迁移到 https://app-workjourney.shawlab.top/，无需 GPT 验证。
+- 全站与演示切换为蓝灰色系。
+- 所有词条卡片直接展示完整 Prompt，长内容在卡片内滚动阅读；复制入口只显示图标，保留无障碍名称。详情页 Prompt 前移，小课练习也使用图标复制。
+- 浏览器套件新增卡片显示和图标复制检查：494 项全部通过；390px 的五类主要页面无横向溢出。
+- 本地与服务器的 app.js、styles.css SHA-256 一致；正常域名及指定 IP 的公开 HTTPS 均返回 200；HTTP 返回 301 到 HTTPS；证书与自动续期已验证。
+- 详细记录：verification-v2.json；新截图：screenshots/word-journey-v2-cards-desktop.png、screenshots/word-journey-v2-cards-mobile.png。

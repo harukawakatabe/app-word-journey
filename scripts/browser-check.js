@@ -33,6 +33,22 @@
   for(const t of terms){await visit('/term/'+t.id);if(document.querySelector('h1')?.textContent!==t.name)broken.push(t.id);if(!document.querySelector('#prompt-text')?.textContent.includes(t.en))broken.push(t.id+' prompt')}
   assert('every term detail route resolves',!broken.length,broken.join(','));
   for(const s of stages){await visit('/stage/'+s.id);assert('stage '+s.id+' contains every assigned term',document.querySelectorAll('.vocab-card').length===terms.filter(t=>t.stage===s.id).length)}
+  for(const stage of stages){
+    await visit('/stage/'+stage.id);
+    const cards=[...document.querySelectorAll('.vocab-card')];
+    assert('stage '+stage.id+' prompts are directly readable',cards.every(c=>c.querySelector('.card-prompt-text')?.textContent===promptFor(terms.find(t=>t.id===c.id))));
+    assert('stage '+stage.id+' copy controls are accessible icons',cards.every(c=>{const b=c.querySelector('[data-copy-term]');return b&&b.textContent.trim()===''&&b.querySelector('svg')&&b.getAttribute('aria-label')}));
+  }
+  await visit('/lexicon');
+  const firstCard=document.querySelector('.vocab-card');
+  const clipboardDescriptor=Object.getOwnPropertyDescriptor(navigator.clipboard,'writeText');
+  let copiedPrompt='';
+  Object.defineProperty(navigator.clipboard,'writeText',{configurable:true,value:async text=>{copiedPrompt=text}});
+  firstCard.querySelector('[data-copy-term]').click();
+  await Promise.resolve();await Promise.resolve();
+  assert('card icon copies exactly the displayed prompt',copiedPrompt===firstCard.querySelector('.card-prompt-text').textContent);
+  if(clipboardDescriptor)Object.defineProperty(navigator.clipboard,'writeText',clipboardDescriptor);else delete navigator.clipboard.writeText;
+  assert('no text copy buttons remain',![...document.querySelectorAll('[data-copy-term],[data-copy-current],[data-copy-exercise]')].some(b=>b.textContent.trim()));
   for(const l of lessons){await visit('/lesson/'+l.id);assert('lesson '+l.id+' has complete sections and quiz',document.querySelectorAll('.lesson-section').length===4&&document.querySelectorAll('[data-quiz]').length===3);const b=document.querySelector(`[data-quiz="${l.quiz.answer}"]`);b.click();assert('lesson '+l.id+' quiz feedback',document.querySelector('#quiz-feedback').textContent.startsWith('答对了'))}
   await visit('/lexicon');let search=document.querySelector('#lexicon-search');search.value='OTP';search.dispatchEvent(new Event('input',{bubbles:true}));await wait(180);assert('lexicon supports English alias search',document.querySelectorAll('.vocab-card').length===1&&document.querySelector('.vocab-card').id==='otp-input');
   await visit('/lexicon?category=overlays');assert('category filter only returns matching group',[...document.querySelectorAll('.vocab-card')].every(x=>terms.find(t=>t.id===x.id).category==='overlays'));

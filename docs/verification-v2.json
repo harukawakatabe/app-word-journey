@@ -1,0 +1,95 @@
+{
+  "verified_on": "2026-12-06",
+  "revision": "blue-gray palette, inline prompts, icon-only copy, mainland migration",
+  "core": {
+    "checks": 494,
+    "passed": 494,
+    "failed": [],
+    "errors": [],
+    "terms": 213,
+    "categories": 27,
+    "lessons": 8
+  },
+  "mobile_390px": [
+    {
+      "route": "/",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "copyControlsHaveText": false
+    },
+    {
+      "route": "/lexicon",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "copyControlsHaveText": false
+    },
+    {
+      "route": "/stage/start",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "copyControlsHaveText": false
+    },
+    {
+      "route": "/term/modal-sheet",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "copyControlsHaveText": false
+    },
+    {
+      "route": "/lesson/ai-collab",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "copyControlsHaveText": false
+    }
+  ],
+  "clipboard": "writeText arguments captured and matched against directly displayed card prompt",
+  "visual_review": [
+    "1440px stage cards",
+    "390px stage card"
+  ],
+  "hosting": {
+    "target": "mainland",
+    "url": "https://app-workjourney.shawlab.top/",
+    "public_https": 200,
+    "public_normal_dns": 200,
+    "server_https": 200,
+    "http_redirect": 301,
+    "certificate_valid": true,
+    "certificate_expires_on": "2027-03-06",
+    "automatic_renewal": "certbot.timer enabled",
+    "asset_hashes_match": true
+  },
+  "production_browser": {
+    "url": "https://app-workjourney.shawlab.top/#/stage/start",
+    "secure": true,
+    "paper": "#f6f7fb",
+    "cards": 25,
+    "prompts": 25,
+    "iconsOnly": true,
+    "registration": [
+      "粤ICP备2026121790号-1",
+      "粤公网安备44030002016514号"
+    ],
+    "registrationIconLoaded": true,
+    "copyFeedback": "",
+    "manualCopyFallback": true
+  },
+  "production_clipboard_with_focus": {
+    "url": "https://app-workjourney.shawlab.top/#/stage/start",
+    "focused": true,
+    "feedback": "",
+    "manualFallback": false,
+    "secure": true
+  },
+  "production_clipboard_with_trusted_click": {
+    "feedback": "已复制，可以粘贴给 AI 继续使用。",
+    "manualFallback": false,
+    "focused": true,
+    "activation": false
+  }
+}
