@@ -1,6 +1,7 @@
 import { foundation } from './terms-foundation.js';
 import { interaction } from './terms-interaction.js';
 import { experience } from './terms-experience.js';
+import {pageTerms} from './terms-pages.js';
 
 export const stages = [
   { id:'start', name:'起手', en:'LAY THE GROUND', line:'先有一张舒服的屏幕。', intro:'从安全区到卡片和列表，搭出一只手也用得顺的 APP 骨架。', scene:'做一个周末出行 APP，先把首页搭起来。', tone:'sage' },
@@ -8,7 +9,7 @@ export const stages = [
   { id:'dialogue', name:'对话', en:'LET THEM SPEAK', line:'每一次触摸，都有自己的说法。', intro:'按钮、输入、选择、上传与手势，把用户的想法接稳。', scene:'选好时间、人数和照片，提交一次预约。', tone:'clay' },
   { id:'respond', name:'回应', en:'ANSWER EVERY ACTION', line:'点下去之后，别让人猜。', intro:'弹层、提示、加载和异常状态，交代动作的结果与下一步。', scene:'预约提交中、提交成功，或者没网了，分别怎么回应？', tone:'gold' },
   { id:'present', name:'呈现', en:'MAKE IT READABLE', line:'把内容，放进生活的场景里。', intro:'信息流、图文、数据和交易，不再是一屏挤满的后台表格。', scene:'让用户逛内容、看图片、挑商品，并看懂订单。', tone:'sage' },
-  { id:'arrive', name:'抵达', en:'FROM SCREEN TO APP', line:'一张界面，终于成为一个 APP。', intro:'系统能力、AI 对话和无障碍，把真实手机上的边界补齐。', scene:'接入定位和通知，照顾大字、离线与不同尺寸的设备。', tone:'blue' }
+  { id:'arrive', name:'抵达', en:'FROM SCREEN TO APP', line:'把组件，连成页面与真实任务。', intro:'从首页、登录、订单到完整流程，再补齐系统能力、AI 和无障碍。', scene:'串起发现、搜索、收藏或购物等任务，再考虑权限、网络与设备边界。', tone:'blue' }
 ];
 const apple='https://developer.apple.com/design/human-interface-guidelines/';
 const android='https://developer.android.com/develop/ui/compose/components';
@@ -41,19 +42,25 @@ const config=[
   ['accessibility','无障碍','Accessibility','arrive','交互模式','iOS VoiceOver、Android TalkBack 需要分别实测；大字、焦点和状态播报不是加上几个标签就完成。','accessibility'],
   ['adaptation','设备与适配','Adaptation','arrive','交互模式','布局跟随可用窗口，而非只判断设备型号；刘海、系统栏、键盘、横屏及大字都可能改变可用空间。','layout']
 ];
+config.splice(config.findIndex(c=>c[0]==='navigation')+1,0,['page-navigation','页面跳转与历史','Page Navigation','guide','交互模式','Push、模态呈现、Replace 与 Reset 改变历史的方式不同；两端按各自系统返回和生命周期实现。','navigation-and-search']);
+config.splice(config.findIndex(c=>c[0]==='system'),0,['page-patterns','常见页面范式','Page Patterns','arrive','页面范式','完整页面由多个组件组成。示例使用本地数据；是否需要交易、登录或消息取决于产品任务。','patterns']);
 const verifiedApple={navigation:'tab-bars',overlays:'sheets'};
 const verifiedAndroid={navigation:android+'/navigation-bar',overlays:android+'/bottom-sheets',system:'https://developer.android.com/guide/topics/permissions/overview',accessibility:'https://developer.android.com/guide/topics/ui/accessibility'};
 export const categories=config.map(([id,name,en,stage,kind,note])=>({id,name,en,stage,kind,note,sources:[{label:'Apple HIG',url:apple+(verifiedApple[id]||'')},{label:'Android 官方参考',url:verifiedAndroid[id]||android}]}));
 const groups={...foundation,...interaction,...experience};
-export const terms=categories.flatMap(c=>(groups[c.id]||'').trim().split('\n').filter(Boolean).map(line=>{
+const baseTerms=categories.flatMap(c=>(groups[c.id]||'').trim().split('\n').filter(Boolean).map(line=>{
   const [id,name,en,aliases,use,spec,mistake,demo]=line.split('|').map(x=>x.trim());
   if(!demo) throw new Error('Invalid term: '+id);
   return {id,name,en,aliases:aliases.split(' / '),use,spec,mistake,demo,category:c.id,stage:c.stage,kind:c.kind,platforms:['ios','android'],platformNote:c.note};
 }));
+const upgradedIds=new Set(pageTerms.map(t=>t.id));
+export const terms=[...baseTerms.filter(t=>!upgradedIds.has(t.id)),...pageTerms];
 export const getTerm=id=>terms.find(t=>t.id===id);
 export const getCategory=id=>categories.find(c=>c.id===id);
 export const getStage=id=>stages.find(s=>s.id===id);
 const englishBrief={
+'page-patterns':'Build a coherent consumer app screen with an appropriate header, content hierarchy, state feedback and task actions. Distinguish whole-page patterns from individual controls. Keep the local demo flow coherent across forward, back and cancel actions; do not conflate order review, payment initiation and final payment outcome.',
+'page-navigation':'Make the navigation history visible in the example. Distinguish pushing and popping a page, presenting and dismissing a temporary task, replacing the current entry, and resetting the navigation stack. Preserve the appropriate source-page state.',
 layout:'Create a mobile layout with clear content hierarchy, safe-area handling and scrollable content that is not hidden by fixed actions.',
 cards:'Group one subject into a card with readable title, supporting text and relevant media. Preserve the visual and interaction variant named above. Separate internal actions from whole-card navigation.',
 lists:'Use touch-friendly rows with clear primary and secondary content. Preserve the grouping and row actions indicated by the component name. Returning from details should restore list context.',

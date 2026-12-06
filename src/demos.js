@@ -1,6 +1,25 @@
+import {installPatternRefinements,handlePatternAction,handlePatternInput,handlePatternScroll} from './demo-pattern-refinements.js';
+import {installListRefinements,handleListAction,handleListPointer,handleListDrag} from './demo-list-refinements.js';
+import {installFeedRefinements,handleFeedAction,handleFeedPointer,handleFeedScroll} from './demo-feed-refinements.js';
+import {installMiscRefinements,handleMiscAction,handleMiscInput,handleMiscPointer} from './demo-misc-refinements.js';
 import { demoStyles } from './demo-styles.js';
 import { views } from './demo-views.js';
 import { esc } from './demo-utils.js';
+import {installFormRefinements,handleFormAction,handleFormInput} from './demo-form-refinements.js';
+import {installStateRefinements,handleStateAction,handleStateInput,handleStateScroll} from './demo-state-refinements.js';
+import {installPageExamples,handlePageAction} from './page-examples.js';
+import {coreStyles} from './demo-core-styles.js';
+import {installCoreRefinements,handleCoreAction,handleCoreSet,handleCoreScroll,afterCoreRender,handleCoreGesture} from './demo-core-refinements.js';
+import {installMediaRefinements,handleMediaAction,handleMediaPointer} from './demo-media-refinements.js';
+installCoreRefinements(views);
+installMediaRefinements(views);
+installPageExamples(views);
+installStateRefinements(views);
+installFormRefinements(views);
+installFeedRefinements(views);
+installMiscRefinements(views);
+installListRefinements(views);
+installPatternRefinements(views);
 export { views };
 const numberOrString=v=>v==='true'?true:v==='false'?false:v!==''&&!Number.isNaN(Number(v))?Number(v):v;
 class AppDemo extends HTMLElement {
@@ -13,14 +32,15 @@ class AppDemo extends HTMLElement {
     this.shadowRoot.addEventListener('change',e=>{if(e.target.matches('select,[data-choice],[data-multi]'))this.input(e)});
     this.shadowRoot.addEventListener('pointerdown',e=>this.pointerDown(e));
     this.shadowRoot.addEventListener('pointerup',e=>this.pointerUp(e));
-    this.shadowRoot.addEventListener('pointercancel',()=>{this.pointers.clear();clearTimeout(this.longTimer)});
+    this.shadowRoot.addEventListener('pointercancel',e=>{handleListPointer(this,'pointercancel',e);handleFeedPointer(this,'pointercancel',e);handleMiscPointer(this,'pointercancel',e);handleMediaPointer(this,'pointercancel',e);this.pointers.clear();clearTimeout(this.longTimer)});
     this.shadowRoot.addEventListener('pointermove',e=>this.pointerMove(e));
     this.shadowRoot.addEventListener('dblclick',e=>{if(e.target.closest('[data-gesture="zoom"]')){this.state.zoom=(this.state.zoom||1)>1?1:2;this.render()}});
-    this.shadowRoot.addEventListener('dragstart',e=>{const row=e.target.closest('[data-drag]');if(row){this.dragIndex=+row.dataset.drag;e.dataTransfer?.setData('text/plain',row.dataset.drag)}});
-    this.shadowRoot.addEventListener('dragover',e=>{if(e.target.closest('[data-drag]'))e.preventDefault()});
-    this.shadowRoot.addEventListener('drop',e=>{const row=e.target.closest('[data-drag]');if(row&&this.dragIndex!=null){e.preventDefault();const order=[...(this.state.order||['山间咖啡','海边散步','城市书店'])];const [item]=order.splice(this.dragIndex,1);order.splice(+row.dataset.drag,0,item);this.state.order=order;this.render()}});
+    this.shadowRoot.addEventListener('dragstart',e=>{if(handleListDrag(this,'dragstart',e))return;const row=e.target.closest('[data-drag]');if(row){this.dragIndex=+row.dataset.drag;e.dataTransfer?.setData('text/plain',row.dataset.drag)}});
+    this.shadowRoot.addEventListener('dragover',e=>{if(handleListDrag(this,'dragover',e))return;if(e.target.closest('[data-drag]'))e.preventDefault()});
+    this.shadowRoot.addEventListener('drop',e=>{if(handleListDrag(this,'drop',e))return;const row=e.target.closest('[data-drag]');if(row&&this.dragIndex!=null){e.preventDefault();const order=[...(this.state.order||['山间咖啡','海边散步','城市书店'])];const [item]=order.splice(this.dragIndex,1);order.splice(+row.dataset.drag,0,item);this.state.order=order;this.render()}});
+    this.shadowRoot.addEventListener('dragend',e=>handleListDrag(this,'dragend',e));
     this.shadowRoot.addEventListener('keydown',e=>this.keydown(e));
-    this.shadowRoot.addEventListener('scroll',e=>{const el=e.target;if(!el.classList?.contains('screen'))return;if(this.type==='infinite'&&!this.state.more&&!this.state.loading&&el.scrollTop+el.clientHeight>=el.scrollHeight-20){this.state.loading=true;this.render();this.later(()=>{this.state.loading=false;this.state.more=true;this.render()},400)}if(this.type==='anchors'){let active=0;for(const section of el.querySelectorAll('[id^="anchor-"]'))if(section.offsetTop-el.scrollTop<100)active=+section.id.split('-')[1];this.state.anchor=active;el.querySelectorAll('[role="tab"]').forEach((t,i)=>{t.classList.toggle('active',i===active);t.setAttribute('aria-selected',i===active)})}},true);
+    this.shadowRoot.addEventListener('scroll',e=>{if(handlePatternScroll(this,e)||handleFeedScroll(this,e)||handleStateScroll(this,e)||handleCoreScroll(this,e))return;const el=e.target;if(!el.classList?.contains('screen'))return;if(this.type==='infinite'&&!this.state.more&&!this.state.loading&&el.scrollTop+el.clientHeight>=el.scrollHeight-20){this.state.loading=true;this.render();this.later(()=>{this.state.loading=false;this.state.more=true;this.render()},400)}if(this.type==='anchors'){let active=0;for(const section of el.querySelectorAll('[id^="anchor-"]'))if(section.offsetTop-el.scrollTop<100)active=+section.id.split('-')[1];this.state.anchor=active;el.querySelectorAll('[role="tab"]').forEach((t,i)=>{t.classList.toggle('active',i===active);t.setAttribute('aria-selected',i===active)})}},true);
   }
   disconnectedCallback(){this.clearTimers();clearTimeout(this.longTimer);this.ready=false;}
   attributeChangedCallback(){if(this.ready)this.init()}
@@ -30,22 +50,32 @@ class AppDemo extends HTMLElement {
   later(fn,ms){const id=setTimeout(()=>{this.timers.delete(id);if(this.isConnected)fn()},ms);this.timers.add(id);return id}
   render(preserve=false){
     const active=this.shadowRoot.activeElement;
-    const focus=preserve&&active?.dataset.bind?{key:active.dataset.bind,start:active.selectionStart,end:active.selectionEnd}:null;
-    const scroll=this.shadowRoot.querySelector('.screen')?.scrollTop||0;
+    const preserveInput=preserve||!!active?.closest?.('[role="dialog"],[role="alertdialog"]');
+    const controlFocus=active?.matches?.('[data-act],[data-set]')?{...active.dataset}:null;
+    const focus=preserveInput&&active?.matches?.('input,textarea,select')?{key:active.dataset.bind,choice:active.dataset.choice,multi:active.dataset.multi,value:active.value,start:active.selectionStart,end:active.selectionEnd}:null;
+    const scroll=this.nextScrollTop??this.shadowRoot.querySelector('.screen')?.scrollTop??0;this.nextScrollTop=undefined;
     const output=views[this.type]?.(this.state)||{html:'<p>示例暂不可用。</p>',caption:''};
+    if(this.type.startsWith('page-')||this.type.startsWith('nav-'))output.header=false;
     const title=this.getAttribute('label')||'周末 · 出去走走';
     const detail=this.state.cardDetail?`<div class="scrim" style="align-items:stretch;background:var(--surface)"><section class="sheet" role="dialog" aria-label="示例详情" style="border-radius:0"><button class="btn text" data-act="close-detail">‹ 返回列表</button><h3>${esc(this.state.cardDetail)}</h3><div class="art blue" role="img" aria-label="示例风景"></div><p class="hint">一段不赶时间的周末。返回后，原来的列表仍在。</p></section></div>`:'';
-    this.shadowRoot.innerHTML=`<style>${demoStyles}</style><div class="demo-root ${this.getAttribute('platform')==='android'?'android':''} ${this.state.dark?'dark':''}"><div class="status" aria-hidden="true"><span>9:41</span><span class="signal">▮▮ ▰</span></div><div class="top"><strong>${esc(title)}</strong><span class="small">APP 示例</span></div><div class="screen">${output.html}</div><div class="caption">${esc(output.caption)}</div><div class="home" aria-hidden="true"></div>${detail}${this.state.notice?`<div class="floating-note" role="status">${esc(this.state.notice)}</div>`:''}</div>`;
-    this.shadowRoot.querySelector('.screen').scrollTop=scroll;
-    const modal=this.shadowRoot.querySelector('[role="dialog"]');if(modal&&(this.state.open||this.state.cardDetail)&&this.type!=='standard-sheet'){for(const child of this.shadowRoot.querySelector('.screen').children)if(!child.contains(modal))child.inert=true;}
+    this.shadowRoot.innerHTML=`<style>${demoStyles}${coreStyles}</style><div class="demo-root ${output.rootClass||''} ${this.getAttribute('platform')==='android'?'android':''} ${this.state.dark?'dark':''}"><div class="status" aria-hidden="true"><span>9:41</span><span class="signal">▮▮ ▰</span></div>${output.header===false?'':`<div class="top"><strong>${esc(title)}</strong><span class="small">APP 示例</span></div>`}<div class="screen ${output.screenClass||''}" data-app-scroll>${output.html}</div>${output.bottom?`<div class="demo-bottom">${output.bottom}</div>`:''}${output.floating?`<div class="demo-float">${output.floating}</div>`:''}<div class="caption">${esc(output.caption)}</div><div class="home" aria-hidden="true"></div>${detail}${this.state.notice?`<div class="floating-note" role="status">${esc(this.state.notice)}</div>`:''}</div>`;
+    this.shadowRoot.querySelector('.screen').scrollTop=scroll;afterCoreRender(this);
+    const modal=[...this.shadowRoot.querySelectorAll('[role="dialog"],[role="alertdialog"]')].at(-1);if(modal&&this.type!=='standard-sheet'){
+      for(const child of this.shadowRoot.querySelector('.demo-root').children)if(!child.contains(modal)&&!child.matches('[role="status"]'))child.inert=true;
+      for(const child of this.shadowRoot.querySelector('.screen').children)if(!child.contains(modal))child.inert=true;
+      const label=modal.getAttribute('aria-label')||'dialog';
+      if(!focus){const sameControl=label===this.modalLabel&&controlFocus?[...modal.querySelectorAll('[data-act],[data-set]')].find(el=>Object.entries(controlFocus).every(([k,v])=>el.dataset[k]===v)):null;modal.tabIndex=-1;(sameControl||modal).focus({preventScroll:true})}
+      this.modalLabel=label;
+    }else this.modalLabel=null;
     if(this.slideFrom!=null&&this.type==='sliding-tabs'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const line=this.shadowRoot.querySelector('.sliding-line');if(line)line.animate([{transform:`translateX(${(this.slideFrom-(this.state.tab||0))*100}%)`},{transform:'translateX(0)'}],{duration:180,easing:'ease-out'});this.slideFrom=null;}
-    if(focus){const el=[...this.shadowRoot.querySelectorAll('[data-bind]')].find(x=>x.dataset.bind===focus.key);el?.focus({preventScroll:true});try{el?.setSelectionRange(focus.start,focus.end)}catch{}}
+    if(focus){const scope=modal&&this.type!=='standard-sheet'?modal:this.shadowRoot;const el=[...scope.querySelectorAll('input,textarea,select')].find(x=>!x.closest('[inert]')&&(focus.key?x.dataset.bind===focus.key:focus.choice?x.dataset.choice===focus.choice&&x.value===focus.value:focus.multi?x.dataset.multi===focus.multi&&x.value===focus.value:false));if(el){el.focus({preventScroll:true});try{el.setSelectionRange(focus.start,focus.end)}catch{}}else if(modal){modal.tabIndex=-1;modal.focus({preventScroll:true})}}
   }
   notify(text='已完成本地演示操作'){this.state.notice=text;this.render();this.later(()=>{delete this.state.notice;this.render()},2400)}
   open(){this.state.initialSelected=this.state.selected??0;this.state.initialFilters=[...(this.state.appliedFilters||[])];if(this.type==='filter')this.state.filters=[...(this.state.appliedFilters||[])];this.state.open=true;this.returnFocus=this.shadowRoot.activeElement?.dataset.act;this.render();const panel=this.shadowRoot.querySelector('[role="dialog"]');if(panel){panel.tabIndex=-1;panel.focus({preventScroll:true})}}
-  close(){this.state.open=false;if(['sheet','bottom-picker'].includes(this.type))this.state.selected=this.state.initialSelected??0;if(this.type==='filter')this.state.filters=[...(this.state.initialFilters||[])];this.render();this.shadowRoot.querySelector(`[data-act="${this.returnFocus||'open'}"]`)?.focus({preventScroll:true})}
+  close(){if(this.state.cardDetail){const label=this.state.cardDetail;this.state.cardDetail=null;this.render();const trigger=[...this.shadowRoot.querySelectorAll('[data-act="card-detail"],[data-act="state-place-detail"]')].find(x=>x.dataset.label===label)||this.shadowRoot.querySelector('[data-act="core-create"]');trigger?.focus({preventScroll:true});return;}if(this.state.open&&this.state.pageFlow?.modal){handlePageAction(this,'flow-close-modal',{});return;}if(handleFeedAction(this,'close')||handleMediaAction(this,'close'))return;if(['full-modal','unsaved'].includes(this.type)){handleCoreAction(this,'core-close-editor',{});return;}this.state.open=false;if(['sheet','bottom-picker'].includes(this.type))this.state.selected=this.state.initialSelected??0;if(this.type==='filter')this.state.filters=[...(this.state.initialFilters||[])];this.render();this.shadowRoot.querySelector(`[data-act="${this.returnFocus||'open'}"]`)?.focus({preventScroll:true})}
   input(e){
     const el=e.target,s=this.state;
+    if(handlePatternInput(this,e)||handleMiscInput(this,e)||handleFormInput(this,e)||handleStateInput(this,e))return;
     if(el.dataset.choice){s[el.dataset.choice]=+el.value;this.render(true);return}
     if(el.dataset.multi){const key=el.dataset.multi;const selected=new Set(s[key]||[]);el.checked?selected.add(+el.value):selected.delete(+el.value);s[key]=[...selected];this.render(true);return}
     if(!el.dataset.bind)return;
@@ -58,14 +88,16 @@ class AppDemo extends HTMLElement {
     if(el.hasAttribute('data-live')||el.tagName==='SELECT')this.render(true);
   }
   async click(e){
+    if(this.state.open&&['pull-menu','popover'].includes(this.type)&&!e.target.closest('.core-menu-anchor')){this.close();return;}
     const el=e.target.closest('[data-act],[data-set],[data-count],[data-multi-button]');
     if(!el){if(e.target.matches('[data-dismiss]'))this.close();return}
     if(el.disabled)return;
     const s=this.state;
-    if(el.dataset.set){const [key,...rest]=el.dataset.set.split(':');if(key==='tab')this.slideFrom=s.tab||0;s[key]=numberOrString(rest.join(':'));if(key==='permission'){s.open=false;this.notify('已记录模拟选择：'+s.permission);return}if(key==='anchor'){this.render();this.shadowRoot.querySelector('#anchor-'+s.anchor)?.scrollIntoView({behavior:'smooth',block:'nearest'});return}this.render();return}
+    if(el.dataset.set){const [key,...rest]=el.dataset.set.split(':');if(handleCoreSet(this,key,rest.join(':')))return;if(key==='filter'&&['backstack','edge-back'].includes(this.type))this.listScroll=0;if(key==='tab')this.slideFrom=s.tab||0;s[key]=numberOrString(rest.join(':'));if(key==='permission'){s.open=false;this.notify('已记录模拟选择：'+s.permission);return}if(key==='anchor'){this.render();this.shadowRoot.querySelector('#anchor-'+s.anchor)?.scrollIntoView({behavior:'smooth',block:'nearest'});return}this.render();return}
     if(el.dataset.count){const [key,delta,min,max]=el.dataset.count.split(':').map((x,i)=>i?Number(x):x);s[key]=Math.max(min,Math.min(max,(s[key]??min)+delta));this.render();return}
     if(el.dataset.multiButton){const [key,val]=el.dataset.multiButton.split(':');const selected=new Set(s[key]||[]);selected.has(+val)?selected.delete(+val):selected.add(+val);s[key]=[...selected];this.render();return}
     const action=el.dataset.act;
+    if(handlePatternAction(this,action,el)||handleListAction(this,action,el)||handleFeedAction(this,action,el)||handleMiscAction(this,action,el)||handleFormAction(this,action,el)||handleStateAction(this,action,el)||handlePageAction(this,action,el)||handleMediaAction(this,action,el)||handleCoreAction(this,action,el))return;
     const toggles=['visible','expanded','device','wide','large','dark','reduced','online','high','keyboard','dismissed','done','playing','reply','bold'];
     if(toggles.includes(action)){s[action]=!s[action];this.render();return}
     switch(action){
@@ -75,7 +107,7 @@ class AppDemo extends HTMLElement {
       case 'back':s.page=false;break;
       case 'back-demo':this.notify('已返回上一级（演示）');return;
       case 'card-detail':s.cardDetail=el.dataset.label;break;
-      case 'close-detail':s.cardDetail=null;this.render();this.shadowRoot.querySelector('[data-act="card-detail"]')?.focus({preventScroll:true});return;
+      case 'close-detail':this.close();return;
       case 'favorite':s.saved=!s.saved;this.notify(s.saved?'已加入本地示例收藏':'已取消示例收藏');return;
       case 'notify':this.notify();return;
       case 'menu-choice':s.open=false;this.notify('已选择：'+el.dataset.label);return;
@@ -161,9 +193,9 @@ class AppDemo extends HTMLElement {
   recordTick(){this.later(()=>{if(this.state.recording){this.state.seconds++;this.render();this.recordTick()}},1000)}
   playTick(){this.later(()=>{if(this.state.playing){this.state.position=((this.state.position||0)+1)%4;this.render();this.playTick()}},1300)}
   streamTick(i){const text='可以先选好出行时间，再看看附近适合慢慢走的地方。';this.later(()=>{if(!this.state.streaming)return;this.state.streamText=text.slice(0,i+1);if(i>=text.length-1)this.state.streaming=false;this.render();if(this.state.streaming)this.streamTick(i+1)},80)}
-  pointerDown(e){const zone=e.target.closest('[data-gesture]');if(!zone)return;this.start={x:e.clientX,y:e.clientY,mode:zone.dataset.gesture,target:zone,panX:this.state.panX||0,panY:this.state.panY||0,index:+(zone.closest('[data-drag]')?.dataset.drag||0)};this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(zone.dataset.gesture==='reorder')try{zone.setPointerCapture(e.pointerId)}catch{}if(zone.dataset.gesture==='long-press'){this.longTimer=setTimeout(()=>{this.longFired=true;this.open()},500)}if(this.pointers.size===2){const p=[...this.pointers.values()];this.pinchStart=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);this.pinchZoom=this.state.zoom||1}}
-  pointerMove(e){if(!this.start)return;const dx=e.clientX-this.start.x,dy=e.clientY-this.start.y;if(Math.abs(dx)+Math.abs(dy)>12)clearTimeout(this.longTimer);if(this.pointers.has(e.pointerId))this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(this.pointers.size===2&&this.start.mode==='zoom'){const p=[...this.pointers.values()];this.state.zoom=Math.max(1,Math.min(3,this.pinchZoom*Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)/this.pinchStart));const image=this.shadowRoot.querySelector('.zoom-box>div');if(image)image.style.transform=`scale(${this.state.zoom})`}else if(this.start.mode==='zoom'&&(this.state.zoom||1)>1){this.state.panX=Math.max(-60,Math.min(60,this.start.panX+dx));this.state.panY=Math.max(-40,Math.min(40,this.start.panY+dy));const image=this.shadowRoot.querySelector('.zoom-box>div');if(image)image.style.transform=`translate(${this.state.panX}px,${this.state.panY}px) scale(${this.state.zoom})`}if(this.start.mode==='reorder'){this.start.target.closest('[data-drag]').style.transform=`translateY(${dy}px)`}}
-  pointerUp(e){clearTimeout(this.longTimer);this.pointers.delete(e.pointerId);if(!this.start)return;const {x,y,mode,index}=this.start,dx=e.clientX-x,dy=e.clientY-y;this.start=null;if(mode==='swipe'&&dx< -35)this.state.revealed=true;else if(mode==='back'&&dx>50)this.state.page=false;else if(mode==='pages'&&Math.abs(dx)>40)this.state.tab=((this.state.tab||0)+(dx<0?1:2))%3;else if(mode==='detents'&&Math.abs(dy)>20)this.state.high=dy<0;else if(mode==='refresh'&&dy>35){this.click({target:{closest:()=>({dataset:{act:'refresh'}})}});return}else if(mode==='reorder'){const order=[...(this.state.order||['山间咖啡','海边散步','城市书店'])],to=Math.max(0,Math.min(order.length-1,index+Math.round(dy/44)));const [item]=order.splice(index,1);order.splice(to,0,item);this.state.order=order;}else if(mode==='zoom'){if(this.pinchStart||Math.abs(dx)+Math.abs(dy)>6){this.pinchStart=null;this.render()}return}else return;this.render()}
-  keydown(e){if(e.key==='Escape'&&this.state.open){this.close();e.stopPropagation();return}if(e.key==='Tab'&&this.state.open){const panel=this.shadowRoot.querySelector('[role="dialog"]');if(!panel)return;const items=[...panel.querySelectorAll('button:not(:disabled),input,textarea,select,[tabindex="0"]')];const first=items[0],last=items.at(-1),active=this.shadowRoot.activeElement;if(e.shiftKey&&(active===first||active===panel)){e.preventDefault();last?.focus()}else if(!e.shiftKey&&active===last){e.preventDefault();first?.focus()}}if(['ArrowLeft','ArrowRight'].includes(e.key)&&e.target.matches('[role="tab"]')){const items=[...e.target.parentElement.querySelectorAll('[role="tab"]')];const i=(items.indexOf(e.target)+(e.key==='ArrowRight'?1:items.length-1))%items.length;e.preventDefault();items[i].click();this.shadowRoot.querySelectorAll('[role="tab"]')[i]?.focus()}if(['Enter',' '].includes(e.key)&&e.target.tagName.toLowerCase()==='circle'){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}}
+  pointerDown(e){if(handleListPointer(this,'pointerdown',e)||handleFeedPointer(this,'pointerdown',e)||handleMiscPointer(this,'pointerdown',e)||handleMediaPointer(this,'pointerdown',e))return;const zone=e.target.closest('[data-gesture]');if(!zone)return;this.start={x:e.clientX,y:e.clientY,mode:zone.dataset.gesture,target:zone,panX:this.state.panX||0,panY:this.state.panY||0,index:+(zone.closest('[data-drag]')?.dataset.drag||0)};this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(zone.dataset.gesture==='reorder')try{zone.setPointerCapture(e.pointerId)}catch{}if(zone.dataset.gesture==='long-press'){this.longTimer=setTimeout(()=>{this.longFired=true;this.open()},500)}if(this.pointers.size===2){const p=[...this.pointers.values()];this.pinchStart=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);this.pinchZoom=this.state.zoom||1}}
+  pointerMove(e){if(handleListPointer(this,'pointermove',e)||handleFeedPointer(this,'pointermove',e)||handleMiscPointer(this,'pointermove',e)||handleMediaPointer(this,'pointermove',e))return;if(!this.start)return;const dx=e.clientX-this.start.x,dy=e.clientY-this.start.y;if(Math.abs(dx)+Math.abs(dy)>12)clearTimeout(this.longTimer);if(this.pointers.has(e.pointerId))this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(this.pointers.size===2&&this.start.mode==='zoom'){const p=[...this.pointers.values()];this.state.zoom=Math.max(1,Math.min(3,this.pinchZoom*Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)/this.pinchStart));const image=this.shadowRoot.querySelector('.zoom-box>div');if(image)image.style.transform=`scale(${this.state.zoom})`}else if(this.start.mode==='zoom'&&(this.state.zoom||1)>1){this.state.panX=Math.max(-60,Math.min(60,this.start.panX+dx));this.state.panY=Math.max(-40,Math.min(40,this.start.panY+dy));const image=this.shadowRoot.querySelector('.zoom-box>div');if(image)image.style.transform=`translate(${this.state.panX}px,${this.state.panY}px) scale(${this.state.zoom})`}if(this.start.mode==='reorder'){this.start.target.closest('[data-drag]').style.transform=`translateY(${dy}px)`}}
+  pointerUp(e){if(handleListPointer(this,'pointerup',e)||handleFeedPointer(this,'pointerup',e)||handleMiscPointer(this,'pointerup',e)||handleMediaPointer(this,'pointerup',e))return;clearTimeout(this.longTimer);this.pointers.delete(e.pointerId);if(!this.start)return;const {x,y,mode,index}=this.start,dx=e.clientX-x,dy=e.clientY-y;this.start=null;if(handleCoreGesture(this,{mode,dx,dy,index}))return;if(mode==='swipe'&&dx< -35)this.state.revealed=true;else if(mode==='back'&&dx>50)this.state.page=false;else if(mode==='pages'&&Math.abs(dx)>40)this.state.tab=((this.state.tab||0)+(dx<0?1:2))%3;else if(mode==='detents'&&Math.abs(dy)>20)this.state.high=dy<0;else if(mode==='refresh'&&dy>35){this.click({target:{closest:()=>({dataset:{act:'refresh'}})}});return}else if(mode==='reorder'){const order=[...(this.state.order||['山间咖啡','海边散步','城市书店'])],to=Math.max(0,Math.min(order.length-1,index+Math.round(dy/44)));const [item]=order.splice(index,1);order.splice(to,0,item);this.state.order=order;}else if(mode==='zoom'){if(this.pinchStart||Math.abs(dx)+Math.abs(dy)>6){this.pinchStart=null;this.render()}return}else return;this.render()}
+  keydown(e){if(e.key==='Escape'&&this.state.confirmDiscard){this.state.confirmDiscard=false;this.render();e.stopPropagation();return;}if(e.key==='Escape'&&(this.state.open||this.shadowRoot.querySelector('[role="dialog"],[role="alertdialog"]'))){this.close();e.stopPropagation();return}if(e.key==='Tab'){const panel=[...this.shadowRoot.querySelectorAll('[role="dialog"],[role="alertdialog"]')].at(-1);if(!panel)return;const items=[...panel.querySelectorAll('button:not(:disabled),input,textarea,select,[tabindex="0"]')];const first=items[0],last=items.at(-1),active=this.shadowRoot.activeElement;if(e.shiftKey&&(active===first||active===panel)){e.preventDefault();last?.focus()}else if(!e.shiftKey&&active===last){e.preventDefault();first?.focus()}}if(['ArrowLeft','ArrowRight'].includes(e.key)&&e.target.matches('[role="tab"]')){const items=[...e.target.parentElement.querySelectorAll('[role="tab"]')];const i=(items.indexOf(e.target)+(e.key==='ArrowRight'?1:items.length-1))%items.length;e.preventDefault();items[i].click();this.shadowRoot.querySelectorAll('[role="tab"]')[i]?.focus()}if(['Enter',' '].includes(e.key)&&e.target.tagName.toLowerCase()==='circle'){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}}
 }
 customElements.define('app-demo',AppDemo);

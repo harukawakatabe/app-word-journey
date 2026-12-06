@@ -1,0 +1,7190 @@
+{
+  "summary": {
+    "sourceTermCount": 234,
+    "sourceDemoTypeCount": 230,
+    "auditedTermCount": 234,
+    "auditedDemoTypeCount": 230,
+    "actionsDispatched": 1462,
+    "runtimeExceptions": 0,
+    "browserErrors": 0,
+    "structuralIssues": 0,
+    "noImmediateResponse": 92,
+    "nativeOnlyResponse": 0,
+    "semanticAssertions": 0
+  },
+  "scope": {
+    "actualDomEvents": true,
+    "trustedHardwareEvents": false,
+    "semanticAssertions": 0,
+    "android": "baseline geometry and control inventory",
+    "ios": "baseline plus bounded event graph",
+    "clipboard": "writeText stubbed; hashes and lengths only",
+    "localStorage": {
+      "keys": "wj-demo-* only",
+      "backedUp": 0,
+      "available": true,
+      "snapshotComplete": true,
+      "restored": true,
+      "otherKeysTouched": false
+    },
+    "timers": "Only immediate microtask completion; scheduled timers listed, not awaited.",
+    "noResponse": "Listed for human inspection; unchanged state or a changed UI never establishes semantic correctness."
+  },
+  "review": {
+    "noImmediateResponse": [
+      {
+        "type": "single",
+        "action": 1,
+        "state": 1,
+        "key": "dae36adc-0",
+        "label": "周末出行先收藏，再出发›",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "detail"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "collapsing",
+        "action": 1,
+        "state": 0,
+        "key": "1db0afae-0",
+        "label": "回到顶部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-scroll-top"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "hide-on-scroll-bar",
+        "action": 1,
+        "state": 0,
+        "key": "1db0afae-0",
+        "label": "回到顶部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-scroll-top"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "indexed",
+        "action": 1,
+        "state": 0,
+        "key": "e6b2ca05-0",
+        "label": "跳到 A 组",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-index"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "badge-tabs",
+        "action": 3,
+        "state": 1,
+        "key": "912f0cf5-0",
+        "label": "预约通知消息已读",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-mark-read"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "badge-tabs",
+        "action": 5,
+        "state": 2,
+        "key": "912f0cf5-0",
+        "label": "预约通知消息已读",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-mark-read"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "pull-menu",
+        "action": 1,
+        "state": 1,
+        "key": "36e7fc7f-0",
+        "label": "排序方式",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "open"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "filter",
+        "action": 4,
+        "state": 1,
+        "key": "c23be63c-0",
+        "label": "重置",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "clear-filters"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "outline-button",
+        "action": 4,
+        "state": 2,
+        "key": "e051738d-0",
+        "label": "查看预约说明",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-outline-action"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "outlined-input",
+        "action": 5,
+        "state": 1,
+        "key": "7c7f979e-0",
+        "label": "聚焦输入框",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-focus-name"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "outlined-input",
+        "action": 10,
+        "state": 2,
+        "key": "fc2b1554-0",
+        "label": "校验输入",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-validate-name"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "filled-input",
+        "action": 5,
+        "state": 1,
+        "key": "7c7f979e-0",
+        "label": "聚焦输入框",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-focus-name"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "filled-input",
+        "action": 10,
+        "state": 2,
+        "key": "fc2b1554-0",
+        "label": "校验输入",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-validate-name"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "search-input",
+        "action": 8,
+        "state": 2,
+        "key": "e2173e00-0",
+        "label": "清空",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "pattern-search-clear"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "phone",
+        "action": 3,
+        "state": 1,
+        "key": "ae48253b-0",
+        "label": "检查并保存示例号码",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-validate-phone"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "validation",
+        "action": 5,
+        "state": 2,
+        "key": "c52a1911-0",
+        "label": "检查输入",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "validate"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "rich-editor",
+        "action": 4,
+        "state": 1,
+        "key": "3704258c-0",
+        "label": "保存并预览",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "preview-rich"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "currency",
+        "action": 11,
+        "state": 3,
+        "key": "ad70389e-0",
+        "label": "校验金额",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "validate-amount"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "checklist",
+        "action": 2,
+        "state": 1,
+        "key": "e065dc-0",
+        "label": "清空选择",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "clear-checks"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "wheel",
+        "action": 3,
+        "state": 1,
+        "key": "5b0ebed8-0",
+        "label": "确认人数",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-wheel-confirm"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "wheel",
+        "action": 11,
+        "state": 3,
+        "key": "3bf8c40a-0",
+        "label": "取消修改",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-wheel-cancel"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "search-picker",
+        "action": 4,
+        "state": 1,
+        "key": "5e5fca52-0",
+        "label": "选择城市",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-picker-open"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "filter-chips",
+        "action": 9,
+        "state": 3,
+        "key": "c0aaff40-0",
+        "label": "清空筛选",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-filter-clear"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "removable-chip",
+        "action": 5,
+        "state": 2,
+        "key": "fe36fd6d-0",
+        "label": "恢复全部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "restore-chips"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "range-slider",
+        "action": 6,
+        "state": 1,
+        "key": "e8ad2a3f-0",
+        "label": "调整下限",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-focus-low"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "range-slider",
+        "action": 11,
+        "state": 2,
+        "key": "68790d3b-0",
+        "label": "调整上限",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-focus-high"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "date",
+        "action": 5,
+        "state": 2,
+        "key": "62e49c5-0",
+        "label": "12 月 6 日",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "date",
+            "day": "6"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "datetime",
+        "action": 4,
+        "state": 1,
+        "key": "ab54ca34-0",
+        "label": "确认日期时间",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "pattern-datetime-confirm"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "datetime",
+        "action": 9,
+        "state": 2,
+        "key": "49929f36-0",
+        "label": "当地时间",
+        "locator": {
+          "tag": "input",
+          "inputType": "time",
+          "attrs": {
+            "bind": "patternDateTime"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "datetime",
+        "action": 19,
+        "state": 4,
+        "key": "62e49c5-0",
+        "label": "12 月 6 日",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "date",
+            "day": "6"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "month",
+        "action": 14,
+        "state": 3,
+        "key": "e6e3f98b-0",
+        "label": "2026年1月",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-month-select"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "month",
+        "action": 19,
+        "state": 4,
+        "key": "56b28202-0",
+        "label": "回到今年",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-month-current"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "time-slots",
+        "action": 2,
+        "state": 1,
+        "key": "6ab29359-0",
+        "label": "✓ 09:00剩余 3 位",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-slot-select",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "crop",
+        "action": 7,
+        "state": 2,
+        "key": "40254589-0",
+        "label": "1:1",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-crop-ratio",
+            "value": "1:1"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "crop",
+        "action": 21,
+        "state": 5,
+        "key": "acadacba-0",
+        "label": "重置",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-crop-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "file-picker",
+        "action": 3,
+        "state": 1,
+        "key": "741e2477-0",
+        "label": "PDF出行清单.pdfPDF 文档 · 120 KB✓",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-file-select",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "recording",
+        "action": 1,
+        "state": 0,
+        "key": "3c9cb8c9-0",
+        "label": "按住模拟录音 · 上滑取消",
+        "locator": {
+          "tag": "button",
+          "attrs": {},
+          "accessible": "按住模拟录音 · 上滑取消",
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "refresh",
+        "action": 2,
+        "state": 1,
+        "key": "dae36adc-0",
+        "label": "山间咖啡原有内容保留›",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "detail"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "refresh",
+        "action": 5,
+        "state": 2,
+        "key": "6f9b131c-0",
+        "label": "周末收藏更新时间：09:30↻",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "refresh"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "zoom",
+        "action": 4,
+        "state": 1,
+        "key": "aa6458ab-0",
+        "label": "重置缩放",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-view-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "popover",
+        "action": 1,
+        "state": 1,
+        "key": "36e7fc7f-0",
+        "label": "费用说明",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "open"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "lightbox",
+        "action": 5,
+        "state": 1,
+        "key": "aa6458ab-0",
+        "label": "重置缩放",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-view-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "badge",
+        "action": 2,
+        "state": 1,
+        "key": "be97740d-0",
+        "label": "消息，没有未读消息",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-read-messages"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "badge",
+        "action": 3,
+        "state": 1,
+        "key": "17857643-0",
+        "label": "模拟 0 条",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-badge-count"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "inline-message",
+        "action": 5,
+        "state": 2,
+        "key": "2087a7e6-0",
+        "label": "检查联系人",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "check-contact"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "notification-card",
+        "action": 1,
+        "state": 1,
+        "key": "e45187ac-0",
+        "label": "预约通知 · 已读✓你的周六出行预约已确认。今天 09:30",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "read-notice"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "haptic",
+        "action": 2,
+        "state": 1,
+        "key": "7a48d75a-0",
+        "label": "模拟完成一次选择",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "haptic"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "carousel",
+        "action": 18,
+        "state": 4,
+        "key": "120f13f1-0",
+        "label": "查看第 1 张精选",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "feed-carousel-select",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "chart",
+        "action": 1,
+        "state": 1,
+        "key": "adc33dbd-0",
+        "label": "11/30，3400步",
+        "locator": {
+          "tag": "circle",
+          "role": "button",
+          "attrs": {
+            "act": "misc-chart-point",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "bars",
+        "action": 1,
+        "state": 1,
+        "key": "4d7a4217-0",
+        "label": "11/30，3400步",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-chart-point",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "agenda",
+        "action": 1,
+        "state": 1,
+        "key": "62e49c5-0",
+        "label": "12 月 6 日",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "date",
+            "day": "6"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "address",
+        "action": 9,
+        "state": 2,
+        "key": "a641e3a1-0",
+        "label": "确认使用此地址",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-address-confirm"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "address",
+        "action": 13,
+        "state": 3,
+        "key": "6f6f95-0",
+        "label": "✓ 阿宁 · 138••••1234杭州市西湖区 · 周末路 12 号",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "form-address-select",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "coupon",
+        "action": 3,
+        "state": 1,
+        "key": "e1710718-0",
+        "label": "应用所选优惠",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-apply-coupon"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "coupon",
+        "action": 7,
+        "state": 2,
+        "key": "91b000ed-0",
+        "label": "不使用优惠",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "core-clear-coupon"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "gallery",
+        "action": 5,
+        "state": 1,
+        "key": "aa6458ab-0",
+        "label": "重置缩放",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-view-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "video",
+        "action": 11,
+        "state": 3,
+        "key": "2385d50f-0",
+        "label": "回到开头",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-playback-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "audio",
+        "action": 11,
+        "state": 3,
+        "key": "2385d50f-0",
+        "label": "回到开头",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "media-playback-reset"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "comments",
+        "action": 7,
+        "state": 2,
+        "key": "970dada0-0",
+        "label": "回复阿宁",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "misc-comment-reply"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "location",
+        "action": 15,
+        "state": 2,
+        "key": "93dc4995-0",
+        "label": "确认这个地点",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-location-confirm"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "biometric",
+        "action": 10,
+        "state": 2,
+        "key": "882b9269-0",
+        "label": "模拟验证成功",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-bio-success"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "biometric",
+        "action": 16,
+        "state": 3,
+        "key": "850e162c-0",
+        "label": "模拟验证失败",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-bio-fail"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "biometric",
+        "action": 26,
+        "state": 5,
+        "key": "3bcb52ca-0",
+        "label": "取消验证",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-bio-cancel"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "draft",
+        "action": 3,
+        "state": 0,
+        "key": "5959b994-0",
+        "label": "清除",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "clear-draft"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "draft",
+        "action": 7,
+        "state": 1,
+        "key": "5959b994-0",
+        "label": "清除",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "clear-draft"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "draft",
+        "action": 14,
+        "state": 3,
+        "key": "fdee3f05-0",
+        "label": "模拟离开再恢复",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "restore-draft"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "bubbles",
+        "action": 3,
+        "state": 1,
+        "key": "dce2ea66-0",
+        "label": "模拟发送中",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-message-pending"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "bubbles",
+        "action": 12,
+        "state": 3,
+        "key": "1d129781-0",
+        "label": "模拟失败",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "state-message-fail"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "focus",
+        "action": 10,
+        "state": 3,
+        "key": "814a8e6e-0",
+        "label": "取消当前输入",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "clear-name"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "landscape",
+        "action": 14,
+        "state": 3,
+        "key": "8a76c2d-0",
+        "label": "播放器",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "pattern-landscape-page"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-home",
+        "action": 22,
+        "state": 4,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-auth",
+        "action": 7,
+        "state": 2,
+        "key": "c26a2235-0",
+        "label": "获取演示验证码",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-send-auth-code"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-filter",
+        "action": 1,
+        "state": 0,
+        "key": "1c18c0e6-0",
+        "label": "全部类型●",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-filter-choice"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-filter",
+        "action": 3,
+        "state": 0,
+        "key": "b36dd2a8-0",
+        "label": "重置",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-reset-filter"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-product",
+        "action": 0,
+        "state": 0,
+        "key": "b61828a7-0",
+        "label": "雾蓝",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-variant"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-product",
+        "action": 6,
+        "state": 1,
+        "key": "b61828a7-0",
+        "label": "雾蓝",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-variant"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-product",
+        "action": 12,
+        "state": 2,
+        "key": "b61828a7-0",
+        "label": "雾蓝",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-variant"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-article",
+        "action": 12,
+        "state": 3,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-favorites",
+        "action": 9,
+        "state": 2,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-messages",
+        "action": 7,
+        "state": 2,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-profile",
+        "action": 6,
+        "state": 2,
+        "key": "57705a7f-0",
+        "label": "全部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-order-filter"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-profile",
+        "action": 12,
+        "state": 3,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-cart",
+        "action": 21,
+        "state": 4,
+        "key": "d0ab394d-0",
+        "label": "发现",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-tab"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-order-detail",
+        "action": 7,
+        "state": 2,
+        "key": "57705a7f-0",
+        "label": "全部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-order-filter"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-checkout",
+        "action": 4,
+        "state": 0,
+        "key": "744d6692-0",
+        "label": "标准 · 免运费",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-shipping"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-checkout",
+        "action": 10,
+        "state": 1,
+        "key": "744d6692-0",
+        "label": "标准 · 免运费",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-shipping"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-checkout",
+        "action": 21,
+        "state": 3,
+        "key": "7e115fca-0",
+        "label": "阿宁 · 138••••1234｜杭州市西湖区 · 山间路 12 号●",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-address-choice",
+            "index": "0"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-checkout",
+        "action": 27,
+        "state": 4,
+        "key": "744d6692-0",
+        "label": "标准 · 免运费",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-shipping"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-cashier",
+        "action": 0,
+        "state": 0,
+        "key": "8716868f-0",
+        "label": "银行卡仅展示选值与提交流程●",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-method"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-payment-result",
+        "action": 6,
+        "state": 1,
+        "key": "51c02de7-0",
+        "label": "仍待确认",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-settle-pending"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "page-payment-result",
+        "action": 22,
+        "state": 4,
+        "key": "a8ca9e97-0",
+        "label": "收到成功回执",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-settle-success"
+          },
+          "ordinal": 0
+        }
+      },
+      {
+        "type": "nav-push-return",
+        "action": 4,
+        "state": 2,
+        "key": "4e3f2f52-0",
+        "label": "全部",
+        "locator": {
+          "tag": "button",
+          "attrs": {
+            "act": "flow-nav-filter"
+          },
+          "ordinal": 0
+        }
+      }
+    ],
+    "nativeOnlyResponse": [],
+    "noReachableControls": [
+      {
+        "type": "card",
+        "state": 0,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      },
+      {
+        "type": "outlined",
+        "state": 0,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      },
+      {
+        "type": "progress",
+        "state": 1,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      },
+      {
+        "type": "comparison",
+        "state": 0,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      },
+      {
+        "type": "regenerate",
+        "state": 1,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      },
+      {
+        "type": "ai-confirm",
+        "state": 1,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": true
+      },
+      {
+        "type": "contrast",
+        "state": 0,
+        "kind": "passive-or-missing-control-needs-spec-review",
+        "specMentionsInteraction": false
+      }
+    ],
+    "overflow": []
+  },
+  "termCoverage": [
+    {
+      "termId": "safe-area",
+      "name": "安全区",
+      "demo": "safearea",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "screen-scaffold",
+      "name": "屏幕骨架",
+      "demo": "scaffold",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "single-column",
+      "name": "单列布局",
+      "demo": "single",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "two-column-grid",
+      "name": "双列网格",
+      "demo": "grid",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "sticky-header",
+      "name": "吸顶标题",
+      "demo": "sticky",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "bottom-action",
+      "name": "底部操作栏",
+      "demo": "bottom-action",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "collapsing-header",
+      "name": "可收起顶栏",
+      "demo": "collapsing",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "scroll-hide-header",
+      "name": "随滚动隐藏顶栏",
+      "demo": "hide-on-scroll-bar",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "inset-group",
+      "name": "内嵌分组",
+      "demo": "inset",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "basic-card",
+      "name": "基础卡片",
+      "demo": "card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 0,
+      "statesVisited": 1,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "elevated-card",
+      "name": "抬升卡片",
+      "demo": "elevated",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "outlined-card",
+      "name": "描边卡片",
+      "demo": "outlined",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 0,
+      "statesVisited": 1,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "interactive-card",
+      "name": "可点击卡片",
+      "demo": "interactive-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "selectable-card",
+      "name": "可选卡片",
+      "demo": "selectable-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "media-card",
+      "name": "图文卡片",
+      "demo": "media-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "horizontal-card",
+      "name": "横向卡片",
+      "demo": "horizontal-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "membership-card",
+      "name": "会员卡片",
+      "demo": "membership",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "expandable-card",
+      "name": "可展开卡片",
+      "demo": "expandable-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "basic-list",
+      "name": "单行列表",
+      "demo": "list",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "two-line-list",
+      "name": "双行列表",
+      "demo": "two-line",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "avatar-list",
+      "name": "头像列表",
+      "demo": "avatar-list",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "grouped-list",
+      "name": "分组列表",
+      "demo": "grouped-list",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "disclosure-row",
+      "name": "详情入口行",
+      "demo": "disclosure-row",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "swipe-actions",
+      "name": "侧滑操作行",
+      "demo": "swipe",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "reorder-list",
+      "name": "长按排序列表",
+      "demo": "reorder",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "drag-reorder",
+      "name": "拖动排序",
+      "demo": "reorder",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "indexed-list",
+      "name": "字母索引列表",
+      "demo": "indexed",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "tab-bar",
+      "name": "底部主导航",
+      "demo": "bottom-nav",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "top-app-bar",
+      "name": "顶部应用栏",
+      "demo": "topbar",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "back-stack",
+      "name": "返回栈",
+      "demo": "backstack",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "navigation-drawer",
+      "name": "侧边导航抽屉",
+      "demo": "drawer",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "deep-link",
+      "name": "深链接",
+      "demo": "deep-link",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "anchor-sections",
+      "name": "页内目录",
+      "demo": "anchors",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "navigation-rail",
+      "name": "大屏导航轨",
+      "demo": "rail",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "list-detail",
+      "name": "列表详情布局",
+      "demo": "list-detail",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "underline-tabs",
+      "name": "下划线标签",
+      "demo": "tabs",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "sliding-tabs",
+      "name": "滑动指示标签",
+      "demo": "sliding-tabs",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "pill-tabs",
+      "name": "胶囊标签",
+      "demo": "pills",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "segmented-control",
+      "name": "分段控制",
+      "demo": "segmented",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "scrollable-tabs",
+      "name": "可滚动标签",
+      "demo": "scroll-tabs",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "icon-label-tabs",
+      "name": "图文标签",
+      "demo": "icon-tabs",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "badge-tabs",
+      "name": "带角标标签",
+      "demo": "badge-tabs",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "swipe-pages",
+      "name": "横滑分页内容",
+      "demo": "swipe-pages",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "overflow-menu",
+      "name": "更多菜单",
+      "demo": "menu",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "pull-down-menu",
+      "name": "下拉操作菜单",
+      "demo": "pull-menu",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "context-menu",
+      "name": "长按上下文菜单",
+      "demo": "context",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "action-sheet",
+      "name": "操作表",
+      "demo": "action-sheet",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "share-sheet",
+      "name": "系统分享面板",
+      "demo": "share",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "system-share",
+      "name": "系统分享流程",
+      "demo": "share",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "filter-menu",
+      "name": "筛选面板",
+      "demo": "filter",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "onboarding",
+      "name": "首次使用引导",
+      "demo": "onboarding",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 10,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "page-indicator",
+      "name": "分页指示器",
+      "demo": "page-dots",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 10,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "step-progress",
+      "name": "多步表单进度",
+      "demo": "steps",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "coach-mark",
+      "name": "操作引导气泡",
+      "demo": "coach",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "order-tracker",
+      "name": "订单进度追踪",
+      "demo": "tracker",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "accordion",
+      "name": "手风琴",
+      "demo": "accordion",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "show-more",
+      "name": "展开更多",
+      "demo": "show-more",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "expandable-text",
+      "name": "长文折叠",
+      "demo": "show-more",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "nested-category",
+      "name": "逐级分类",
+      "demo": "hierarchy",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "primary-button",
+      "name": "主按钮",
+      "demo": "primary-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "secondary-button",
+      "name": "次按钮",
+      "demo": "secondary-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "outline-button",
+      "name": "描边按钮",
+      "demo": "outline-button",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 5,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "text-button",
+      "name": "文字按钮",
+      "demo": "text-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "icon-button",
+      "name": "图标按钮",
+      "demo": "icon-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "fab",
+      "name": "悬浮操作按钮",
+      "demo": "fab",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "extended-fab",
+      "name": "扩展悬浮按钮",
+      "demo": "extended-fab",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "destructive-button",
+      "name": "危险操作按钮",
+      "demo": "danger-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "loading-button",
+      "name": "加载按钮",
+      "demo": "loading-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "disabled-button",
+      "name": "禁用按钮",
+      "demo": "disabled-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "toggle-button",
+      "name": "状态切换按钮",
+      "demo": "toggle-button",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "toolbar",
+      "name": "底部工具栏",
+      "demo": "toolbar",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "text-field",
+      "name": "单行输入框",
+      "demo": "text-input",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "outlined-field",
+      "name": "描边输入框",
+      "demo": "outlined-input",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "filled-field",
+      "name": "填充输入框",
+      "demo": "filled-input",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "textarea",
+      "name": "多行输入框",
+      "demo": "textarea",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "search-field",
+      "name": "搜索框",
+      "demo": "search-input",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "password-field",
+      "name": "密码输入框",
+      "demo": "password",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "phone-field",
+      "name": "手机号输入",
+      "demo": "phone",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "otp-input",
+      "name": "验证码输入",
+      "demo": "otp",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "input-error",
+      "name": "表单错误提示",
+      "demo": "validation",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "inline-edit",
+      "name": "行内编辑",
+      "demo": "inline-edit",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "mention-input",
+      "name": "提及输入",
+      "demo": "mentions",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "rich-text-editor",
+      "name": "轻量富文本编辑",
+      "demo": "rich-editor",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 20,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "currency-input",
+      "name": "金额输入",
+      "demo": "currency",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "color-picker",
+      "name": "色板选择器",
+      "demo": "color-picker",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "checkbox",
+      "name": "复选框",
+      "demo": "checkbox",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "radio-group",
+      "name": "单选组",
+      "demo": "radio",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "switch",
+      "name": "开关",
+      "demo": "switch",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "checklist",
+      "name": "多选列表",
+      "demo": "checklist",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "picker-wheel",
+      "name": "滚轮选择器",
+      "demo": "wheel",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "bottom-picker",
+      "name": "底部单选面板",
+      "demo": "bottom-picker",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "searchable-picker",
+      "name": "可搜索选择器",
+      "demo": "search-picker",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "cascading-picker",
+      "name": "级联选择器",
+      "demo": "cascade",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "filter-chips",
+      "name": "筛选标签",
+      "demo": "filter-chips",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 10,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "removable-chip",
+      "name": "可移除标签",
+      "demo": "removable-chip",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "slider",
+      "name": "连续滑块",
+      "demo": "slider",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "range-slider",
+      "name": "范围滑块",
+      "demo": "range-slider",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "stepped-slider",
+      "name": "分档滑块",
+      "demo": "stepped-slider",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "numeric-stepper",
+      "name": "数量步进器",
+      "demo": "stepper",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "vertical-slider",
+      "name": "竖向滑块",
+      "demo": "vertical-slider",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "date-picker",
+      "name": "日期选择器",
+      "demo": "date",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "date-range",
+      "name": "日期范围选择",
+      "demo": "date-range",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "time-picker",
+      "name": "时间选择器",
+      "demo": "time",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "datetime-picker",
+      "name": "日期时间选择",
+      "demo": "datetime",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 20,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "month-picker",
+      "name": "月份选择器",
+      "demo": "month",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 20,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "duration-picker",
+      "name": "时长选择器",
+      "demo": "duration",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "appointment-slots",
+      "name": "可预约时段",
+      "demo": "time-slots",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "photo-picker",
+      "name": "照片选择器",
+      "demo": "photo-picker",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "camera-capture",
+      "name": "相机拍摄",
+      "demo": "camera",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "image-upload",
+      "name": "图片上传队列",
+      "demo": "upload",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "image-crop",
+      "name": "图片裁剪",
+      "demo": "crop",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 22,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "file-picker",
+      "name": "文件选择器",
+      "demo": "file-picker",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "voice-recording",
+      "name": "语音录制",
+      "demo": "recording",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "qr-scanner",
+      "name": "扫码器",
+      "demo": "scanner",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 14,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "rating",
+      "name": "星级评分",
+      "demo": "rating",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "tap",
+      "name": "轻点与按下态",
+      "demo": "tap",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "long-press",
+      "name": "长按",
+      "demo": "long-press",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "swipe-dismiss",
+      "name": "滑动关闭",
+      "demo": "swipe-dismiss",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "pull-refresh",
+      "name": "下拉刷新",
+      "demo": "refresh",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "pinch-zoom",
+      "name": "双指缩放",
+      "demo": "zoom",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 7,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "image-viewer",
+      "name": "图片缩放查看",
+      "demo": "zoom",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 7,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "double-tap",
+      "name": "双击缩放",
+      "demo": "double-tap",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "edge-back",
+      "name": "边缘返回",
+      "demo": "edge-back",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "modal-sheet",
+      "name": "模态底部面板",
+      "demo": "sheet",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "resizable-sheet",
+      "name": "可调高度面板",
+      "demo": "detents",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "standard-sheet",
+      "name": "非模态底部面板",
+      "demo": "standard-sheet",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "full-screen-modal",
+      "name": "全屏模态页",
+      "demo": "full-modal",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "alert-dialog",
+      "name": "警告确认框",
+      "demo": "alert",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "information-dialog",
+      "name": "信息对话框",
+      "demo": "dialog",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "popover",
+      "name": "锚定气泡",
+      "demo": "popover",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 3,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "lightbox",
+      "name": "全屏图片查看",
+      "demo": "lightbox",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "popup-notice",
+      "name": "活动弹窗",
+      "demo": "promotion",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 8,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "unsaved-changes",
+      "name": "未保存确认",
+      "demo": "unsaved",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "badge",
+      "name": "数字角标",
+      "demo": "badge",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 4,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "status-tag",
+      "name": "状态标签",
+      "demo": "status-tag",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "toast",
+      "name": "轻提示",
+      "demo": "toast",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "snackbar",
+      "name": "可操作提示条",
+      "demo": "snackbar",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "inline-message",
+      "name": "行内提示",
+      "demo": "inline-message",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "banner",
+      "name": "页内横幅",
+      "demo": "banner",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "success-feedback",
+      "name": "完成反馈",
+      "demo": "success",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "notification-card",
+      "name": "站内通知卡片",
+      "demo": "notification-card",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "haptic-feedback",
+      "name": "触觉反馈",
+      "demo": "haptic",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "spinner",
+      "name": "不确定加载",
+      "demo": "spinner",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "skeleton",
+      "name": "骨架屏",
+      "demo": "skeleton",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "shimmer",
+      "name": "微光骨架",
+      "demo": "shimmer",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "linear-progress",
+      "name": "线性进度条",
+      "demo": "progress",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 1,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "circular-progress",
+      "name": "环形进度",
+      "demo": "circular",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 8,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "load-more",
+      "name": "加载更多",
+      "demo": "load-more",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "cancelable-task",
+      "name": "可取消任务",
+      "demo": "cancel-task",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "empty-state",
+      "name": "首次空状态",
+      "demo": "empty",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "no-results",
+      "name": "搜索无结果",
+      "demo": "no-results",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "network-error",
+      "name": "网络错误",
+      "demo": "error",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "offline-state",
+      "name": "离线状态",
+      "demo": "offline",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "permission-denied",
+      "name": "权限未开启",
+      "demo": "permission-denied",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "session-expired",
+      "name": "登录已过期",
+      "demo": "session",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "unavailable-content",
+      "name": "内容不可用",
+      "demo": "unavailable",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "vertical-feed",
+      "name": "纵向信息流",
+      "demo": "feed",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "horizontal-carousel",
+      "name": "横向轮播",
+      "demo": "carousel",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 19,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "masonry",
+      "name": "双列瀑布流",
+      "demo": "masonry",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "stories",
+      "name": "限时动态条",
+      "demo": "stories",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "full-screen-feed",
+      "name": "全屏翻页流",
+      "demo": "fullscreen-feed",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 7,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "infinite-scroll",
+      "name": "无限滚动",
+      "demo": "infinite",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "sticky-filters",
+      "name": "吸顶筛选栏",
+      "demo": "sticky-filter",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "metric-summary",
+      "name": "数据摘要卡",
+      "demo": "metric",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "trend-chart",
+      "name": "趋势折线图",
+      "demo": "chart",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "bar-chart",
+      "name": "柱状图",
+      "demo": "bars",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "timeline",
+      "name": "动态时间线",
+      "demo": "timeline",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "calendar-agenda",
+      "name": "日历与日程",
+      "demo": "agenda",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 2,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "key-value",
+      "name": "详情信息组",
+      "demo": "key-value",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "comparison",
+      "name": "横向对照表",
+      "demo": "comparison",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 0,
+      "statesVisited": 1,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "product-card",
+      "name": "商品卡片",
+      "demo": "product-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "sku-picker",
+      "name": "规格选择",
+      "demo": "sku",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "quantity-selector",
+      "name": "购买数量",
+      "demo": "quantity",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "cart-row",
+      "name": "购物车条目",
+      "demo": "cart",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "checkout-bar",
+      "name": "结算操作栏",
+      "demo": "checkout",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "address-card",
+      "name": "地址选择卡",
+      "demo": "address",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 14,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "coupon-picker",
+      "name": "优惠券选择",
+      "demo": "coupon",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 9,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "image-gallery",
+      "name": "图片网格",
+      "demo": "gallery",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "video-player",
+      "name": "视频播放器",
+      "demo": "video",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "audio-player",
+      "name": "音频迷你播放器",
+      "demo": "audio",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "comment-thread",
+      "name": "评论与回复",
+      "demo": "comments",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 9,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "permission-request",
+      "name": "权限请求流程",
+      "demo": "permission",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "location-picker",
+      "name": "位置选择",
+      "demo": "location",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 28,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "push-opt-in",
+      "name": "通知订阅引导",
+      "demo": "notification",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "biometric",
+      "name": "生物识别验证",
+      "demo": "biometric",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 27,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "app-link-return",
+      "name": "外部应用返回",
+      "demo": "handoff",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "keyboard-avoidance",
+      "name": "键盘避让",
+      "demo": "keyboard",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 7,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "pull-to-sync",
+      "name": "前后台同步",
+      "demo": "sync",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "local-draft",
+      "name": "本地草稿",
+      "demo": "draft",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 16,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "chat-composer",
+      "name": "聊天输入栏",
+      "demo": "chat",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 8,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "message-bubble",
+      "name": "消息气泡",
+      "demo": "bubbles",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "streaming-message",
+      "name": "流式回答",
+      "demo": "stream",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "typing-indicator",
+      "name": "正在回应",
+      "demo": "typing",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 6,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "suggestion-chips",
+      "name": "建议问题",
+      "demo": "suggestions",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "regenerate",
+      "name": "重新生成",
+      "demo": "regenerate",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 1,
+      "statesVisited": 2,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "action-confirmation",
+      "name": "AI 操作确认",
+      "demo": "ai-confirm",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "conversation-list",
+      "name": "历史对话列表",
+      "demo": "conversation-list",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "tool-call-card",
+      "name": "工具执行状态卡",
+      "demo": "tool-card",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "citation-chip",
+      "name": "来源引用标记",
+      "demo": "citation",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "touch-target",
+      "name": "触摸目标",
+      "demo": "touch-target",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "dynamic-text",
+      "name": "动态字体",
+      "demo": "large-text",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "screen-reader",
+      "name": "读屏语义",
+      "demo": "reader",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "focus-order",
+      "name": "焦点顺序",
+      "demo": "focus",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "non-color-state",
+      "name": "非颜色状态线索",
+      "demo": "contrast",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 0,
+      "statesVisited": 1,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "reduced-motion",
+      "name": "减少动态效果",
+      "demo": "reduced-motion",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "responsive-window",
+      "name": "窗口自适应",
+      "demo": "adaptive",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 3,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "landscape",
+      "name": "横屏布局",
+      "demo": "landscape",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 20,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "dark-mode",
+      "name": "深色模式",
+      "demo": "dark-mode",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "edge-to-edge",
+      "name": "延伸到屏幕边缘",
+      "demo": "edge-to-edge",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "text-overflow",
+      "name": "长文本适配",
+      "demo": "overflow",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 2,
+      "statesVisited": 3,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "state-restoration",
+      "name": "状态恢复",
+      "demo": "restore",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 11,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "home-page",
+      "name": "发现与首页",
+      "demo": "page-home",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 23,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "login-page",
+      "name": "登录与注册页",
+      "demo": "page-auth",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "search-page",
+      "name": "搜索与结果页",
+      "demo": "page-search",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 28,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "filter-page",
+      "name": "筛选页",
+      "demo": "page-filter",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 11,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "product-detail-page",
+      "name": "商品详情页",
+      "demo": "page-product",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 28,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "article",
+      "name": "内容阅读详情页",
+      "demo": "page-article",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "publish-page",
+      "name": "发布与编辑页",
+      "demo": "page-editor",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 16,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "favorites-page",
+      "name": "收藏页",
+      "demo": "page-favorites",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "message-list-page",
+      "name": "消息列表页",
+      "demo": "page-messages",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 8,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "message-detail-page",
+      "name": "消息详情页",
+      "demo": "page-message",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 7,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "profile-page",
+      "name": "个人中心",
+      "demo": "page-profile",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "settings-page",
+      "name": "账户与隐私设置",
+      "demo": "page-settings",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 18,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "help-page",
+      "name": "帮助与客服页",
+      "demo": "page-help",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 16,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "cart-page",
+      "name": "购物车页",
+      "demo": "page-cart",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 22,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "order-list-page",
+      "name": "订单列表页",
+      "demo": "page-order-list",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 9,
+      "statesVisited": 7,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "order-detail-page",
+      "name": "订单详情页",
+      "demo": "page-order-detail",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 12,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "checkout-page",
+      "name": "结算确认页",
+      "demo": "page-checkout",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 28,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "cashier-page",
+      "name": "收银台",
+      "demo": "page-cashier",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 13,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "payment-result",
+      "name": "支付结果页",
+      "demo": "page-payment-result",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 28,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "push-navigation",
+      "name": "进入详情与返回",
+      "demo": "nav-push-return",
+      "status": "entry-exercised-needs-response-review",
+      "actionCount": 5,
+      "statesVisited": 5,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "modal-navigation",
+      "name": "模态呈现与关闭",
+      "demo": "nav-modal",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "replace-navigation",
+      "name": "替换当前页面",
+      "demo": "nav-replace",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 4,
+      "statesVisited": 4,
+      "semanticAssertions": 0
+    },
+    {
+      "termId": "reset-navigation",
+      "name": "重置页面历史",
+      "demo": "nav-reset",
+      "status": "bounded-entry-coverage-only",
+      "actionCount": 5,
+      "statesVisited": 6,
+      "semanticAssertions": 0
+    }
+  ],
+  "errors": [],
+  "types": [
+    {
+      "type": "safearea",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "scaffold",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 27,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "single",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "grid",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sticky",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 17,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "bottom-action",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 24,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "collapsing",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "hide-on-scroll-bar",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "inset",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "card",
+      "summary": {
+        "statesVisited": 1,
+        "actionsAttempted": 0,
+        "actionsDispatched": 0,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "elevated",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "outlined",
+      "summary": {
+        "statesVisited": 1,
+        "actionsAttempted": 0,
+        "actionsDispatched": 0,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "interactive-card",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "selectable-card",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "media-card",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "horizontal-card",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "membership",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "expandable-card",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "list",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "two-line",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "avatar-list",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "grouped-list",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "disclosure-row",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "swipe",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "reorder",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "indexed",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 28,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "bottom-nav",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 36,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "topbar",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "backstack",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 21,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "drawer",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "deep-link",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "anchors",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "rail",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 19,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "list-detail",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 56,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "tabs",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sliding-tabs",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "pills",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "segmented",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "scroll-tabs",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 19,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "icon-tabs",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "badge-tabs",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 10,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "swipe-pages",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "menu",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "pull-menu",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "context",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "action-sheet",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "share",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "filter",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 10,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "onboarding",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 10,
+        "actionsDispatched": 10,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-dots",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 10,
+        "actionsDispatched": 10,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "steps",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "coach",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 10,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "tracker",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "accordion",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "show-more",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "hierarchy",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "primary-button",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "secondary-button",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "outline-button",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "text-button",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "icon-button",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "fab",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 18,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "extended-fab",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 18,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "danger-button",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "loading-button",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "disabled-button",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "toggle-button",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "toolbar",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "text-input",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "outlined-input",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "filled-input",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "textarea",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "search-input",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "password",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "phone",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "otp",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "validation",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "inline-edit",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "mentions",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "rich-editor",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 20,
+        "actionsDispatched": 20,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 15,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "currency",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "color-picker",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "checkbox",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "radio",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "switch",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "checklist",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 10,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "wheel",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "bottom-picker",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "search-picker",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "cascade",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "filter-chips",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 10,
+        "actionsDispatched": 10,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 23,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "removable-chip",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "slider",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "range-slider",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "stepped-slider",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "stepper",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "vertical-slider",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "date",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 102,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "date-range",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 129,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "time",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "datetime",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 20,
+        "actionsDispatched": 20,
+        "noImmediateResponse": 3,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 125,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "month",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 20,
+        "actionsDispatched": 20,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 70,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "duration",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "time-slots",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "photo-picker",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 26,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "camera",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "upload",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 13,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "crop",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 22,
+        "actionsDispatched": 22,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 30,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "file-picker",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "recording",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "scanner",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 14,
+        "actionsDispatched": 14,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "rating",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "tap",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "long-press",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "swipe-dismiss",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "refresh",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "zoom",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 7,
+        "actionsDispatched": 7,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "double-tap",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "edge-back",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 21,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sheet",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "detents",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "standard-sheet",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "full-modal",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "alert",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "dialog",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "popover",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "lightbox",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 27,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "promotion",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 8,
+        "actionsDispatched": 8,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "unsaved",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "badge",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "status-tag",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "toast",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "snackbar",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "inline-message",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "banner",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "success",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "notification-card",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "haptic",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "spinner",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "skeleton",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "shimmer",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "progress",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 1,
+        "actionsDispatched": 1,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "circular",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 8,
+        "actionsDispatched": 8,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 11,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "load-more",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 13,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "cancel-task",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "empty",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "no-results",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "error",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "offline",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "permission-denied",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "session",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "unavailable",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "feed",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 18,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "carousel",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 19,
+        "actionsDispatched": 19,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 16,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "masonry",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "stories",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "fullscreen-feed",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 7,
+        "actionsDispatched": 7,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 10,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "infinite",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 19,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sticky-filter",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 39,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "metric",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "chart",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "bars",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "timeline",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "agenda",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 50,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "key-value",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "comparison",
+      "summary": {
+        "statesVisited": 1,
+        "actionsAttempted": 0,
+        "actionsDispatched": 0,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "product-card",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sku",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 18,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "quantity",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "cart",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 9,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "checkout",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "address",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 14,
+        "actionsDispatched": 14,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 16,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "coupon",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 9,
+        "actionsDispatched": 9,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "gallery",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 27,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "video",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "audio",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "comments",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 9,
+        "actionsDispatched": 9,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 15,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "permission",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "location",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 28,
+        "actionsDispatched": 28,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 14,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "notification",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "biometric",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 27,
+        "actionsDispatched": 27,
+        "noImmediateResponse": 3,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "handoff",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "keyboard",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 7,
+        "actionsDispatched": 7,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "sync",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "draft",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 16,
+        "actionsDispatched": 16,
+        "noImmediateResponse": 3,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "chat",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 8,
+        "actionsDispatched": 8,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "bubbles",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "stream",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "typing",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 6,
+        "actionsDispatched": 6,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "suggestions",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "regenerate",
+      "summary": {
+        "statesVisited": 2,
+        "actionsAttempted": 1,
+        "actionsDispatched": 1,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "ai-confirm",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 2,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "conversation-list",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "tool-card",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "citation",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "touch-target",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "large-text",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "reader",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "focus",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 12,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "contrast",
+      "summary": {
+        "statesVisited": 1,
+        "actionsAttempted": 0,
+        "actionsDispatched": 0,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 0,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "reduced-motion",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "adaptive",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 3,
+        "actionsDispatched": 3,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "landscape",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 20,
+        "actionsDispatched": 20,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 15,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "dark-mode",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "edge-to-edge",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "overflow",
+      "summary": {
+        "statesVisited": 3,
+        "actionsAttempted": 2,
+        "actionsDispatched": 2,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 1,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "restore",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 35,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-home",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 23,
+        "actionsDispatched": 23,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 26,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-auth",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 26,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-search",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 28,
+        "actionsDispatched": 28,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 7,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-filter",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 11,
+        "actionsDispatched": 11,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 19,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-product",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 28,
+        "actionsDispatched": 28,
+        "noImmediateResponse": 3,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 6,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-article",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 31,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-editor",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 16,
+        "actionsDispatched": 16,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 13,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-favorites",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 29,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-messages",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 8,
+        "actionsDispatched": 8,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 31,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-message",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 7,
+        "actionsDispatched": 7,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 17,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-profile",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 38,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-settings",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 18,
+        "actionsDispatched": 18,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 21,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-help",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 16,
+        "actionsDispatched": 16,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 21,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-cart",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 22,
+        "actionsDispatched": 22,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 18,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-order-list",
+      "summary": {
+        "statesVisited": 7,
+        "actionsAttempted": 9,
+        "actionsDispatched": 9,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 31,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-order-detail",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 12,
+        "actionsDispatched": 12,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 15,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-checkout",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 28,
+        "actionsDispatched": 28,
+        "noImmediateResponse": 4,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 8,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-cashier",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 13,
+        "actionsDispatched": 13,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 14,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "page-payment-result",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 28,
+        "actionsDispatched": 28,
+        "noImmediateResponse": 2,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "nav-push-return",
+      "summary": {
+        "statesVisited": 5,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 1,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 14,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "nav-modal",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 4,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "nav-replace",
+      "summary": {
+        "statesVisited": 4,
+        "actionsAttempted": 4,
+        "actionsDispatched": 4,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 3,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    },
+    {
+      "type": "nav-reset",
+      "summary": {
+        "statesVisited": 6,
+        "actionsAttempted": 5,
+        "actionsDispatched": 5,
+        "noImmediateResponse": 0,
+        "nativeOnlyResponse": 0,
+        "unexecutedControls": 5,
+        "structuralIssues": 0,
+        "runtimeExceptions": 0,
+        "semanticAssertions": 0
+      },
+      "runtimeExceptions": [],
+      "structuralIssues": []
+    }
+  ],
+  "review_disposition": {
+    "reviewed_by": "independent media_interactions agent and root",
+    "noImmediateResponse_total": 92,
+    "confirmed_dead_entry": {
+      "type": "refresh",
+      "label": "山间咖啡",
+      "fix": "改为实际详情入口，Escape关闭及原行回焦由final-integration浏览器脚本验证。"
+    },
+    "explained": {
+      "pointer_hold_control_exercised_by_generic_click": 1,
+      "already_focused": 4,
+      "already_at_top_or_smooth_scroll_not_yet_completed": 3,
+      "idempotent_selection_confirmation_clear_reset_or_existing_feedback": 83
+    },
+    "boundary": "通用入口审查不是语义正确证明。最终5项integration回归在此次入口扫描之后执行。"
+  }
+}

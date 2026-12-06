@@ -1,8 +1,19 @@
+import {installPatternRefinements} from '../src/demo-pattern-refinements.js';
+import {installListRefinements} from '../src/demo-list-refinements.js';
+import {installFeedRefinements} from '../src/demo-feed-refinements.js';
+import {installMiscRefinements} from '../src/demo-misc-refinements.js';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { terms,categories,stages,promptFor,getTerm } from '../src/data.js';
 import { lessons } from '../src/lessons.js';
 import { views } from '../src/demo-views.js';
+import {installCoreRefinements} from '../src/demo-core-refinements.js';
+import {installMediaRefinements} from '../src/demo-media-refinements.js';
+import {installStateRefinements} from '../src/demo-state-refinements.js';
+import {installFormRefinements} from '../src/demo-form-refinements.js';
+import {installPageExamples} from '../src/page-examples.js';
+import {pageJourneys} from '../src/terms-pages.js';
+installCoreRefinements(views);installMediaRefinements(views);installStateRefinements(views);installFormRefinements(views);installPageExamples(views);installFeedRefinements(views);installMiscRefinements(views);installListRefinements(views);installPatternRefinements(views);
 assert.equal(new Set(terms.map(t=>t.id)).size,terms.length,'Term IDs must be unique');
 assert.equal(stages.length,6);
 assert.equal(lessons.length,8);
@@ -20,3 +31,5 @@ const app=await readFile(new URL('../src/app.js',import.meta.url),'utf8');
 const featureBlock=app.match(/const feature=([\s\S]*?);/)[1];
 for(const id of featureBlock.matchAll(/'([a-z]+(?:-[a-z]+)+)'/g))assert(getTerm(id[1]),'Broken home feature '+id[1]);
 console.log(`Content checks passed: ${terms.length} terms, ${categories.length} categories, ${lessons.length} lessons, six stations; all demo variants and internal lesson/feature links validated.`);
+
+for(const journey of pageJourneys){for(const step of journey.steps)assert(getTerm(step.term),'Broken journey term '+step.term)}

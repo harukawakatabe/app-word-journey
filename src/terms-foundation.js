@@ -7,6 +7,7 @@ two-column-grid|双列网格|Two-column Grid|商品网格 / Grid|同类商品或
 sticky-header|吸顶标题|Sticky Header|固定分组标题|长内容滚动时仍需知道当前章节。|滚动列表，分组标题到顶后停留，下一组将其替换。|吸顶不代表所有顶栏永远占满屏幕。|sticky
 bottom-action|底部操作栏|Bottom Action Bar|固定 CTA 栏|提交、预订等主要动作需要随时可达。|按钮固定在屏幕底部安全区之上，正文预留等高空间。|它执行动作，不是切换主栏目的底部导航。|bottom-action
 collapsing-header|可收起顶栏|Collapsing Header|大标题收起 / Collapsing App Bar|浏览时希望给内容更多空间。|滚动时大标题缩成紧凑顶栏，回到顶部恢复。|不要让标题收起导致正文突然跳动。|collapsing
+scroll-hide-header|随滚动隐藏顶栏|Hide-on-scroll App Bar|滚动隐藏导航栏|浏览时希望连整条应用栏也暂时让出空间。|上滑内容时隐藏整条应用栏，向下回滑或回到顶部时恢复。|大标题缩成小标题，与整条顶栏隐藏，是两个不同模式。|hide-on-scroll-bar
 inset-group|内嵌分组|Inset Group|圆角分组 / Section|设置项需要按用途分组。|组内行共享容器，组间留白，每组有明确标题。|分组容器不是每行都加一张阴影卡。|inset`,
 cards:`
 basic-card|基础卡片|Card|内容卡片|把同一主题的信息聚在一起。|一张卡内放标题、摘要与辅助信息，层级清楚。|卡片是容器，不代表默认整卡可点。|card

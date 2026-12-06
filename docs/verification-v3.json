@@ -1,0 +1,466 @@
+{
+  "verified_on": "2026-12-06",
+  "release": "20261206-app-pages-v3",
+  "revision": "full portrait cards, collapsed prompts, page patterns and interaction correction",
+  "content": {
+    "terms": 234,
+    "categories": 29,
+    "stations": 6,
+    "lessons": 8,
+    "full_page_patterns": 19,
+    "navigation_patterns": 4,
+    "task_flows": 8
+  },
+  "browser_regression": {
+    "checks": 1418,
+    "passed": 1418,
+    "failed": [],
+    "suites": {
+      "broad": {
+        "checks": 545,
+        "passed": 545,
+        "failed": []
+      },
+      "independent": {
+        "checks": 58,
+        "passed": 58,
+        "failed": []
+      },
+      "mediaForm": {
+        "checks": 79,
+        "passed": 79,
+        "failed": []
+      },
+      "pages": {
+        "checks": 354,
+        "passed": 354,
+        "failed": []
+      },
+      "feed": {
+        "checks": 29,
+        "passed": 29,
+        "failed": []
+      },
+      "misc": {
+        "checks": 46,
+        "passed": 46,
+        "failed": []
+      },
+      "list": {
+        "checks": 22,
+        "passed": 22,
+        "failed": []
+      },
+      "zoom": {
+        "checks": 14,
+        "passed": 14,
+        "failed": []
+      },
+      "modal": {
+        "checks": 45,
+        "passed": 45,
+        "failed": []
+      },
+      "pattern": {
+        "checks": 221,
+        "passed": 221,
+        "failed": []
+      },
+      "integration": {
+        "checks": 5,
+        "passed": 5,
+        "failed": []
+      }
+    },
+    "full_report": "docs/verification-v3-browser.json",
+    "boundary": "包含双平台默认渲染、路由、卡片、Prompt、业务不变量、真实DOM状态与几何断言；不把所有断言都算作独立语义场景。"
+  },
+  "all_controls": {
+    "summary": {
+      "sourceTermCount": 234,
+      "sourceDemoTypeCount": 230,
+      "auditedTermCount": 234,
+      "auditedDemoTypeCount": 230,
+      "actionsDispatched": 1462,
+      "runtimeExceptions": 0,
+      "browserErrors": 0,
+      "structuralIssues": 0,
+      "noImmediateResponse": 92,
+      "nativeOnlyResponse": 0,
+      "semanticAssertions": 0
+    },
+    "report": "docs/verification-v3-controls.json",
+    "boundary": {
+      "actualDomEvents": true,
+      "trustedHardwareEvents": false,
+      "semanticAssertions": 0,
+      "android": "baseline geometry and control inventory",
+      "ios": "baseline plus bounded event graph",
+      "clipboard": "writeText stubbed; hashes and lengths only",
+      "localStorage": {
+        "keys": "wj-demo-* only",
+        "backedUp": 0,
+        "available": true,
+        "snapshotComplete": true,
+        "restored": true,
+        "otherKeysTouched": false
+      },
+      "timers": "Only immediate microtask completion; scheduled timers listed, not awaited.",
+      "noResponse": "Listed for human inspection; unchanged state or a changed UI never establishes semantic correctness."
+    }
+  },
+  "node_checks": {
+    "content": "234 terms x 7 render-state variants; IDs, required fields, English prompts, categories and links",
+    "state_controller": 134,
+    "misc_controller": 78,
+    "list_controller": 17,
+    "boundary": "Node契约检查不声称真实浏览器或原生能力验证"
+  },
+  "responsive_geometry": {
+    "320": [
+      {
+        "hash": "#/",
+        "width": 320,
+        "pageWidth": 305,
+        "overflow": false,
+        "phone": {
+          "width": 215,
+          "height": 465.828125,
+          "ratio": 2.166642441860465
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 287
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 320,
+        "pageWidth": 305,
+        "overflow": false,
+        "phone": {
+          "width": 215,
+          "height": 465.828125,
+          "ratio": 2.166642441860465
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 287
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 320,
+        "pageWidth": 305,
+        "overflow": false,
+        "phone": {
+          "width": 215,
+          "height": 465.828125,
+          "ratio": 2.166642441860465
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 287
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 320,
+        "pageWidth": 305,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 287
+      },
+      {
+        "hash": "#/pages",
+        "width": 320,
+        "pageWidth": 305,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 287
+      }
+    ],
+    "390": [
+      {
+        "hash": "#/",
+        "width": 390,
+        "pageWidth": 375,
+        "overflow": false,
+        "phone": {
+          "width": 285,
+          "height": 617.5,
+          "ratio": 2.1666666666666665
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 357
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 390,
+        "pageWidth": 375,
+        "overflow": false,
+        "phone": {
+          "width": 285,
+          "height": 617.5,
+          "ratio": 2.1666666666666665
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 357
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 390,
+        "pageWidth": 375,
+        "overflow": false,
+        "phone": {
+          "width": 285,
+          "height": 617.5,
+          "ratio": 2.1666666666666665
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 357
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 390,
+        "pageWidth": 375,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 357
+      },
+      {
+        "hash": "#/pages",
+        "width": 390,
+        "pageWidth": 375,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 357
+      }
+    ],
+    "768": [
+      {
+        "hash": "#/",
+        "width": 768,
+        "pageWidth": 753,
+        "overflow": false,
+        "phone": {
+          "width": 303.5,
+          "height": 657.578125,
+          "ratio": 2.1666495057660624
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 729
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 768,
+        "pageWidth": 753,
+        "overflow": false,
+        "phone": {
+          "width": 294.5,
+          "height": 638.078125,
+          "ratio": 2.1666489813242786
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 729
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 768,
+        "pageWidth": 753,
+        "overflow": false,
+        "phone": {
+          "width": 294.5,
+          "height": 638.078125,
+          "ratio": 2.1666489813242786
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 729
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 768,
+        "pageWidth": 753,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 729
+      },
+      {
+        "hash": "#/pages",
+        "width": 768,
+        "pageWidth": 753,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 729
+      }
+    ],
+    "1440": [
+      {
+        "hash": "#/",
+        "width": 1440,
+        "pageWidth": 1425,
+        "overflow": false,
+        "phone": {
+          "width": 254.328125,
+          "height": 551.0390625,
+          "ratio": 2.166646187872458
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 1308.5
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 1440,
+        "pageWidth": 1425,
+        "overflow": false,
+        "phone": {
+          "width": 336,
+          "height": 728,
+          "ratio": 2.1666666666666665
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 1308.5
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 1440,
+        "pageWidth": 1425,
+        "overflow": false,
+        "phone": {
+          "width": 261.328125,
+          "height": 566.2109375,
+          "ratio": 2.1666666666666665
+        },
+        "allCardPromptsCollapsed": true,
+        "navRight": 1308.5
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 1440,
+        "pageWidth": 1425,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 1308.5
+      },
+      {
+        "hash": "#/pages",
+        "width": 1440,
+        "pageWidth": 1425,
+        "overflow": false,
+        "phone": null,
+        "allCardPromptsCollapsed": true,
+        "navRight": 1308.5
+      }
+    ]
+  },
+  "native_browser_wheel": {
+    "large_to_compact": {
+      "scrollTop": 330,
+      "phase": "compact",
+      "largeOpacity": "0",
+      "compactOpacity": "1",
+      "toolbarTop": 219.3984375,
+      "screenTop": 219.3984375
+    },
+    "hide_upward": {
+      "scrollTop": 330,
+      "barHidden": true,
+      "transform": "matrix(1, 0, 0, 1, 0, -48.4)"
+    },
+    "restore_downward": {
+      "scrollTop": 180,
+      "barHidden": false,
+      "transform": "none"
+    }
+  },
+  "visual_review": [
+    "1440px landing first station, three complete portrait phones",
+    "1440px term detail, four facts before Prompt",
+    "390px full portrait card",
+    "390px three facts and collapsed Prompt/copy icon"
+  ],
+  "clipboard": "Exact Prompt payload matched in local final browser suite; trusted production CDP press/release wrote clipboard successfully while Prompt remained collapsed.",
+  "hosting": {
+    "target": "mainland",
+    "url": "https://app-workjourney.shawlab.top/",
+    "deployment_record": "../docs/deployment.json",
+    "release_path": "/var/www/app-workjourney/releases/20261206-app-pages-v3",
+    "public_https": 200,
+    "http_redirect": 301,
+    "asset_count": 25,
+    "all_asset_sha256_match": true,
+    "previous_release_preserved": "20261206-blue-prompt"
+  },
+  "evidence_boundary": "iOS/Android切换为教学视觉；系统权限、媒体、地图、支付与AI均为本地示例。未声称VoiceOver/TalkBack、真实支付或真机全量触摸验收。",
+  "production_smoke": {
+    "checks": 13,
+    "passed": 13,
+    "failed": [],
+    "results": [
+      {
+        "name": "official HTTPS host",
+        "pass": true
+      },
+      {
+        "name": "updated content counts",
+        "pass": true
+      },
+      {
+        "name": "eight task flows",
+        "pass": true
+      },
+      {
+        "name": "nineteen screens and four navigation modes",
+        "pass": true
+      },
+      {
+        "name": "landing full portrait cards",
+        "pass": true
+      },
+      {
+        "name": "landing fields and collapsed prompts",
+        "pass": true
+      },
+      {
+        "name": "lexicon card fields and copy icon",
+        "pass": true
+      },
+      {
+        "name": "detail four fields before Prompt",
+        "pass": true
+      },
+      {
+        "name": "full-page checkout demo active",
+        "pass": true
+      },
+      {
+        "name": "collapsing large title compact state",
+        "pass": true
+      },
+      {
+        "name": "station contains all assigned terms",
+        "pass": true
+      },
+      {
+        "name": "prompt expands in production",
+        "pass": true
+      },
+      {
+        "name": "prompt collapses and copy remains available",
+        "pass": true
+      }
+    ],
+    "copyTarget": {
+      "x": 702.5,
+      "y": 509.5390625
+    },
+    "url": "https://app-workjourney.shawlab.top/#/stage/start"
+  },
+  "production_clipboard": {
+    "toast": "已复制，可以粘贴给 AI 继续使用。",
+    "manualFallback": false,
+    "promptStillCollapsed": true,
+    "origin": "https://app-workjourney.shawlab.top"
+  }
+}

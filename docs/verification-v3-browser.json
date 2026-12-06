@@ -1,0 +1,6586 @@
+{
+  "broad": {
+    "checks": 545,
+    "passed": 545,
+    "failed": [],
+    "errors": [],
+    "terms": 234,
+    "categories": 29,
+    "lessons": 8
+  },
+  "independent": {
+    "audited_on": "2026-12-06",
+    "evidence_boundary": "semantic 只代表列出的浏览器状态转换；structural 只代表默认视图存在，不表示交互正确。系统能力、音视频与支付仍为本地模拟。",
+    "terms": 234,
+    "unique_demo_types": 230,
+    "semantic_checks": 58,
+    "passed": 58,
+    "failed": [],
+    "semantic": [
+      {
+        "demo_type": "bottom-picker",
+        "case": "取消恢复原值、确认才提交",
+        "pass": true
+      },
+      {
+        "demo_type": "filter",
+        "case": "取消不应用，确认才更新筛选",
+        "pass": true
+      },
+      {
+        "demo_type": "collapsing",
+        "case": "大标题收起并在回顶恢复",
+        "pass": true
+      },
+      {
+        "demo_type": "hide-on-scroll-bar",
+        "case": "整条隐藏与回滑恢复是独立模式",
+        "pass": true
+      },
+      {
+        "demo_type": "scaffold",
+        "case": "固定操作位于滚动正文之外",
+        "pass": true
+      },
+      {
+        "demo_type": "swipe-dismiss",
+        "case": "滑动达到阈值直接移除而非只揭示按钮",
+        "pass": true
+      },
+      {
+        "demo_type": "indexed",
+        "case": "字母索引真实定位分组",
+        "pass": true
+      },
+      {
+        "demo_type": "icon-tabs",
+        "case": "每个标签都包含图标与文字",
+        "pass": true
+      },
+      {
+        "demo_type": "badge-tabs",
+        "case": "打开未读后更新未读数字",
+        "pass": true
+      },
+      {
+        "demo_type": "list",
+        "case": "设置列表打开的详情与标题一致",
+        "pass": true
+      },
+      {
+        "demo_type": "disclosure-row",
+        "case": "设置列表打开的详情与标题一致",
+        "pass": true
+      },
+      {
+        "demo_type": "pull-menu",
+        "case": "下拉菜单锚定入口而非居中弹窗",
+        "pass": true
+      },
+      {
+        "demo_type": "popover",
+        "case": "气泡靠近入口并可关闭",
+        "pass": true
+      },
+      {
+        "demo_type": "menu",
+        "case": "删除真实移除原条目，撤销恢复",
+        "pass": true
+      },
+      {
+        "demo_type": "context",
+        "case": "删除真实移除原条目，撤销恢复",
+        "pass": true
+      },
+      {
+        "demo_type": "action-sheet",
+        "case": "删除真实移除原条目，撤销恢复",
+        "pass": true
+      },
+      {
+        "demo_type": "search-picker",
+        "case": "搜索后选项写回表单",
+        "pass": true
+      },
+      {
+        "demo_type": "onboarding",
+        "case": "跳过真正进入主界面",
+        "pass": true
+      },
+      {
+        "demo_type": "full-modal",
+        "case": "未保存关闭需要确认",
+        "pass": true
+      },
+      {
+        "demo_type": "unsaved",
+        "case": "放弃修改恢复草稿并离开编辑页",
+        "pass": true
+      },
+      {
+        "demo_type": "password",
+        "case": "显隐后内容与光标保留",
+        "pass": true
+      },
+      {
+        "demo_type": "rail",
+        "case": "窄屏底部导航、宽屏导航轨保留目的地",
+        "pass": true
+      },
+      {
+        "demo_type": "stepper",
+        "case": "数量范围与按钮禁用",
+        "pass": true
+      },
+      {
+        "demo_type": "date-range",
+        "case": "反向选择生成有序日期区间",
+        "pass": true
+      },
+      {
+        "demo_type": "rating",
+        "case": "星级从未评分到明确评分",
+        "pass": true
+      },
+      {
+        "demo_type": "reorder",
+        "case": "编辑后替代按钮真实重排",
+        "pass": true
+      },
+      {
+        "demo_type": "zoom",
+        "case": "缩放后可重置",
+        "pass": true
+      },
+      {
+        "demo_type": "checkout",
+        "case": "没有选择商品不能结算",
+        "pass": true
+      },
+      {
+        "demo_type": "coupon",
+        "case": "不可用优惠不能应用",
+        "pass": true
+      },
+      {
+        "demo_type": "stream",
+        "case": "开始流式时不闪回完整默认答案",
+        "pass": true
+      },
+      {
+        "demo_type": "stream",
+        "case": "停止后不继续输出",
+        "pass": true
+      },
+      {
+        "demo_type": "chat",
+        "case": "发送失败保留输入，重试后提交",
+        "pass": true
+      },
+      {
+        "demo_type": "typing",
+        "case": "等待可取消并可重试",
+        "pass": true
+      },
+      {
+        "demo_type": "tool-card",
+        "case": "工具失败不伪装成功，可重试",
+        "pass": true
+      },
+      {
+        "demo_type": "ai-confirm",
+        "case": "取消计划不执行，重新发起才可确认",
+        "pass": true
+      },
+      {
+        "demo_type": "spinner",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "skeleton",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "shimmer",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "circular",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "load-more",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "infinite",
+        "case": "失败后重试完成且保留已有内容",
+        "pass": true
+      },
+      {
+        "demo_type": "empty",
+        "case": "创建第一条收藏经历输入和保存",
+        "pass": true
+      },
+      {
+        "demo_type": "no-results",
+        "case": "清空无结果查询后展示真实匹配结果",
+        "pass": true
+      },
+      {
+        "demo_type": "error",
+        "case": "请求失败重试保留未提交输入",
+        "pass": true
+      },
+      {
+        "demo_type": "offline",
+        "case": "重连期间与再次离线均保留缓存",
+        "pass": true
+      },
+      {
+        "demo_type": "unavailable",
+        "case": "不可用内容提供不同目的地",
+        "pass": true
+      },
+      {
+        "demo_type": "permission-denied",
+        "case": "手动替代入口进入可编辑选择流程",
+        "pass": true
+      },
+      {
+        "demo_type": "session",
+        "case": "重新登录保留返回任务说明",
+        "pass": true
+      },
+      {
+        "demo_type": "session",
+        "case": "错误验证码保留输入，正确验证码回到原任务",
+        "pass": true
+      },
+      {
+        "demo_type": "bubbles",
+        "case": "发送中与失败状态可恢复到已发送",
+        "pass": true
+      },
+      {
+        "demo_type": "chat",
+        "case": "取消附件不提交，选中附件才写回",
+        "pass": true
+      },
+      {
+        "demo_type": "conversation-list",
+        "case": "筛选会话后进入对应消息并返回",
+        "pass": true
+      },
+      {
+        "demo_type": "location",
+        "case": "搜索、选点、手动地址分别能确认",
+        "pass": true
+      },
+      {
+        "demo_type": "biometric",
+        "case": "可模拟失败并使用替代验证",
+        "pass": true
+      },
+      {
+        "demo_type": "handoff",
+        "case": "回到 APP 不直接认为完成",
+        "pass": true
+      },
+      {
+        "demo_type": "keyboard",
+        "case": "键盘出现压缩正文并保留提交入口",
+        "pass": true
+      },
+      {
+        "demo_type": "restore",
+        "case": "中断恢复页面、输入、所选项与列表位置",
+        "pass": true
+      },
+      {
+        "demo_type": "reader",
+        "case": "状态输出使用可播报语义",
+        "pass": true
+      }
+    ],
+    "structural": [
+      {
+        "demo_type": "safearea",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "scaffold",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "single",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "grid",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sticky",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "bottom-action",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "collapsing",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "hide-on-scroll-bar",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "inset",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "elevated",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "outlined",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "interactive-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "selectable-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "media-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "horizontal-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "membership",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "expandable-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "list",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "two-line",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "avatar-list",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "grouped-list",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "disclosure-row",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "swipe",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "reorder",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "indexed",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "bottom-nav",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "topbar",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "backstack",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "drawer",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "deep-link",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "anchors",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "rail",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "list-detail",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "tabs",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sliding-tabs",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "pills",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "segmented",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "scroll-tabs",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "icon-tabs",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "badge-tabs",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "swipe-pages",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "menu",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "pull-menu",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "context",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "action-sheet",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "share",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "filter",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "onboarding",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-dots",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "steps",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "coach",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "tracker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "accordion",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "show-more",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "hierarchy",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "primary-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "secondary-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "outline-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "text-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "icon-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "fab",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "extended-fab",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "danger-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "loading-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "disabled-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "toggle-button",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "toolbar",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "text-input",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "outlined-input",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "filled-input",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "textarea",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "search-input",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "password",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "phone",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "otp",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "validation",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "inline-edit",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "mentions",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "rich-editor",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "currency",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "color-picker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "checkbox",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "radio",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "switch",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "checklist",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "wheel",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "bottom-picker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "search-picker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "cascade",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "filter-chips",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "removable-chip",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "slider",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "range-slider",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "stepped-slider",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "stepper",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "vertical-slider",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "date",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "date-range",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "time",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "datetime",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "month",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "duration",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "time-slots",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "photo-picker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "camera",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "upload",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "crop",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "file-picker",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "recording",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "scanner",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "rating",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "tap",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "long-press",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "swipe-dismiss",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "refresh",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "zoom",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "double-tap",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "edge-back",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sheet",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "detents",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "standard-sheet",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "full-modal",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "alert",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "dialog",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "popover",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "lightbox",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "promotion",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "unsaved",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "badge",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "status-tag",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "toast",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "snackbar",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "inline-message",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "banner",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "success",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "notification-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "haptic",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "spinner",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "skeleton",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "shimmer",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "progress",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "circular",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "load-more",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "cancel-task",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "empty",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "no-results",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "error",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "offline",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "permission-denied",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "session",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "unavailable",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "feed",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "carousel",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "masonry",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "stories",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "fullscreen-feed",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "infinite",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sticky-filter",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "metric",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "chart",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "bars",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "timeline",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "agenda",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "key-value",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "comparison",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "product-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sku",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "quantity",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "cart",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "checkout",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "address",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "coupon",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "gallery",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "video",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "audio",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "comments",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "permission",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "location",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "notification",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "biometric",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "handoff",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "keyboard",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "sync",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "draft",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "chat",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "bubbles",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "stream",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "typing",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "suggestions",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "regenerate",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "ai-confirm",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "conversation-list",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "tool-card",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "citation",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "touch-target",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "large-text",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "reader",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "focus",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "contrast",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "reduced-motion",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "adaptive",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "landscape",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "dark-mode",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "edge-to-edge",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "overflow",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "restore",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-home",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-auth",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-search",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-filter",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-product",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-article",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-editor",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-favorites",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-messages",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-message",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-profile",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-settings",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-help",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-cart",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-order-list",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-order-detail",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-checkout",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-cashier",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "page-payment-result",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "nav-push-return",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "nav-modal",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "nav-replace",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      },
+      {
+        "demo_type": "nav-reset",
+        "has_screen": true,
+        "has_fallback": false,
+        "status": "render_only_not_semantic_verification"
+      }
+    ],
+    "coverage_by_term": [
+      {
+        "term_id": "safe-area",
+        "demo_type": "safearea",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "screen-scaffold",
+        "demo_type": "scaffold",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "single-column",
+        "demo_type": "single",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "two-column-grid",
+        "demo_type": "grid",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "sticky-header",
+        "demo_type": "sticky",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "bottom-action",
+        "demo_type": "bottom-action",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "collapsing-header",
+        "demo_type": "collapsing",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "scroll-hide-header",
+        "demo_type": "hide-on-scroll-bar",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "inset-group",
+        "demo_type": "inset",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "basic-card",
+        "demo_type": "card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "elevated-card",
+        "demo_type": "elevated",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "outlined-card",
+        "demo_type": "outlined",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "interactive-card",
+        "demo_type": "interactive-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "selectable-card",
+        "demo_type": "selectable-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "media-card",
+        "demo_type": "media-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "horizontal-card",
+        "demo_type": "horizontal-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "membership-card",
+        "demo_type": "membership",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "expandable-card",
+        "demo_type": "expandable-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "basic-list",
+        "demo_type": "list",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "two-line-list",
+        "demo_type": "two-line",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "avatar-list",
+        "demo_type": "avatar-list",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "grouped-list",
+        "demo_type": "grouped-list",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "disclosure-row",
+        "demo_type": "disclosure-row",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "swipe-actions",
+        "demo_type": "swipe",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "reorder-list",
+        "demo_type": "reorder",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "indexed-list",
+        "demo_type": "indexed",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "tab-bar",
+        "demo_type": "bottom-nav",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "top-app-bar",
+        "demo_type": "topbar",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "back-stack",
+        "demo_type": "backstack",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "navigation-drawer",
+        "demo_type": "drawer",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "deep-link",
+        "demo_type": "deep-link",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "anchor-sections",
+        "demo_type": "anchors",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "navigation-rail",
+        "demo_type": "rail",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "list-detail",
+        "demo_type": "list-detail",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "underline-tabs",
+        "demo_type": "tabs",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "sliding-tabs",
+        "demo_type": "sliding-tabs",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "pill-tabs",
+        "demo_type": "pills",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "segmented-control",
+        "demo_type": "segmented",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "scrollable-tabs",
+        "demo_type": "scroll-tabs",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "icon-label-tabs",
+        "demo_type": "icon-tabs",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "badge-tabs",
+        "demo_type": "badge-tabs",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "swipe-pages",
+        "demo_type": "swipe-pages",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "overflow-menu",
+        "demo_type": "menu",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "pull-down-menu",
+        "demo_type": "pull-menu",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "context-menu",
+        "demo_type": "context",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "action-sheet",
+        "demo_type": "action-sheet",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "share-sheet",
+        "demo_type": "share",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "filter-menu",
+        "demo_type": "filter",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "onboarding",
+        "demo_type": "onboarding",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "page-indicator",
+        "demo_type": "page-dots",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "step-progress",
+        "demo_type": "steps",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "coach-mark",
+        "demo_type": "coach",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "order-tracker",
+        "demo_type": "tracker",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "accordion",
+        "demo_type": "accordion",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "show-more",
+        "demo_type": "show-more",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "nested-category",
+        "demo_type": "hierarchy",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "primary-button",
+        "demo_type": "primary-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "secondary-button",
+        "demo_type": "secondary-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "outline-button",
+        "demo_type": "outline-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "text-button",
+        "demo_type": "text-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "icon-button",
+        "demo_type": "icon-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "fab",
+        "demo_type": "fab",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "extended-fab",
+        "demo_type": "extended-fab",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "destructive-button",
+        "demo_type": "danger-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "loading-button",
+        "demo_type": "loading-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "disabled-button",
+        "demo_type": "disabled-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "toggle-button",
+        "demo_type": "toggle-button",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "toolbar",
+        "demo_type": "toolbar",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "text-field",
+        "demo_type": "text-input",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "outlined-field",
+        "demo_type": "outlined-input",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "filled-field",
+        "demo_type": "filled-input",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "textarea",
+        "demo_type": "textarea",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "search-field",
+        "demo_type": "search-input",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "password-field",
+        "demo_type": "password",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "phone-field",
+        "demo_type": "phone",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "otp-input",
+        "demo_type": "otp",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "input-error",
+        "demo_type": "validation",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "inline-edit",
+        "demo_type": "inline-edit",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "mention-input",
+        "demo_type": "mentions",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "rich-text-editor",
+        "demo_type": "rich-editor",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "currency-input",
+        "demo_type": "currency",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "color-picker",
+        "demo_type": "color-picker",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "checkbox",
+        "demo_type": "checkbox",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "radio-group",
+        "demo_type": "radio",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "switch",
+        "demo_type": "switch",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "checklist",
+        "demo_type": "checklist",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "picker-wheel",
+        "demo_type": "wheel",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "bottom-picker",
+        "demo_type": "bottom-picker",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "searchable-picker",
+        "demo_type": "search-picker",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "cascading-picker",
+        "demo_type": "cascade",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "filter-chips",
+        "demo_type": "filter-chips",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "removable-chip",
+        "demo_type": "removable-chip",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "slider",
+        "demo_type": "slider",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "range-slider",
+        "demo_type": "range-slider",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "stepped-slider",
+        "demo_type": "stepped-slider",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "numeric-stepper",
+        "demo_type": "stepper",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "vertical-slider",
+        "demo_type": "vertical-slider",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "date-picker",
+        "demo_type": "date",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "date-range",
+        "demo_type": "date-range",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "time-picker",
+        "demo_type": "time",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "datetime-picker",
+        "demo_type": "datetime",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "month-picker",
+        "demo_type": "month",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "duration-picker",
+        "demo_type": "duration",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "appointment-slots",
+        "demo_type": "time-slots",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "photo-picker",
+        "demo_type": "photo-picker",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "camera-capture",
+        "demo_type": "camera",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "image-upload",
+        "demo_type": "upload",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "image-crop",
+        "demo_type": "crop",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "file-picker",
+        "demo_type": "file-picker",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "voice-recording",
+        "demo_type": "recording",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "qr-scanner",
+        "demo_type": "scanner",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "rating",
+        "demo_type": "rating",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "tap",
+        "demo_type": "tap",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "long-press",
+        "demo_type": "long-press",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "swipe-dismiss",
+        "demo_type": "swipe-dismiss",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "pull-refresh",
+        "demo_type": "refresh",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "drag-reorder",
+        "demo_type": "reorder",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "pinch-zoom",
+        "demo_type": "zoom",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "double-tap",
+        "demo_type": "double-tap",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "edge-back",
+        "demo_type": "edge-back",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "modal-sheet",
+        "demo_type": "sheet",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "resizable-sheet",
+        "demo_type": "detents",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "standard-sheet",
+        "demo_type": "standard-sheet",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "full-screen-modal",
+        "demo_type": "full-modal",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "alert-dialog",
+        "demo_type": "alert",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "information-dialog",
+        "demo_type": "dialog",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "popover",
+        "demo_type": "popover",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "lightbox",
+        "demo_type": "lightbox",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "popup-notice",
+        "demo_type": "promotion",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "unsaved-changes",
+        "demo_type": "unsaved",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "badge",
+        "demo_type": "badge",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "status-tag",
+        "demo_type": "status-tag",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "toast",
+        "demo_type": "toast",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "snackbar",
+        "demo_type": "snackbar",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "inline-message",
+        "demo_type": "inline-message",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "banner",
+        "demo_type": "banner",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "success-feedback",
+        "demo_type": "success",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "notification-card",
+        "demo_type": "notification-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "haptic-feedback",
+        "demo_type": "haptic",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "spinner",
+        "demo_type": "spinner",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "skeleton",
+        "demo_type": "skeleton",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "shimmer",
+        "demo_type": "shimmer",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "linear-progress",
+        "demo_type": "progress",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "circular-progress",
+        "demo_type": "circular",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "load-more",
+        "demo_type": "load-more",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "cancelable-task",
+        "demo_type": "cancel-task",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "empty-state",
+        "demo_type": "empty",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "no-results",
+        "demo_type": "no-results",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "network-error",
+        "demo_type": "error",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "offline-state",
+        "demo_type": "offline",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "permission-denied",
+        "demo_type": "permission-denied",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "session-expired",
+        "demo_type": "session",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "unavailable-content",
+        "demo_type": "unavailable",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "vertical-feed",
+        "demo_type": "feed",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "horizontal-carousel",
+        "demo_type": "carousel",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "masonry",
+        "demo_type": "masonry",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "stories",
+        "demo_type": "stories",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "full-screen-feed",
+        "demo_type": "fullscreen-feed",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "infinite-scroll",
+        "demo_type": "infinite",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "sticky-filters",
+        "demo_type": "sticky-filter",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "metric-summary",
+        "demo_type": "metric",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "trend-chart",
+        "demo_type": "chart",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "bar-chart",
+        "demo_type": "bars",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "timeline",
+        "demo_type": "timeline",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "calendar-agenda",
+        "demo_type": "agenda",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "key-value",
+        "demo_type": "key-value",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "comparison",
+        "demo_type": "comparison",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "product-card",
+        "demo_type": "product-card",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "sku-picker",
+        "demo_type": "sku",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "quantity-selector",
+        "demo_type": "quantity",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "cart-row",
+        "demo_type": "cart",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "checkout-bar",
+        "demo_type": "checkout",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "address-card",
+        "demo_type": "address",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "coupon-picker",
+        "demo_type": "coupon",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "image-gallery",
+        "demo_type": "gallery",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "image-viewer",
+        "demo_type": "zoom",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "video-player",
+        "demo_type": "video",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "audio-player",
+        "demo_type": "audio",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "comment-thread",
+        "demo_type": "comments",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "expandable-text",
+        "demo_type": "show-more",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "permission-request",
+        "demo_type": "permission",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "location-picker",
+        "demo_type": "location",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "push-opt-in",
+        "demo_type": "notification",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "biometric",
+        "demo_type": "biometric",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "system-share",
+        "demo_type": "share",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "app-link-return",
+        "demo_type": "handoff",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "keyboard-avoidance",
+        "demo_type": "keyboard",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "pull-to-sync",
+        "demo_type": "sync",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "local-draft",
+        "demo_type": "draft",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "chat-composer",
+        "demo_type": "chat",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "message-bubble",
+        "demo_type": "bubbles",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "streaming-message",
+        "demo_type": "stream",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "typing-indicator",
+        "demo_type": "typing",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "suggestion-chips",
+        "demo_type": "suggestions",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "regenerate",
+        "demo_type": "regenerate",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "action-confirmation",
+        "demo_type": "ai-confirm",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "conversation-list",
+        "demo_type": "conversation-list",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "tool-call-card",
+        "demo_type": "tool-card",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "citation-chip",
+        "demo_type": "citation",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "touch-target",
+        "demo_type": "touch-target",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "dynamic-text",
+        "demo_type": "large-text",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "screen-reader",
+        "demo_type": "reader",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "focus-order",
+        "demo_type": "focus",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "non-color-state",
+        "demo_type": "contrast",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "reduced-motion",
+        "demo_type": "reduced-motion",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "responsive-window",
+        "demo_type": "adaptive",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "landscape",
+        "demo_type": "landscape",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "dark-mode",
+        "demo_type": "dark-mode",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "edge-to-edge",
+        "demo_type": "edge-to-edge",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "text-overflow",
+        "demo_type": "overflow",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "state-restoration",
+        "demo_type": "restore",
+        "dynamic_status": "listed_core_scenarios_executed"
+      },
+      {
+        "term_id": "home-page",
+        "demo_type": "page-home",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "login-page",
+        "demo_type": "page-auth",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "search-page",
+        "demo_type": "page-search",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "filter-page",
+        "demo_type": "page-filter",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "product-detail-page",
+        "demo_type": "page-product",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "article",
+        "demo_type": "page-article",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "publish-page",
+        "demo_type": "page-editor",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "favorites-page",
+        "demo_type": "page-favorites",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "message-list-page",
+        "demo_type": "page-messages",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "message-detail-page",
+        "demo_type": "page-message",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "profile-page",
+        "demo_type": "page-profile",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "settings-page",
+        "demo_type": "page-settings",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "help-page",
+        "demo_type": "page-help",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "cart-page",
+        "demo_type": "page-cart",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "order-list-page",
+        "demo_type": "page-order-list",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "order-detail-page",
+        "demo_type": "page-order-detail",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "checkout-page",
+        "demo_type": "page-checkout",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "cashier-page",
+        "demo_type": "page-cashier",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "payment-result",
+        "demo_type": "page-payment-result",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "push-navigation",
+        "demo_type": "nav-push-return",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "modal-navigation",
+        "demo_type": "nav-modal",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "replace-navigation",
+        "demo_type": "nav-replace",
+        "dynamic_status": "render_only_not_semantic_verified"
+      },
+      {
+        "term_id": "reset-navigation",
+        "demo_type": "nav-reset",
+        "dynamic_status": "render_only_not_semantic_verified"
+      }
+    ]
+  },
+  "mediaForm": {
+    "checks": 79,
+    "passed": 79,
+    "failed": [],
+    "results": [
+      {
+        "name": "photo picker cancel does not commit",
+        "pass": true
+      },
+      {
+        "name": "photo picker confirms selected set",
+        "pass": true
+      },
+      {
+        "name": "photo cancel preserves previous confirmation",
+        "pass": true
+      },
+      {
+        "name": "camera waits for explicit use",
+        "pass": true
+      },
+      {
+        "name": "camera retakes in viewfinder",
+        "pass": true
+      },
+      {
+        "name": "camera use confirms local picture",
+        "pass": true
+      },
+      {
+        "name": "camera cancel preserves earlier picture",
+        "pass": true
+      },
+      {
+        "name": "scanner exposes failure and manual alternative",
+        "pass": true
+      },
+      {
+        "name": "manual scanner input is a pending result",
+        "pass": true
+      },
+      {
+        "name": "scan result needs explicit use",
+        "pass": true
+      },
+      {
+        "name": "first file can be confirmed",
+        "pass": true
+      },
+      {
+        "name": "file cancellation retains original attachment",
+        "pass": true
+      },
+      {
+        "name": "crop pointer drag changes draft",
+        "pass": true
+      },
+      {
+        "name": "crop cancel restores confirmed crop",
+        "pass": true
+      },
+      {
+        "name": "gallery viewer fills phone content area",
+        "pass": true
+      },
+      {
+        "name": "gallery next changes image",
+        "pass": true
+      },
+      {
+        "name": "gallery zoom changes image scale",
+        "pass": true
+      },
+      {
+        "name": "gallery Escape closes viewer",
+        "pass": true
+      },
+      {
+        "name": "gallery focus returns to grid trigger",
+        "pass": true
+      },
+      {
+        "name": "lightbox viewer fills phone content area",
+        "pass": true
+      },
+      {
+        "name": "lightbox next changes image",
+        "pass": true
+      },
+      {
+        "name": "lightbox zoom changes image scale",
+        "pass": true
+      },
+      {
+        "name": "lightbox Escape closes viewer",
+        "pass": true
+      },
+      {
+        "name": "lightbox focus returns to grid trigger",
+        "pass": true
+      },
+      {
+        "name": "hold begins recording without destroying hold target",
+        "pass": true
+      },
+      {
+        "name": "upward release cancels recording",
+        "pass": true
+      },
+      {
+        "name": "recording stops in preview state without sending",
+        "pass": true
+      },
+      {
+        "name": "recording has an explicit preview state",
+        "pass": true
+      },
+      {
+        "name": "recording sends only on explicit action",
+        "pass": true
+      },
+      {
+        "name": "upload starts one file and queues another",
+        "pass": true
+      },
+      {
+        "name": "single failure does not become fake all-success",
+        "pass": true
+      },
+      {
+        "name": "failed upload retries independently",
+        "pass": true
+      },
+      {
+        "name": "upload removal affects only requested row",
+        "pass": true
+      },
+      {
+        "name": "video stops at its declared duration",
+        "pass": true
+      },
+      {
+        "name": "video pause preserves progress",
+        "pass": true
+      },
+      {
+        "name": "audio stops at its declared duration",
+        "pass": true
+      },
+      {
+        "name": "audio pause preserves progress",
+        "pass": true
+      },
+      {
+        "name": "outlined-input blank field shows accessible error",
+        "pass": true
+      },
+      {
+        "name": "outlined-input correction clears error",
+        "pass": true
+      },
+      {
+        "name": "outlined-input disabled demo disables input",
+        "pass": true
+      },
+      {
+        "name": "filled-input blank field shows accessible error",
+        "pass": true
+      },
+      {
+        "name": "filled-input correction clears error",
+        "pass": true
+      },
+      {
+        "name": "filled-input disabled demo disables input",
+        "pass": true
+      },
+      {
+        "name": "textarea keeps pasted text beyond limit",
+        "pass": true
+      },
+      {
+        "name": "textarea blocks over-limit submit with explanation",
+        "pass": true
+      },
+      {
+        "name": "textarea re-enables submit after correction",
+        "pass": true
+      },
+      {
+        "name": "phone binds selected prefix to national number",
+        "pass": true
+      },
+      {
+        "name": "phone validates according to selected example rule",
+        "pass": true
+      },
+      {
+        "name": "validation displays error",
+        "pass": true
+      },
+      {
+        "name": "correcting email clears error without another submit",
+        "pass": true
+      },
+      {
+        "name": "wheel does not commit tentative value",
+        "pass": true
+      },
+      {
+        "name": "wheel cancel restores value",
+        "pass": true
+      },
+      {
+        "name": "wheel confirmation writes back",
+        "pass": true
+      },
+      {
+        "name": "filter chips initially show all local records",
+        "pass": true
+      },
+      {
+        "name": "chips update actual result set",
+        "pass": true
+      },
+      {
+        "name": "clear filters restores results",
+        "pass": true
+      },
+      {
+        "name": "two thumbs share one visible track",
+        "pass": true
+      },
+      {
+        "name": "lower thumb cannot cross upper thumb",
+        "pass": true
+      },
+      {
+        "name": "range input node survives movement",
+        "pass": true
+      },
+      {
+        "name": "upper thumb cannot cross lower thumb",
+        "pass": true
+      },
+      {
+        "name": "range summary reflects clamped values",
+        "pass": true
+      },
+      {
+        "name": "time slot starts with no implicit selection",
+        "pass": true
+      },
+      {
+        "name": "zero-index slot clearly replaces later selection",
+        "pass": true
+      },
+      {
+        "name": "sold-out slot is disabled",
+        "pass": true
+      },
+      {
+        "name": "internal favorite does not open detail",
+        "pass": true
+      },
+      {
+        "name": "whole-card action opens intended detail",
+        "pass": true
+      },
+      {
+        "name": "return preserves favorite",
+        "pass": true
+      },
+      {
+        "name": "media card retains content and image placeholder",
+        "pass": true
+      },
+      {
+        "name": "media card retry restores image",
+        "pass": true
+      },
+      {
+        "name": "horizontal card opens detail",
+        "pass": true
+      },
+      {
+        "name": "horizontal card returns to original layout",
+        "pass": true
+      },
+      {
+        "name": "membership includes tier",
+        "pass": true
+      },
+      {
+        "name": "membership opens benefits",
+        "pass": true
+      },
+      {
+        "name": "address cancel retains original record",
+        "pass": true
+      },
+      {
+        "name": "address save changes only edited record",
+        "pass": true
+      },
+      {
+        "name": "reorder starts outside editing mode",
+        "pass": true
+      },
+      {
+        "name": "edit mode exposes drag handles",
+        "pass": true
+      },
+      {
+        "name": "visible move-up changes list order",
+        "pass": true
+      },
+      {
+        "name": "done preserves order and hides handles",
+        "pass": true
+      }
+    ],
+    "scope": "browser DOM, pointer-event and local state checks; no real device media or network services"
+  },
+  "pages": {
+    "running": false,
+    "startedAt": "2026-12-06T05:10:08.116Z",
+    "finishedAt": "2026-12-06T05:10:10.709Z",
+    "method": "真实浏览器 DOM 按钮/input 事件推进；只读内部状态核对订单业务不变量，没有直接写 host.state；离屏真实布局 320×680，不等同真机触摸验收。",
+    "checks": 354,
+    "passed": 354,
+    "failed": [],
+    "uncaughtErrors": [],
+    "results": [
+      {
+        "name": "home-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "home-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "home-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "home-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "home-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "home-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "home-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "home-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "home-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "home-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "home-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "login-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "login-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "login-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "login-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "login-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "login-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "login-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "login-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "login-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "login-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "login-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "search-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "search-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "search-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "search-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "search-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "search-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "search-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "search-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "search-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "search-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "search-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "filter-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "filter-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "filter-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "filter-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "filter-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "filter-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "filter-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "filter-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "filter-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "filter-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "filter-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "product-detail-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "article：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "article / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "article / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "article / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "article / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "article / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "article / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "article / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "article / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "article / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "article / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "publish-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "publish-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "publish-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "publish-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "publish-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "publish-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "publish-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "publish-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "publish-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "publish-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "publish-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "favorites-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "favorites-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "message-list-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "message-list-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "message-detail-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "profile-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "profile-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "profile-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "profile-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "profile-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "profile-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "profile-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "profile-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "profile-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "profile-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "profile-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "settings-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "settings-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "settings-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "settings-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "settings-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "settings-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "settings-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "settings-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "settings-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "settings-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "settings-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "help-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "help-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "help-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "help-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "help-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "help-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "help-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "help-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "help-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "help-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "help-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "cart-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "cart-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "cart-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "cart-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "cart-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "cart-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "cart-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "cart-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "cart-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "cart-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "cart-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "order-list-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "order-list-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "order-detail-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "checkout-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "checkout-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "cashier-page：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "cashier-page / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "payment-result：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "payment-result / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "payment-result / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "payment-result / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "payment-result / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "payment-result / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "payment-result / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "payment-result / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "payment-result / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "payment-result / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "payment-result / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "push-navigation：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "push-navigation / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "modal-navigation / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "replace-navigation / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation：词条接入对应示例",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / ios：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / ios：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / ios：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / ios：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / ios：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / android：初始页面正确",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / android：页面标题对应任务",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / android：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / android：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "reset-navigation / android：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "订单列表初始显示三笔样例",
+        "pass": true
+      },
+      {
+        "name": "待付款筛选只显示对应订单",
+        "pass": true
+      },
+      {
+        "name": "订单摘要进入对应详情",
+        "pass": true
+      },
+      {
+        "name": "从详情返回订单列表",
+        "pass": true
+      },
+      {
+        "name": "返回保留原筛选与结果",
+        "pass": true
+      },
+      {
+        "name": "已确认订单显示待出行",
+        "pass": true
+      },
+      {
+        "name": "已确认订单没有再次付款入口",
+        "pass": true
+      },
+      {
+        "name": "结算初始金额对应单件商品",
+        "pass": true
+      },
+      {
+        "name": "增加数量后重算金额",
+        "pass": true
+      },
+      {
+        "name": "配送费用计入总价",
+        "pass": true
+      },
+      {
+        "name": "优惠扣减后总价正确",
+        "pass": true
+      },
+      {
+        "name": "取消地址选择不改变已应用地址",
+        "pass": true
+      },
+      {
+        "name": "确认地址后才写回页面",
+        "pass": true
+      },
+      {
+        "name": "提交期间阻止重复提交",
+        "pass": true
+      },
+      {
+        "name": "提交失败仍在结算页",
+        "pass": true
+      },
+      {
+        "name": "提交失败显示可理解原因",
+        "pass": true
+      },
+      {
+        "name": "提交失败保留备注",
+        "pass": true
+      },
+      {
+        "name": "提交失败没有增加订单",
+        "pass": true
+      },
+      {
+        "name": "提交成功进入收银台而非支付成功页",
+        "pass": true
+      },
+      {
+        "name": "收银台金额对应已提交快照",
+        "pass": true
+      },
+      {
+        "name": "创建的是待付款订单",
+        "pass": true
+      },
+      {
+        "name": "发起支付先进入待确认",
+        "pass": true
+      },
+      {
+        "name": "提交支付不提前标成已支付",
+        "pass": true
+      },
+      {
+        "name": "查询期间防止重复查询",
+        "pass": true
+      },
+      {
+        "name": "没有成功证据时查询仍待确认",
+        "pass": true
+      },
+      {
+        "name": "明确成功回执才显示成功",
+        "pass": true
+      },
+      {
+        "name": "查看订单反映已确认支付",
+        "pass": true
+      },
+      {
+        "name": "结果返回不重复压入订单详情",
+        "pass": true
+      },
+      {
+        "name": "订单流程结果：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "订单流程结果：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "选择支付方式有明确选中态",
+        "pass": true
+      },
+      {
+        "name": "取消支付回到待付款订单",
+        "pass": true
+      },
+      {
+        "name": "取消支付后返回只回一层",
+        "pass": true
+      },
+      {
+        "name": "失败结果没有显示为成功",
+        "pass": true
+      },
+      {
+        "name": "失败后重试仍针对同一待付款订单",
+        "pass": true
+      },
+      {
+        "name": "重试支付重新等待可靠结果",
+        "pass": true
+      },
+      {
+        "name": "提交期间允许离开回到购物车",
+        "pass": true
+      },
+      {
+        "name": "离开后不强制跳转回收银台",
+        "pass": true
+      },
+      {
+        "name": "回调提示订单可在列表查看",
+        "pass": true
+      },
+      {
+        "name": "未选商品时结算禁用",
+        "pass": true
+      },
+      {
+        "name": "禁用结算不会导航",
+        "pass": true
+      },
+      {
+        "name": "已选商品数量修改更新小计",
+        "pass": true
+      },
+      {
+        "name": "去结算只进入确认页",
+        "pass": true
+      },
+      {
+        "name": "加入购物车后显示所选规格",
+        "pass": true
+      },
+      {
+        "name": "结算摘要仍显示所选规格",
+        "pass": true
+      },
+      {
+        "name": "创建的订单详情沿用所选规格",
+        "pass": true
+      },
+      {
+        "name": "搜索关键词实际过滤结果",
+        "pass": true
+      },
+      {
+        "name": "取消筛选保留已应用条件",
+        "pass": true
+      },
+      {
+        "name": "取消筛选保留搜索词与结果",
+        "pass": true
+      },
+      {
+        "name": "应用条件后展示无结果原因",
+        "pass": true
+      },
+      {
+        "name": "清空搜索恢复建议集合",
+        "pass": true
+      },
+      {
+        "name": "从内容详情返回原搜索页",
+        "pass": true
+      },
+      {
+        "name": "空内容不能发布",
+        "pass": true
+      },
+      {
+        "name": "预览展示已输入内容",
+        "pass": true
+      },
+      {
+        "name": "预览没有执行发布",
+        "pass": true
+      },
+      {
+        "name": "离开未发布编辑页先询问草稿",
+        "pass": true
+      },
+      {
+        "name": "保留草稿后重新进入仍有输入",
+        "pass": true
+      },
+      {
+        "name": "明确放弃后标题与正文清空",
+        "pass": true
+      },
+      {
+        "name": "发布后进入明确的本地结果页",
+        "pass": true
+      },
+      {
+        "name": "发布结果展示本次内容",
+        "pass": true
+      },
+      {
+        "name": "消息列表初始有未读摘要",
+        "pass": true
+      },
+      {
+        "name": "消息摘要显示可辨认的时间",
+        "pass": true
+      },
+      {
+        "name": "打开对应会话",
+        "pass": true
+      },
+      {
+        "name": "空白消息不能发送",
+        "pass": true
+      },
+      {
+        "name": "回复显示在当前会话",
+        "pass": true
+      },
+      {
+        "name": "发送后输入清空",
+        "pass": true
+      },
+      {
+        "name": "返回消息列表后未读数减少",
+        "pass": true
+      },
+      {
+        "name": "列表摘要更新为本次回复",
+        "pass": true
+      },
+      {
+        "name": "回复后列表时间同步更新",
+        "pass": true
+      },
+      {
+        "name": "帮助页进入支持会话保留所选问题",
+        "pass": true
+      },
+      {
+        "name": "支持会话返回保留帮助搜索词",
+        "pass": true
+      },
+      {
+        "name": "返回帮助页保留展开答案",
+        "pass": true
+      },
+      {
+        "name": "从个人任务打开身份流程",
+        "pass": true
+      },
+      {
+        "name": "缺少联系信息时给出说明",
+        "pass": true
+      },
+      {
+        "name": "获取验证码后进入对应输入步骤",
+        "pass": true
+      },
+      {
+        "name": "错误验证码不会完成登录",
+        "pass": true
+      },
+      {
+        "name": "验证成功回到来源页",
+        "pass": true
+      },
+      {
+        "name": "来源页不再显示登录按钮",
+        "pass": true
+      },
+      {
+        "name": "导航演示先实际改变列表集合",
+        "pass": true
+      },
+      {
+        "name": "Push 增加一个历史层",
+        "pass": true
+      },
+      {
+        "name": "返回移除当前层而非回到全局首页",
+        "pass": true
+      },
+      {
+        "name": "Push 返回后原筛选仍生效",
+        "pass": true
+      },
+      {
+        "name": "模态遮罩覆盖整块手机内容视口",
+        "pass": true
+      },
+      {
+        "name": "编辑面板使用手机全宽而非小居中框",
+        "pass": true
+      },
+      {
+        "name": "模态打开不增加页面历史",
+        "pass": true
+      },
+      {
+        "name": "取消模态不保存编辑",
+        "pass": true
+      },
+      {
+        "name": "关闭模态回到原页面与历史",
+        "pass": true
+      },
+      {
+        "name": "显式关闭后焦点回到触发入口",
+        "pass": true
+      },
+      {
+        "name": "只有完成才应用模态输入",
+        "pass": true
+      },
+      {
+        "name": "完成模态仍不增加历史",
+        "pass": true
+      },
+      {
+        "name": "模态关闭后：手机内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "模态关闭后：页面实际参与布局",
+        "pass": true
+      },
+      {
+        "name": "替换演示原有首页和登录层",
+        "pass": true
+      },
+      {
+        "name": "Replace 保留首页但去掉登录历史",
+        "pass": true
+      },
+      {
+        "name": "Replace 后返回跳过已完成登录页",
+        "pass": true
+      },
+      {
+        "name": "Reset 前已有多层历史",
+        "pass": true
+      },
+      {
+        "name": "Reset 后只剩新的登录起点",
+        "pass": true
+      },
+      {
+        "name": "旧会话返回入口不可用",
+        "pass": true
+      },
+      {
+        "name": "点禁用返回不会恢复旧会话",
+        "pass": true
+      },
+      {
+        "name": "新会话从新历史开始",
+        "pass": true
+      },
+      {
+        "name": "本套件未捕获未处理浏览器异常",
+        "pass": true
+      }
+    ]
+  },
+  "feed": {
+    "checks": 29,
+    "passed": 29,
+    "failed": [],
+    "results": [
+      {
+        "name": "carousel swipe physically moves horizontal viewport",
+        "pass": true
+      },
+      {
+        "name": "carousel swipe selects next card",
+        "pass": true
+      },
+      {
+        "name": "carousel lands at a full card boundary",
+        "pass": true
+      },
+      {
+        "name": "carousel second card is visibly at viewport origin",
+        "pass": true
+      },
+      {
+        "name": "carousel visible next control works",
+        "pass": true
+      },
+      {
+        "name": "carousel card enters correct detail",
+        "pass": true
+      },
+      {
+        "name": "carousel return retains selected card",
+        "pass": true
+      },
+      {
+        "name": "native horizontal scroll updates selection",
+        "pass": true
+      },
+      {
+        "name": "feed item opens matching detail",
+        "pass": true
+      },
+      {
+        "name": "feed back preserves browsing scroll",
+        "pass": true
+      },
+      {
+        "name": "feed favorite stays independent of navigation",
+        "pass": true
+      },
+      {
+        "name": "stories expose three avatar entries",
+        "pass": true
+      },
+      {
+        "name": "avatar opens first unseen story",
+        "pass": true
+      },
+      {
+        "name": "story pause freezes timer and panel",
+        "pass": true
+      },
+      {
+        "name": "story resume advances automatically",
+        "pass": true
+      },
+      {
+        "name": "story Escape closes view",
+        "pass": true
+      },
+      {
+        "name": "seen avatar state is retained",
+        "pass": true
+      },
+      {
+        "name": "story close returns focus to avatar",
+        "pass": true
+      },
+      {
+        "name": "fullscreen feed has three true viewport-height pages",
+        "pass": true
+      },
+      {
+        "name": "fullscreen page offsets are exactly one viewport apart",
+        "pass": true
+      },
+      {
+        "name": "current full-page content can play",
+        "pass": true
+      },
+      {
+        "name": "upward swipe advances entire page",
+        "pass": true
+      },
+      {
+        "name": "full-page swipe lands one viewport down",
+        "pass": true
+      },
+      {
+        "name": "leaving content stops previous playback",
+        "pass": true
+      },
+      {
+        "name": "off-screen playback counter remains stopped",
+        "pass": true
+      },
+      {
+        "name": "only the new current item may play",
+        "pass": true
+      },
+      {
+        "name": "native vertical scroll updates active full page",
+        "pass": true
+      },
+      {
+        "name": "native scroll also stops previous item",
+        "pass": true
+      },
+      {
+        "name": "visible previous control remains available",
+        "pass": true
+      }
+    ],
+    "scope": "real browser DOM, synthetic pointer-event paths, native scroll events and local timers; no real media streams"
+  },
+  "misc": {
+    "scope": "misc refinements browser DOM scenarios",
+    "evidence_boundary": "这些结果只覆盖列出的真实DOM状态转换与几何布局。提交、评论及数据为本地模拟，不代表真实网络或原生系统集成。",
+    "scenarios": 12,
+    "passed_scenarios": 12,
+    "checks": 46,
+    "passed": 46,
+    "failed": [],
+    "results": [
+      {
+        "type": "primary-button",
+        "name": "提交防重、失败退出、重试成功",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "name": "提交防重、失败退出、重试成功",
+        "pass": true
+      },
+      {
+        "type": "outline-button",
+        "name": "禁用原因与重新启用",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "name": "年份切换与当前月、选中月分别表达",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "name": "轻点进入内容而非次要菜单",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "name": "长按打开菜单并隔离后续点击",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "name": "滑动取消长按判定",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "name": "回复失败保留草稿，重试只发布一次",
+        "pass": true
+      },
+      {
+        "type": "chart",
+        "name": "日期、单位与选中数据一致",
+        "pass": true
+      },
+      {
+        "type": "bars",
+        "name": "日期、单位与选中数据一致",
+        "pass": true
+      },
+      {
+        "type": "badge",
+        "name": "99+保留实际可读数量，已读后清零",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "name": "真实宽度变化重排并保留选中内容和草稿",
+        "pass": true
+      }
+    ],
+    "assertions": [
+      {
+        "type": "primary-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "进入等待时禁用主动作",
+        "pass": true
+      },
+      {
+        "type": "primary-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重复点击不增加请求",
+        "pass": true
+      },
+      {
+        "type": "primary-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "失败退出等待，旧成功计时器不覆盖失败",
+        "pass": true
+      },
+      {
+        "type": "primary-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重试只提交一次并完成",
+        "pass": true
+      },
+      {
+        "type": "primary-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重置后可再次演示",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "进入等待时禁用主动作",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重复点击不增加请求",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "失败退出等待，旧成功计时器不覆盖失败",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重试只提交一次并完成",
+        "pass": true
+      },
+      {
+        "type": "loading-button",
+        "scenario": "提交防重、失败退出、重试成功",
+        "check": "重置后可再次演示",
+        "pass": true
+      },
+      {
+        "type": "outline-button",
+        "scenario": "禁用原因与重新启用",
+        "check": "未选日期时禁用描边动作",
+        "pass": true
+      },
+      {
+        "type": "outline-button",
+        "scenario": "禁用原因与重新启用",
+        "check": "禁用原因可见且通过语义关联",
+        "pass": true
+      },
+      {
+        "type": "outline-button",
+        "scenario": "禁用原因与重新启用",
+        "check": "禁用动作不执行",
+        "pass": true
+      },
+      {
+        "type": "outline-button",
+        "scenario": "禁用原因与重新启用",
+        "check": "满足条件后动作可以执行",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "scenario": "年份切换与当前月、选中月分别表达",
+        "check": "今年明确标出当前月",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "scenario": "年份切换与当前月、选中月分别表达",
+        "check": "下一年不再标当前月",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "scenario": "年份切换与当前月、选中月分别表达",
+        "check": "选择值保存年份与月份",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "scenario": "年份切换与当前月、选中月分别表达",
+        "check": "上一年不错误沿用别年的选中外观",
+        "pass": true
+      },
+      {
+        "type": "month",
+        "scenario": "年份切换与当前月、选中月分别表达",
+        "check": "回到所选年份恢复选中月",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "轻点进入内容而非次要菜单",
+        "check": "轻点实际打开内容详情",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "轻点进入内容而非次要菜单",
+        "check": "短按松开仍执行普通内容动作",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "长按打开菜单并隔离后续点击",
+        "check": "超过阈值显示更多操作",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "长按打开菜单并隔离后续点击",
+        "check": "长按后的合成点击不会误入详情",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "长按打开菜单并隔离后续点击",
+        "check": "关闭菜单后的普通点击不被吞掉",
+        "pass": true
+      },
+      {
+        "type": "long-press",
+        "scenario": "滑动取消长按判定",
+        "check": "移动超过容差时不会误打开菜单",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "scenario": "回复失败保留草稿，重试只发布一次",
+        "check": "发送中不允许继续修改同一请求",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "scenario": "回复失败保留草稿，重试只发布一次",
+        "check": "失败保留输入且旧成功不追加评论",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "scenario": "回复失败保留草稿，重试只发布一次",
+        "check": "失败保留回复对象且没有虚构已发送内容",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "scenario": "回复失败保留草稿，重试只发布一次",
+        "check": "重试生成一条正确层级的回复",
+        "pass": true
+      },
+      {
+        "type": "comments",
+        "scenario": "回复失败保留草稿，重试只发布一次",
+        "check": "发送成功后清空输入",
+        "pass": true
+      },
+      {
+        "type": "chart",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "日期范围与单位是实际可见标签",
+        "pass": true
+      },
+      {
+        "type": "chart",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "点击数据展示对应日期与数值",
+        "pass": true
+      },
+      {
+        "type": "chart",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "选中数据具有当前状态语义",
+        "pass": true
+      },
+      {
+        "type": "bars",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "日期范围与单位是实际可见标签",
+        "pass": true
+      },
+      {
+        "type": "bars",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "点击数据展示对应日期与数值",
+        "pass": true
+      },
+      {
+        "type": "bars",
+        "scenario": "日期、单位与选中数据一致",
+        "check": "选中数据具有当前状态语义",
+        "pass": true
+      },
+      {
+        "type": "badge",
+        "scenario": "99+保留实际可读数量，已读后清零",
+        "check": "超过阈值使用缩写",
+        "pass": true
+      },
+      {
+        "type": "badge",
+        "scenario": "99+保留实际可读数量，已读后清零",
+        "check": "入口可读名称保留实际数量",
+        "pass": true
+      },
+      {
+        "type": "badge",
+        "scenario": "99+保留实际可读数量，已读后清零",
+        "check": "已读后视觉与可读数量一起清零",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "窄窗口初始先显示列表",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "窄窗口进入详情时切换页面",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "实际宽度增加后自动显示列表与详情",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "实际宽度增加后成为两列网格",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "重排保留原输入节点与所选内容",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "缩窄后仍回到原详情上下文",
+        "pass": true
+      },
+      {
+        "type": "adaptive",
+        "scenario": "真实宽度变化重排并保留选中内容和草稿",
+        "check": "返回列表保留所选项目",
+        "pass": true
+      }
+    ]
+  },
+  "list": {
+    "scope": "two-line and reorder browser DOM checks",
+    "evidence_boundary": "仅验证摘要、示例内返回、真实占位DOM与派发的Pointer/Drag事件，不声称原生系统手势已集成。",
+    "scenarios": 5,
+    "passed_scenarios": 5,
+    "checks": 22,
+    "passed": 22,
+    "failed": [],
+    "results": [
+      {
+        "type": "two-line",
+        "name": "摘要截断，详情显示原文全文并正确返回",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "name": "兼容原编辑与按钮重排流程",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "name": "触控拖动显示占位与落点，松手才提交",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "name": "取消拖动恢复原顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "name": "鼠标原生拖放同样显示落点并提交",
+        "pass": true
+      }
+    ],
+    "assertions": [
+      {
+        "type": "two-line",
+        "scenario": "摘要截断，详情显示原文全文并正确返回",
+        "check": "列表具有真实超长摘要与省略号截断",
+        "pass": true
+      },
+      {
+        "type": "two-line",
+        "scenario": "摘要截断，详情显示原文全文并正确返回",
+        "check": "详情完整呈现同一条摘要原文",
+        "pass": true
+      },
+      {
+        "type": "two-line",
+        "scenario": "摘要截断，详情显示原文全文并正确返回",
+        "check": "详情允许完整内容换行",
+        "pass": true
+      },
+      {
+        "type": "two-line",
+        "scenario": "摘要截断，详情显示原文全文并正确返回",
+        "check": "返回焦点回到原条目",
+        "pass": true
+      },
+      {
+        "type": "two-line",
+        "scenario": "摘要截断，详情显示原文全文并正确返回",
+        "check": "第二条详情使用第二条完整摘要",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "兼容原编辑与按钮重排流程",
+        "check": "只读模式不暴露拖动入口",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "兼容原编辑与按钮重排流程",
+        "check": "编辑模式每行暴露拖动手柄",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "兼容原编辑与按钮重排流程",
+        "check": "原上移按钮仍可重排",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "兼容原编辑与按钮重排流程",
+        "check": "完成编辑隐藏手柄并保留顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "开始拖动时出现实际占位节点",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "拖动时占位提示更新为目标位置",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "目标行有可见落点高亮",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "松手前不修改已保存顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "松手后按落点提交新顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "触控拖动显示占位与落点，松手才提交",
+        "check": "结束后移除临时占位与落点",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "取消拖动恢复原顺序",
+        "check": "向上拖动预览第一位",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "取消拖动恢复原顺序",
+        "check": "取消没有提交预览顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "取消拖动恢复原顺序",
+        "check": "取消清理占位节点",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "鼠标原生拖放同样显示落点并提交",
+        "check": "原生拖拽开始显示占位",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "鼠标原生拖放同样显示落点并提交",
+        "check": "原生dragover更新目标",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "鼠标原生拖放同样显示落点并提交",
+        "check": "原生drop按目标提交顺序",
+        "pass": true
+      },
+      {
+        "type": "reorder",
+        "scenario": "鼠标原生拖放同样显示落点并提交",
+        "check": "原生drop清理占位",
+        "pass": true
+      }
+    ]
+  },
+  "zoom": {
+    "checks": 14,
+    "passed": 14,
+    "failed": [],
+    "results": [
+      {
+        "name": "legacy preview zoom entry remains usable",
+        "pass": true
+      },
+      {
+        "name": "legacy preview reset remains usable",
+        "pass": true
+      },
+      {
+        "name": "zoom opens full-screen dialog instead of inline-only transform",
+        "pass": true
+      },
+      {
+        "name": "viewer fills the phone content area",
+        "pass": true
+      },
+      {
+        "name": "single-image zoom viewer omits unrelated gallery pagination",
+        "pass": true
+      },
+      {
+        "name": "full-screen button enlarges image",
+        "pass": true
+      },
+      {
+        "name": "dragging enlarged image changes pan and rendered transform",
+        "pass": true
+      },
+      {
+        "name": "reset restores original zoom and pan",
+        "pass": true
+      },
+      {
+        "name": "two-pointer gesture enlarges the full-screen image",
+        "pass": true
+      },
+      {
+        "name": "double-click resets enlarged image",
+        "pass": true
+      },
+      {
+        "name": "close returns to preview context",
+        "pass": true
+      },
+      {
+        "name": "close restores original scroll position",
+        "pass": true
+      },
+      {
+        "name": "close restores focus to original image trigger",
+        "pass": true
+      },
+      {
+        "name": "Escape returns to same image trigger",
+        "pass": true
+      }
+    ],
+    "scope": "Actual DOM, geometry and synthetic pointer/double-click events; no real image or device capability."
+  },
+  "modal": {
+    "scope": "modal integration browser DOM, inert and keyboard checks",
+    "evidence_boundary": "通过实际DOM的inert祖先链、原生focus结果及Tab循环验证隔离；没有用程序click冒充真实指针阻拦。键盘事件为派发的本地演示事件，不代表VoiceOver/TalkBack真机验收。",
+    "scenarios": 11,
+    "passed_scenarios": 11,
+    "checks": 45,
+    "passed": 45,
+    "failed": [],
+    "results": [
+      {
+        "type": "chat",
+        "name": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "pass": true
+      },
+      {
+        "type": "page-checkout",
+        "name": "页面模态Escape回到自己的入口",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "name": "页面模态Escape回到自己的入口",
+        "pass": true
+      },
+      {
+        "type": "list",
+        "name": "通用详情Escape关闭并回到原条目",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "name": "无修改Escape关闭并回焦",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "name": "输入中Escape确认把焦点移到最上层面板",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "name": "完成保存后回到入口",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "name": "放弃修改关闭两层面板并回焦",
+        "pass": true
+      },
+      {
+        "type": "menu",
+        "name": "同一模态按钮触发重绘后焦点仍在新按钮",
+        "pass": true
+      },
+      {
+        "type": "bottom-picker",
+        "name": "同一模态选择输入重绘后保持输入焦点",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "name": "异步提示移除重绘后保留编辑输入与光标",
+        "pass": true
+      }
+    ],
+    "assertions": [
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "附件面板已打开",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "底部发送按钮有实际inert祖先链",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "真实focus不能进入被隔离的底部按钮",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "面板末项Tab回到首项",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "面板首项Shift+Tab回到末项",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "Escape关闭附件面板",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "关闭后底部发送解除inert",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "关闭后焦点回到附件入口",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "关闭后底部操作可以重新聚焦",
+        "pass": true
+      },
+      {
+        "type": "chat",
+        "scenario": "附件模态隔离底部操作，Tab留在面板，关闭恢复",
+        "check": "关闭附件保留未发送内容",
+        "pass": true
+      },
+      {
+        "type": "page-checkout",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "页面模态成功打开",
+        "pass": true
+      },
+      {
+        "type": "page-checkout",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "Escape关闭当前页面模态",
+        "pass": true
+      },
+      {
+        "type": "page-checkout",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "Escape通过页面模块恢复正确入口焦点",
+        "pass": true
+      },
+      {
+        "type": "page-checkout",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "关闭模态不改变页面返回历史",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "页面模态成功打开",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "Escape关闭当前页面模态",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "Escape通过页面模块恢复正确入口焦点",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "关闭模态不改变页面返回历史",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "页面模态Escape回到自己的入口",
+        "check": "Escape取消没有保存编辑内容",
+        "pass": true
+      },
+      {
+        "type": "list",
+        "scenario": "通用详情Escape关闭并回到原条目",
+        "check": "第二条设置项打开通用详情",
+        "pass": true
+      },
+      {
+        "type": "list",
+        "scenario": "通用详情Escape关闭并回到原条目",
+        "check": "Escape清除通用详情状态",
+        "pass": true
+      },
+      {
+        "type": "list",
+        "scenario": "通用详情Escape关闭并回到原条目",
+        "check": "通用详情返回原条目而非固定第一条",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "无修改Escape关闭并回焦",
+        "check": "全屏编辑已打开",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "无修改Escape关闭并回焦",
+        "check": "没有修改时Escape直接关闭",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "无修改Escape关闭并回焦",
+        "check": "无修改关闭后焦点回到全屏编辑入口",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "输入中Escape确认把焦点移到最上层面板",
+        "check": "从编辑输入按Escape打开未保存确认",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "输入中Escape确认把焦点移到最上层面板",
+        "check": "新确认面板出现后焦点进入可交互的最上层",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "输入中Escape确认把焦点移到最上层面板",
+        "check": "继续编辑保留输入内容",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "输入中Escape确认把焦点移到最上层面板",
+        "check": "返回编辑后焦点不留在被销毁或隔离节点",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "完成保存后回到入口",
+        "check": "完成后保存用户实际输入并关闭",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "完成保存后回到入口",
+        "check": "保存后焦点回到全屏编辑入口",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "放弃修改关闭两层面板并回焦",
+        "check": "未保存关闭先显示确认框",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "放弃修改关闭两层面板并回焦",
+        "check": "放弃后关闭编辑与确认，清除未保存修改",
+        "pass": true
+      },
+      {
+        "type": "full-modal",
+        "scenario": "放弃修改关闭两层面板并回焦",
+        "check": "放弃后焦点回到全屏编辑入口",
+        "pass": true
+      },
+      {
+        "type": "menu",
+        "scenario": "同一模态按钮触发重绘后焦点仍在新按钮",
+        "check": "收藏操作后操作面板仍打开",
+        "pass": true
+      },
+      {
+        "type": "menu",
+        "scenario": "同一模态按钮触发重绘后焦点仍在新按钮",
+        "check": "同一模态重绘后恢复按钮焦点",
+        "pass": true
+      },
+      {
+        "type": "menu",
+        "scenario": "同一模态按钮触发重绘后焦点仍在新按钮",
+        "check": "恢复的按钮位于可交互面板内",
+        "pass": true
+      },
+      {
+        "type": "bottom-picker",
+        "scenario": "同一模态选择输入重绘后保持输入焦点",
+        "check": "选择输入正确更新",
+        "pass": true
+      },
+      {
+        "type": "bottom-picker",
+        "scenario": "同一模态选择输入重绘后保持输入焦点",
+        "check": "选择输入重绘后焦点仍在对应新输入",
+        "pass": true
+      },
+      {
+        "type": "bottom-picker",
+        "scenario": "同一模态选择输入重绘后保持输入焦点",
+        "check": "取消选择面板后恢复入口焦点",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "异步提示移除重绘后保留编辑输入与光标",
+        "check": "空昵称触发面板内校验提示",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "异步提示移除重绘后保留编辑输入与光标",
+        "check": "模态内错误反馈的live-region没有被inert隐藏",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "异步提示移除重绘后保留编辑输入与光标",
+        "check": "提示计时结束发生同一模态重绘",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "异步提示移除重绘后保留编辑输入与光标",
+        "check": "重绘保留焦点与实际输入",
+        "pass": true
+      },
+      {
+        "type": "nav-modal",
+        "scenario": "异步提示移除重绘后保留编辑输入与光标",
+        "check": "重绘保留编辑光标位置",
+        "pass": true
+      }
+    ]
+  },
+  "pattern": {
+    "running": false,
+    "startedAt": "2026-12-06T05:10:25.778Z",
+    "finishedAt": "2026-12-06T05:10:37.036Z",
+    "method": "真实浏览器 DOM 点击、input/change、keydown、scroll 事件推进；未直接改写 host.state；离屏实际布局 320×680，方向检查是浏览器内层窗口模拟，不是真机旋转。",
+    "checks": 221,
+    "passed": 221,
+    "failed": [],
+    "uncaughtErrors": [],
+    "results": [
+      {
+        "name": "ios / search-input：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / search-input：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / search-input：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / search-input：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / search-input：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / datetime：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / datetime：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / datetime：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / datetime：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / datetime：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / promotion：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / promotion：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / promotion：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / promotion：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / promotion：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / tracker：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / tracker：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / tracker：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / tracker：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / tracker：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / list-detail：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / list-detail：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / list-detail：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / list-detail：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / list-detail：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / landscape：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "ios / landscape：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "ios / landscape：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "ios / landscape：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / landscape：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：初始建议三条",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：输入实际过滤结果",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：点击结果进入对应详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：返回保留关键词和结果",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：清空保持搜索状态",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：清空恢复建议",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：无结果有清楚原因及清空入口",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：取消退出搜索状态",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：重新进入是新查询",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：重新进入焦点在搜索框",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 搜索：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：摘要包含完整日期时间与时区",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：选日更新时间摘要和选中标记",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：时间和必要时区同步出现",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：确认摘要使用完整选择",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：修改后旧确认失效",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：未选时间有原因且无法确认",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：禁用确认不生成结果",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：恢复有效时间可重新确认",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：切回上海明确恢复八小时偏移且旧确认失效",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 日期时间：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：再次访问可自动提示",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：关闭回到原页面",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：关闭后恢复触发入口焦点",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：免打扰选项可操作并保持选中",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：免打扰后再次访问不弹出",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：未弹出仍记录本次访问",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：用户主动查看仍能打开",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：点击遮罩能够关闭",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：取消免打扰后新访问可提示",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：Escape 关闭且不改变页面",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：主动操作进入活动详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：活动详情有返回入口",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 活动弹窗：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：已完成当前未来三态齐全",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：三态有不同标记",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：已发生步骤显示关键时间",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：未来步骤没有伪造发生时间",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：步骤不是可编辑按钮",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：点未来步骤不会改成完成",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：查询期间防止重复触发",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：回执推进当前状态",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：完成后没有残留当前或未来状态",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：重置不会被旧查询回调覆盖",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 订单追踪：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：初始窄屏只显示列表",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：列表真实可滚动",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：窄屏选择进入对应详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：详情有返回且不残留列表滚动",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：返回保留选中行",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：返回恢复列表实际位置",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：宽屏同时显示列表和详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：切换布局保留选中项",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：并排列表有独立滚动区",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：并排选择更新右侧详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：并排选择保留列表位置",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：返回窄屏仍是当前详情",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：窄屏再返回仍能找到当前选择",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 列表详情：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：竖向窗口真实高大于宽",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：竖向内容为一列",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：横向窗口真实宽大于高",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：窗口宽高都发生实际变化",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：宽高比驱动内容重排为两列",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：切换方向仍停留笔记页",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：已输入内容仍保留",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：播放状态和进度没有重置",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：回到竖向仍保留当前页输入和播放",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：返回播放器共享同一份输入",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：暂停后计时不再前进",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：快速暂停再播不会恢复旧计时器",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：新计时器正常推进一次",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：明确说明是浏览器比例模拟",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "ios / 窗口方向：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / search-input：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / search-input：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / search-input：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / search-input：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / search-input：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / datetime：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / datetime：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / datetime：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / datetime：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / datetime：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / promotion：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / promotion：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / promotion：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / promotion：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / promotion：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / tracker：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / tracker：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / tracker：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / tracker：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / tracker：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / list-detail：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / list-detail：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / list-detail：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / list-detail：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / list-detail：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / landscape：词条接入正确示例",
+        "pass": true
+      },
+      {
+        "name": "android / landscape：新示例已安装",
+        "pass": true
+      },
+      {
+        "name": "android / landscape：没有重复通用顶栏",
+        "pass": true
+      },
+      {
+        "name": "android / landscape：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / landscape：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：初始建议三条",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：输入实际过滤结果",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：点击结果进入对应详情",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：返回保留关键词和结果",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：清空保持搜索状态",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：清空恢复建议",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：无结果有清楚原因及清空入口",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：取消退出搜索状态",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：重新进入是新查询",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：重新进入焦点在搜索框",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 搜索：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：摘要包含完整日期时间与时区",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：选日更新时间摘要和选中标记",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：时间和必要时区同步出现",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：确认摘要使用完整选择",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：修改后旧确认失效",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：未选时间有原因且无法确认",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：禁用确认不生成结果",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：恢复有效时间可重新确认",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：切回上海明确恢复八小时偏移且旧确认失效",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 日期时间：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：再次访问可自动提示",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：关闭回到原页面",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：关闭后恢复触发入口焦点",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：免打扰选项可操作并保持选中",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：免打扰后再次访问不弹出",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：未弹出仍记录本次访问",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：用户主动查看仍能打开",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：点击遮罩能够关闭",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：取消免打扰后新访问可提示",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：Escape 关闭且不改变页面",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：主动操作进入活动详情",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：活动详情有返回入口",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 活动弹窗：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：已完成当前未来三态齐全",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：三态有不同标记",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：已发生步骤显示关键时间",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：未来步骤没有伪造发生时间",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：步骤不是可编辑按钮",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：点未来步骤不会改成完成",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：查询期间防止重复触发",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：回执推进当前状态",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：完成后没有残留当前或未来状态",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：重置不会被旧查询回调覆盖",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 订单追踪：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：初始窄屏只显示列表",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：列表真实可滚动",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：窄屏选择进入对应详情",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：详情有返回且不残留列表滚动",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：返回保留选中行",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：返回恢复列表实际位置",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：宽屏同时显示列表和详情",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：切换布局保留选中项",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：并排列表有独立滚动区",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：并排选择更新右侧详情",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：并排选择保留列表位置",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：返回窄屏仍是当前详情",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：窄屏再返回仍能找到当前选择",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 列表详情：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：竖向窗口真实高大于宽",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：竖向内容为一列",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：横向窗口真实宽大于高",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：窗口宽高都发生实际变化",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：宽高比驱动内容重排为两列",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：切换方向仍停留笔记页",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：已输入内容仍保留",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：播放状态和进度没有重置",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：回到竖向仍保留当前页输入和播放",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：返回播放器共享同一份输入",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：暂停后计时不再前进",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：快速暂停再播不会恢复旧计时器",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：新计时器正常推进一次",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：明确说明是浏览器比例模拟",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：实际渲染手机内容",
+        "pass": true
+      },
+      {
+        "name": "android / 窗口方向：内容无横向溢出",
+        "pass": true
+      },
+      {
+        "name": "本套件未捕获未处理浏览器异常",
+        "pass": true
+      }
+    ]
+  },
+  "integration": {
+    "checks": 5,
+    "passed": 5,
+    "failed": [],
+    "results": [
+      {
+        "name": "refresh opens matching detail",
+        "pass": true
+      },
+      {
+        "name": "refresh Escape closes and returns to source",
+        "pass": true
+      },
+      {
+        "name": "no-results opens matching detail",
+        "pass": true
+      },
+      {
+        "name": "no-results Escape closes and returns to source",
+        "pass": true
+      },
+      {
+        "name": "selected overflow tab is made visible",
+        "pass": true
+      }
+    ]
+  }
+}
