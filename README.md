@@ -2,7 +2,7 @@
 
 面向 Vibe Coding 与产品经理新手的 C 端手机 APP 组件与交互学习网站，覆盖 iOS 和 Android，保留六站旅程、词典与八节小课。
 
-正式站点：[打开 APP 版词旅](https://app-workjourney.shawlab.top/)，部署于 mainland，无需 GPT 验证。发布状态与源码版本见 `deploy/README.md`，新版验收记录见 `docs/verification-v3.json`。
+正式站点：[打开 APP 版词旅](https://app-workjourney.shawlab.top/)，部署于 mainland，无需 GPT 验证。发布状态与源码版本见 `deploy/README.md`，新版验收记录见 `docs/verification-v4.json`。
 
 ## 本地运行
 
@@ -25,7 +25,7 @@ npm run build
 
 当前包含 234 条词条、29 类内容，保留六站旅程和八节小课。新增“页面与流程”入口，收录 19 个常见页面、4 种页面跳转模式及 8 条典型任务流程。完整页面收录于“抵达”站，页面跳转收录于“引路”站。
 
-说明卡片展示完整竖屏 APP，包含常见别名、何时使用与怎么描述。Prompt 默认收起，复制图标始终可见；必要的手机内部滚动用于演示真实交互。
+说明卡片使用紧凑的完整竖屏 APP；中英文名称并排，常见别名、何时使用与怎么描述采用标签在左、内容在右的紧凑布局，长内容自然换行且完整显示。Prompt 默认收起，复制图标始终可见；必要的手机内部滚动用于演示真实交互。
 
 ## 项目结构
 

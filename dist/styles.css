@@ -21,3 +21,46 @@
 @media(max-width:600px){.nav-wide-label{display:none}.nav-short-label{display:inline}.header-inner{gap:12px}.site-header nav{gap:12px;font-size:14px}.page-index-grid{grid-template-columns:1fr}.journey-guide{padding:22px}.journey-guide h3{font-size:25px}.hub-concepts strong{font-size:23px}}
 
 @media(min-width:601px) and (max-width:900px){.catalog-layout{display:block}.catalog-aside{display:none}.mobile-categories{display:block;width:100%;margin-bottom:12px}}
+
+/* Compact learning cards: keep the full device and the three explanations together. */
+.journey-section{padding-top:24px}
+.demo-well,.station-cards .demo-well,.catalog-grid .demo-well{display:flex;justify-content:center;padding:8px;margin:8px 8px 0}
+.card-device,.catalog-grid .card-device{width:min(100%,260px,29.8125svh);aspect-ratio:9/16;margin-inline:auto;border-radius:27px;padding:6px;flex:none}
+.demo-well .card-device app-demo{width:100%;border-radius:21px}
+.card-device:before{top:10px;height:8px;max-width:65px}
+.vocab-copy,.station-cards .vocab-copy,.catalog-grid .vocab-copy{padding:12px 14px}
+.card-name-row{align-items:baseline;gap:7px}
+.card-titles{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 8px;min-width:0;flex:1}
+.card-titles .term-name,.station-cards .card-titles .term-name,.catalog-grid .card-titles .term-name{font-size:21px;line-height:1.45;margin:0;flex:none}
+.card-titles .term-en,.station-cards .card-titles .term-en,.catalog-grid .card-titles .term-en{display:inline;font-size:11px;line-height:1.5;min-height:0;margin:0;overflow-wrap:anywhere}
+.card-name-row .save-icon{flex:none;width:25px;min-height:28px;padding:0}
+.card-facts{margin:8px 0 0;border:0}
+.card-facts>div{display:grid;grid-template-columns:4.4em minmax(0,1fr);column-gap:8px;padding:4px 0;border:0;font-size:12px}
+.card-facts dt{font-size:11px;line-height:1.7;margin:0;letter-spacing:0;white-space:nowrap}
+.card-facts dd,.station-cards .card-facts dd{font-size:12px;line-height:1.7;margin:0}
+.vocab-card .term-labels{margin-top:7px}
+.card-prompt{margin-top:8px;padding-top:0}
+.card-prompt-heading{min-height:36px}
+.vocab-card .prompt-toggle{padding:5px 0;min-height:34px;font-size:12px}
+.vocab-card .copy-icon{width:30px;height:30px;padding:6px}
+.vocab-card .card-bottom{margin-top:5px;padding-top:6px;min-height:0}
+@media(min-width:601px) and (max-width:1100px){.station-cards .card-device{padding:6px;border-radius:27px}.station-cards .card-device app-demo{border-radius:21px}}
+@media(max-width:600px){
+  .demo-well,.station-cards .demo-well,.catalog-grid .demo-well{padding:10px;margin:10px 10px 0}
+  .card-device,.catalog-grid .card-device{width:min(100%,260px,31.5svh);aspect-ratio:9/16;padding:6px;border-radius:27px}
+  .station-cards .card-device app-demo{border-radius:21px}
+  .vocab-copy,.station-cards .vocab-copy,.catalog-grid .vocab-copy{padding:13px 16px}
+  .card-titles .term-name,.station-cards .card-titles .term-name,.catalog-grid .card-titles .term-name{font-size:23px}
+  .card-titles .term-en,.station-cards .card-titles .term-en,.catalog-grid .card-titles .term-en{font-size:12px}
+  .card-facts>div{font-size:13px;column-gap:9px;padding:4px 0}
+  .card-facts dt{font-size:12px}
+  .card-facts dd,.station-cards .card-facts dd{font-size:13px}
+  .vocab-card .prompt-toggle{font-size:13px;min-height:38px}
+  .vocab-card .copy-icon{width:36px;height:36px;padding:8px}
+}
+
+.vocab-card .card-bottom{align-items:center;gap:8px;flex-wrap:wrap}
+.vocab-card .card-bottom .term-labels{margin:0;gap:5px}
+.vocab-card .card-bottom .tag{font-size:9px;padding:1px 4px}
+.vocab-card .card-bottom .term-labels .small{font-size:10px}
+@media(max-width:380px){.card-device,.catalog-grid .card-device{width:min(100%,28.5svh)}}

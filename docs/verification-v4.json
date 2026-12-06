@@ -1,0 +1,722 @@
+{
+  "verified_on": "2026-12-06",
+  "release": "20261206-compact-cards-v4",
+  "scope": "UI only: compact phone frames, inline names and explanation fields; no term content or interaction-engine changes",
+  "core_browser_regression": {
+    "checks": 545,
+    "passed": 545,
+    "failed": [],
+    "errors": [],
+    "terms": 234,
+    "categories": 29,
+    "lessons": 8
+  },
+  "geometry": {
+    "320": [
+      {
+        "hash": "#/",
+        "width": 320,
+        "height": 740,
+        "pageOverflow": false,
+        "cardCount": 18,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 210.890625,
+            "phoneHeight": 374.90625,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 686.96875,
+            "factsVisible": true,
+            "copyBottom": 732.96875,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 320,
+        "height": 740,
+        "pageOverflow": false,
+        "cardCount": 26,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 210.890625,
+            "phoneHeight": 374.90625,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 686.9375,
+            "factsVisible": true,
+            "copyBottom": 732.9375,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 320,
+        "height": 740,
+        "pageOverflow": false,
+        "cardCount": 12,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 210.890625,
+            "phoneHeight": 374.90625,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 686.75,
+            "factsVisible": true,
+            "copyBottom": 732.75,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 320,
+        "height": 740,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      },
+      {
+        "hash": "#/pages",
+        "width": 320,
+        "height": 740,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      }
+    ],
+    "390": [
+      {
+        "hash": "#/",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": false,
+        "cardCount": 18,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 774.0234375,
+            "factsVisible": true,
+            "copyBottom": 820.0234375,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": false,
+        "cardCount": 26,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 773.796875,
+            "factsVisible": true,
+            "copyBottom": 819.796875,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": false,
+        "cardCount": 12,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 774.1015625,
+            "factsVisible": true,
+            "copyBottom": 820.1015625,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      },
+      {
+        "hash": "#/pages",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      }
+    ],
+    "768": [
+      {
+        "hash": "#/",
+        "width": 768,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 18,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 735.2265625,
+            "factsVisible": true,
+            "copyBottom": 777.8203125,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 768,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 26,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 735.234375,
+            "factsVisible": true,
+            "copyBottom": 777.828125,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 768,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 12,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 735.34375,
+            "factsVisible": true,
+            "copyBottom": 777.9375,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 768,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      },
+      {
+        "hash": "#/pages",
+        "width": 768,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      }
+    ],
+    "1280": [
+      {
+        "hash": "#/",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": false,
+        "cardCount": 18,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 238.5,
+            "phoneHeight": 424,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 742.40625,
+            "factsVisible": true,
+            "copyBottom": 785,
+            "copyVisible": true
+          },
+          {
+            "id": "media-card",
+            "phoneWidth": 238.5,
+            "phoneHeight": 424,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 722.0078125,
+            "factsVisible": true,
+            "copyBottom": 764.6015625,
+            "copyVisible": true
+          },
+          {
+            "id": "swipe-actions",
+            "phoneWidth": 238.5,
+            "phoneHeight": 424,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 722.0078125,
+            "factsVisible": true,
+            "copyBottom": 764.6015625,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": false,
+        "cardCount": 26,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 238.5,
+            "phoneHeight": 424,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 676.6171875,
+            "factsVisible": true,
+            "copyBottom": 719.2109375,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": false,
+        "cardCount": 12,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 238.5,
+            "phoneHeight": 424,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 717.625,
+            "factsVisible": true,
+            "copyBottom": 760.21875,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      },
+      {
+        "hash": "#/pages",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      }
+    ],
+    "1440": [
+      {
+        "hash": "#/",
+        "width": 1440,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 18,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 780.625,
+            "factsVisible": true,
+            "copyBottom": 823.21875,
+            "copyVisible": true
+          },
+          {
+            "id": "media-card",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 760.2265625,
+            "factsVisible": true,
+            "copyBottom": 802.8203125,
+            "copyVisible": true
+          },
+          {
+            "id": "swipe-actions",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 760.2265625,
+            "factsVisible": true,
+            "copyBottom": 802.8203125,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/stage/start",
+        "width": 1440,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 26,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 714.8359375,
+            "factsVisible": true,
+            "copyBottom": 757.4296875,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/lexicon",
+        "width": 1440,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 12,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [
+          {
+            "id": "safe-area",
+            "phoneWidth": 260,
+            "phoneHeight": 462.21875,
+            "portrait": true,
+            "titleInline": true,
+            "factsBottom": 755.84375,
+            "factsVisible": true,
+            "copyBottom": 798.4375,
+            "copyVisible": true
+          }
+        ],
+        "safeAreaInternalOverflow": 0
+      },
+      {
+        "hash": "#/term/collapsing-header",
+        "width": 1440,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      },
+      {
+        "hash": "#/pages",
+        "width": 1440,
+        "height": 900,
+        "pageOverflow": false,
+        "cardCount": 0,
+        "factsHorizontal": true,
+        "factsHaveNoDividers": true,
+        "completeText": true,
+        "noDuplicateDescription": true,
+        "promptsCollapsed": true,
+        "copyIconsAccessible": true,
+        "sample": [],
+        "safeAreaInternalOverflow": null
+      }
+    ]
+  },
+  "baseline_reference": "docs/verification-v3.json",
+  "node_content_check": "234 terms, 29 categories, six stations and eight lessons; all content and demo variants pass",
+  "hook_installation": {
+    "source": "/Users/cathy/shaw/agents/hooks/auto-commit-hook",
+    "runtime": "absolute symlink to central script",
+    "clients": [
+      "Claude Code SessionEnd",
+      "Codex Stop",
+      "Cursor stop"
+    ],
+    "workspace_bridge": "outer workspace Codex hook changes directory to site/ before invocation",
+    "verification": "Temporary Git repository: local auto commit created; second clean invocation leaves HEAD unchanged; no remote or push. Installer rerun confirmed idempotency.",
+    "client_activation": "Installed configuration; first load/change still requires client trust; current running chat activation is not claimed."
+  },
+  "visual_review": [
+    "1280 x 800: three landing cards, all three explanations and copy icons visible",
+    "390 x 844: full first phone, all three explanations and copy icon visible"
+  ],
+  "boundary": "First-screen visibility measured for the listed sample cards after bringing the section/card into view. Long text stays complete and naturally wraps; not every term at every viewport is guaranteed to fit a single screen.",
+  "production_smoke": {
+    "checks": 13,
+    "passed": 13,
+    "failed": [],
+    "results": [
+      {
+        "name": "official HTTPS host",
+        "pass": true
+      },
+      {
+        "name": "updated content counts",
+        "pass": true
+      },
+      {
+        "name": "eight task flows",
+        "pass": true
+      },
+      {
+        "name": "nineteen screens and four navigation modes",
+        "pass": true
+      },
+      {
+        "name": "landing full portrait cards",
+        "pass": true
+      },
+      {
+        "name": "landing fields and collapsed prompts",
+        "pass": true
+      },
+      {
+        "name": "lexicon card fields and copy icon",
+        "pass": true
+      },
+      {
+        "name": "detail four fields before Prompt",
+        "pass": true
+      },
+      {
+        "name": "full-page checkout demo active",
+        "pass": true
+      },
+      {
+        "name": "collapsing large title compact state",
+        "pass": true
+      },
+      {
+        "name": "station contains all assigned terms",
+        "pass": true
+      },
+      {
+        "name": "prompt expands in production",
+        "pass": true
+      },
+      {
+        "name": "prompt collapses and copy remains available",
+        "pass": true
+      }
+    ],
+    "copyTarget": {
+      "x": 252,
+      "y": 414.9375
+    },
+    "url": "https://app-workjourney.shawlab.top/#/stage/start"
+  },
+  "production_clipboard": {
+    "toast": "已复制，可以粘贴给 AI 继续使用。",
+    "manualFallback": false,
+    "collapsed": true
+  },
+  "hosting": {
+    "url": "https://app-workjourney.shawlab.top/",
+    "target": "mainland",
+    "release": "20261206-compact-cards-v4",
+    "public_https": 200,
+    "static_files": 25,
+    "all_asset_sha256_match": true,
+    "previous_release_preserved": "20261206-app-pages-v3"
+  }
+}
